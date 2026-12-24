@@ -2,6 +2,28 @@
   "description": "Instant-alert RSS feeds & official portals monitored every 5 minutes (West Bengal Priority First).",
   "feeds": [
     {
+      "id": "official-site-wb-gov",
+      "name": "Official WB Govt Sites (wbhealth / wbhrb / kmc)",
+      "url": "https://news.google.com/rss/search?q=(site:wbhealth.gov.in+OR+site:wbhrb.in+OR+site:kmcgov.in)+(nurse+OR+nursing+OR+GNM+OR+ANM+OR+CHO+OR+CMOH+OR+recruitment)&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "job_news",
+      "region": "West Bengal",
+      "priority": "high",
+      "max_items": 6,
+      "keywords": ["nurse", "nursing", "gnm", "anm", "cho", "cmoh", "dhfws", "wbhrb", "wbhealth", "kmc", "staff"],
+      "enabled": true
+    },
+    {
+      "id": "official-site-aiims-kalyani",
+      "name": "Official AIIMS Kalyani (West Bengal)",
+      "url": "https://news.google.com/rss/search?q=site:aiimskalyani.edu.in+(nurse+OR+nursing+OR+NORCET+OR+tutor+OR+recruitment+OR+walk-in)&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "job_news",
+      "region": "West Bengal",
+      "priority": "high",
+      "max_items": 4,
+      "keywords": ["nurse", "nursing", "norcet", "tutor", "recruitment", "walk-in", "kalyani"],
+      "enabled": true
+    },
+    {
       "id": "wb-nursing-wbhrb-cmoh",
       "name": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
       "url": "https://news.google.com/rss/search?q=(WBHRB+OR+%22WB+Health%22+OR+CMOH+OR+DHFWS+OR+%22AIIMS+Kalyani%22+OR+%22ESIC+Joka%22+OR+%22Swasthya+Bhawan%22+OR+KMC)+(%22staff+nurse%22+OR+%22nursing+officer%22+OR+nurse+OR+CHO+OR+ANM+OR+GNM)+recruitment&hl=en-IN&gl=IN&ceid=IN:en",
@@ -21,6 +43,28 @@
       "priority": "high",
       "max_items": 6,
       "keywords": ["west bengal", "kolkata", "howrah", "hooghly", "nadia", "murshidabad", "malda", "siliguri", "darjeeling", "bardhaman", "burdwan", "bankura", "medinipur", "jalpaiguri", "purulia", "birbhum", "nurse", "nursing", "cho", "anm", "gnm"],
+      "enabled": true
+    },
+    {
+      "id": "official-site-aiims-esic-rrb",
+      "name": "Official Central Sites (AIIMS / ESIC / RRB)",
+      "url": "https://news.google.com/rss/search?q=(site:aiimsexams.ac.in+OR+site:esic.gov.in+OR+site:rrbapply.gov.in)+(nurse+OR+nursing+OR+NORCET+OR+paramedical+OR+recruitment)&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "job_news",
+      "region": "All India",
+      "priority": "normal",
+      "max_items": 4,
+      "keywords": ["nurse", "nursing", "norcet", "paramedical", "esic", "rrb", "aiims"],
+      "enabled": true
+    },
+    {
+      "id": "official-site-pgimer-jipmer-nimhans",
+      "name": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
+      "url": "https://news.google.com/rss/search?q=(site:pgimer.edu.in+OR+site:jipmer.edu.in+OR+site:nimhans.ac.in)+(nurse+OR+nursing+OR+walk-in+OR+contractual+OR+recruitment)&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "job_news",
+      "region": "All India",
+      "priority": "normal",
+      "max_items": 4,
+      "keywords": ["nurse", "nursing", "pgimer", "jipmer", "nimhans", "walk-in", "contractual"],
       "enabled": true
     },
     {
