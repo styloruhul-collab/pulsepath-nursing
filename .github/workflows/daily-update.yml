@@ -80,6 +80,7 @@ jobs:
 
   deploy:
     needs: update-and-build
+    if: vars.ENABLE_GH_PAGES == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

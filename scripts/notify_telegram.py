@@ -93,14 +93,14 @@ def format_job_alert(job: dict, base_url: str) -> tuple[str, dict]:
 
     buttons = []
     row1 = []
-    if apply_url.startswith(("https://", "http://")):
+    if apply_url.startswith(("https://", "http://")) and len(apply_url) <= 200:
         row1.append({"text": "Apply Online ↗", "url": apply_url})
-    if pdf_url.startswith(("https://", "http://")) and pdf_url != apply_url:
+    if pdf_url.startswith(("https://", "http://")) and pdf_url != apply_url and len(pdf_url) <= 200:
         row1.append({"text": "Official PDF ↗", "url": pdf_url})
     if row1:
         buttons.append(row1)
-    if page_url.startswith(("https://", "http://")):
-        buttons.append([{"text": "View on PulsePath", "url": page_url}])
+    if page_url.startswith(("https://", "http://")) and len(page_url) <= 200:
+        buttons.append([{"text": "View Details on PulsePath →", "url": page_url}])
 
     return text, {"inline_keyboard": buttons} if buttons else {}
 
@@ -171,6 +171,8 @@ def main() -> int:
     if not args.dry_run and (not token or not chat_id):
         print("Skipping send: TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID not set in environment.")
         return 0
+    if not args.dry_run and not (chat_id.startswith("@") or chat_id.startswith("-")):
+        print("NOTE: TELEGRAM_CHAT_ID usually starts with '@' (public channel) or '-100' (private channel ID).", file=sys.stderr)
 
     sent_count = 0
     for kind, item_id, text, markup in pending:
@@ -182,13 +184,21 @@ def main() -> int:
         try:
             res = send_telegram_message(token, chat_id, text, markup)
             if not res.get("ok"):
-                print(f"WARN: Telegram API returned ok=false for {item_id}", file=sys.stderr)
+                print(f"WARN: Telegram API returned ok=false for {item_id}: {res.get('description', 'unknown')}", file=sys.stderr)
                 continue
             if kind == "job":
                 posted_jobs.add(item_id)
             else:
                 posted_notes.add(item_id)
             sent_count += 1
+        except urllib.error.HTTPError as exc:
+            err_body = ""
+            try:
+                err_json = json.loads(exc.read().decode("utf-8", "replace"))
+                err_body = err_json.get("description", "")
+            except Exception:
+                pass
+            print(f"WARN: Failed to post {item_id}: HTTP {exc.code} — {err_body or exc.reason}", file=sys.stderr)
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
             print(f"WARN: Failed to post {item_id}: {exc}", file=sys.stderr)
 

@@ -110,11 +110,28 @@ def fetch_feed_items(url: str, timeout: int = 12) -> list[dict]:
     return items
 
 
-def matches_keywords(text: str, keywords: list[str]) -> bool:
-    if not keywords:
-        return True
+EXCLUDE_NEWS_WORDS = (
+    "dies", "died", "death", "accident", "murder", "killed", "arrested",
+    "assault", "suicide", "obituary", "rape", "crime", "injured", "crashes",
+)
+
+JOB_SIGNAL_WORDS = (
+    "recruit", "vacancy", "vacancies", "notification", "apply", "application",
+    "exam", "admit card", "result", "answer key", "allotment", "counsel",
+    "walk-in", "hiring", "posts", "opening", "merit list", "cutoff", "cut-off",
+    "syllabus", "registration", "shortlist", "interview",
+)
+
+
+def matches_keywords(text: str, keywords: list[str], feed_type: str = "") -> bool:
     low = text.lower()
-    return any(k.lower() in low for k in keywords)
+    if any(bad in low for bad in EXCLUDE_NEWS_WORDS):
+        return False
+    if keywords and not any(k.lower() in low for k in keywords):
+        return False
+    if feed_type == "job_news" and not any(sig in low for sig in JOB_SIGNAL_WORDS):
+        return False
+    return True
 
 
 def main() -> int:
@@ -162,7 +179,7 @@ def main() -> int:
                 if added_from_feed >= 5:
                     break
                 blob = f"{item['title']} {item['summary']}"
-                if not matches_keywords(blob, keywords):
+                if not matches_keywords(blob, keywords, feed_type):
                     continue
 
                 norm_title = re.sub(r"\W+", "", item["title"].lower())
