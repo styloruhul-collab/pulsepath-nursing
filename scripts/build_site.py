@@ -367,10 +367,13 @@ def render_job_card(job: dict, prefix: str) -> str:
         job.get("location", ""),
         job.get("qualification", ""),
     ])
-    cat_attr = f"{emp} {job.get('category', '')}".lower()
+    is_wb = bool(job.get("priority")) or state.lower() == "west bengal"
+    wb_badge = '<span class="badge badge-warn">⭐ WB Priority</span>' if is_wb else ""
+    cat_attr = f"{emp} {job.get('category', '')} {'west-bengal wb-priority' if is_wb else ''}".lower()
     return f"""
     <article class="card" data-item data-id="job-{esc(job['id'])}" data-category="{esc(cat_attr)}" data-state="{esc(state.lower())}" data-search="{esc(search_blob)}">
       <div class="card-top">
+        {wb_badge}
         <span class="badge {emp_cls}">{esc(emp)}</span>
         <span class="badge {status_cls}">{esc(job.get("status", "Open"))}</span>
       </div>
@@ -635,6 +638,7 @@ def build_jobs(config, log, jobs, sources, lookup_index):
 
     pills = [
         '<button class="pill active" type="button" data-filter-pill="all">All Types</button>',
+        '<button class="pill" type="button" data-filter-pill="wb-priority">⭐ West Bengal</button>',
         '<button class="pill" type="button" data-filter-pill="permanent">Permanent Govt</button>',
         '<button class="pill" type="button" data-filter-pill="contractual">Contractual / NHM</button>',
         '<button class="pill" type="button" data-filter-pill="semi-govt">Semi-Govt / Autonomous</button>',
@@ -1275,7 +1279,10 @@ def main():
 
     write_file(".nojekyll", "")
 
-    jobs_sorted = sorted(jobs, key=lambda x: x.get("posted_date", ""), reverse=True)
+    jobs_sorted = sorted(
+        jobs,
+        key=lambda x: (0 if (x.get("priority") or (x.get("state") or "").lower() == "west bengal") else 1, -(int((x.get("posted_date") or "0000-00-00")[:10].replace("-", "") or 0))),
+    )
     notes_sorted = sorted(notes, key=lambda x: x.get("date", ""), reverse=True)
 
     all_mcqs = []

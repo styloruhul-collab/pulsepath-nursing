@@ -150,6 +150,21 @@ def is_near_duplicate(title: str, existing_token_sets: list[set[str]], threshold
     return False
 
 
+WB_DETECT_WORDS = (
+    "west bengal", "wbhrb", "wbhealth", "wb health", "swasthya bhawan",
+    "kolkata", "kalyani", "cmoh", "dhfws", "sskm", "rg kar", "r.g. kar",
+    "nrs medical", "joka", "howrah", "hooghly", "siliguri", "darjeeling",
+    "durgapur", "asansol", "malda", "murshidabad", "nadia", "burdwan",
+    "bardhaman", "bankura", "medinipur", "jalpaiguri", "cooch behar",
+    "purulia", "birbhum", "kmc", "24 parganas", "alipurduar", "kalimpong",
+)
+
+
+def is_west_bengal(text: str) -> bool:
+    low = text.lower()
+    return any(w in low for w in WB_DETECT_WORDS)
+
+
 def matches_keywords(text: str, keywords: list[str], feed_type: str = "") -> bool:
     low = text.lower()
     if any(bad in low for bad in EXCLUDE_NEWS_WORDS):
@@ -189,7 +204,12 @@ def main() -> int:
     feed_errors: list[str] = []
 
     if not args.skip_feeds:
-        for feed in sources.get("feeds", []):
+        # Process West Bengal / high-priority feeds FIRST
+        feeds_sorted = sorted(
+            sources.get("feeds", []),
+            key=lambda f: 0 if f.get("priority") == "high" else 1,
+        )
+        for feed in feeds_sorted:
             if not feed.get("enabled", True):
                 continue
             feeds_checked += 1
@@ -201,10 +221,11 @@ def main() -> int:
 
             keywords = feed.get("keywords", [])
             feed_type = feed.get("type", "job_news")
+            max_items = int(feed.get("max_items", 5))
             added_from_feed = 0
 
             for item in items:
-                if added_from_feed >= 5:
+                if added_from_feed >= max_items:
                     break
                 blob = f"{item['title']} {item['summary']}"
                 if not matches_keywords(blob, keywords, feed_type):
@@ -232,15 +253,18 @@ def main() -> int:
                     clean_summary = f"Automated update from {feed.get('name', 'RSS feed')}. Open the original link to verify full details."
 
                 category = "Job News" if feed_type == "job_news" else "Health Update"
+                wb_hit = feed.get("region") == "West Bengal" or is_west_bengal(blob)
+                emp_label = "Contractual Govt" if ("contract" in blob.lower() or "walk-in" in blob.lower() or "cho" in blob.lower() or "cmoh" in blob.lower() or "dhfws" in blob.lower()) else ("Permanent Govt" if ("wbhrb" in blob.lower() or "permanent" in blob.lower() or "rrb" in blob.lower() or "esic" in blob.lower()) else "Job Alert")
                 jobs.append({
                     "id": f"auto-{digest}",
                     "slug": f"{slugify(item['title'], 56)}-{digest}",
                     "title": item["title"][:140],
                     "organization": feed.get("name", "News Source"),
-                    "category": category,
-                    "employment_type": "Contractual / News" if feed_type == "job_news" else "Official Update",
-                    "state": "All India" if feed_type == "job_news" else "Global / Official",
-                    "location": "India" if feed_type == "job_news" else "Global / Official",
+                    "category": "West Bengal" if wb_hit else category,
+                    "employment_type": emp_label if feed_type == "job_news" else "Official Update",
+                    "state": "West Bengal" if wb_hit else ("All India" if feed_type == "job_news" else "Global / Official"),
+                    "location": "West Bengal" if wb_hit else ("India" if feed_type == "job_news" else "Global / Official"),
+                    "priority": wb_hit,
                     "qualification": "Check original announcement",
                     "pay_scale": "See official notification",
                     "vacancies": "Verify at source",
@@ -265,15 +289,15 @@ def main() -> int:
                 new_jobs_added += 1
                 added_from_feed += 1
 
-    # Prune excessive old automated entries while keeping all curated/portal trackers
-    max_auto = int(config.get("automation", {}).get("max_auto_jobs_kept", 60))
-    curated = [j for j in jobs if not j.get("is_automated")]
-    automated = sorted(
-        [j for j in jobs if j.get("is_automated")],
+    # Prune excessive old automated entries while keeping ALL curated & priority WB entries
+    max_auto = int(config.get("automation", {}).get("max_auto_jobs_kept", 100))
+    keep_always = [j for j in jobs if not j.get("is_automated") or j.get("priority")]
+    automated_other = sorted(
+        [j for j in jobs if j.get("is_automated") and not j.get("priority")],
         key=lambda x: x.get("posted_date", ""),
         reverse=True,
     )[:max_auto]
-    jobs = curated + automated
+    jobs = keep_always + automated_other
 
     # Update statuses based on last_date
     expired_marked = 0

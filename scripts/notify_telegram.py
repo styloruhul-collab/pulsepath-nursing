@@ -80,8 +80,10 @@ def format_job_alert(job: dict, base_url: str) -> tuple[str, dict]:
     apply_url = job.get("apply_url") or job.get("official_url") or page_url
     pdf_url = job.get("notification_pdf_url") or job.get("official_url") or page_url
 
+    is_wb = bool(job.get("priority")) or (job.get("state") or "").lower() == "west bengal"
+    header = "🔥 <b>WEST BENGAL PRIORITY NURSING ALERT</b>" if is_wb else "🚨 <b>NEW NURSING ALERT</b>"
     text = (
-        f"🚨 <b>NEW NURSING ALERT</b>\n"
+        f"{header}\n"
         f"<b>{title}</b>\n\n"
         f"🏥 <b>Org:</b> {org}\n"
         f"🏷 <b>Type:</b> {emp}\n"
@@ -148,7 +150,10 @@ def main() -> int:
         print(f"Seeded posted_history.json ({len(history['jobs'])} jobs, {len(history['notes'])} notes marked sent).")
         return 0
 
-    new_jobs = [j for j in jobs if j["id"] not in posted_jobs and j.get("status") != "Expired"]
+    new_jobs = sorted(
+        [j for j in jobs if j["id"] not in posted_jobs and j.get("status") != "Expired"],
+        key=lambda x: (0 if (x.get("priority") or (x.get("state") or "").lower() == "west bengal") else 1, -(int((x.get("posted_date") or "0000-00-00")[:10].replace("-", "") or 0))),
+    )
     new_notes = [n for n in notes if args.include_notes and n["id"] not in posted_notes]
 
     pending: list[tuple[str, str, str, dict]] = []

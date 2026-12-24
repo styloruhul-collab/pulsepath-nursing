@@ -388,7 +388,8 @@
       "WBHRB conducts permanent Staff Nurse Grade II drives; WB Health Career page posts contractual CHO/CMOH district PDFs.",
       "Check Bengali/Nepali language requirement inside each official advertisement."
     ],
-    "summary": "Official West Bengal tracker for WBHRB permanent Staff Nurse and district contractual CMOH/NHM nursing circulars."
+    "summary": "Official West Bengal tracker for WBHRB permanent Staff Nurse and district contractual CMOH/NHM nursing circulars.",
+    "priority": true
   },
   {
     "id": "tamil-nadu-mrb-nursing",
@@ -708,5 +709,86 @@
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
     "summary": "AIIMS NORCET 11 Seat Allotment Result 2026 OUT: Download Nursing Officer Merit List PDF at aiimsexams.ac.in Jagran Josh"
+  },
+  {
+    "id": "wb-aiims-kalyani-tracker",
+    "slug": "aiims-kalyani-west-bengal-nursing-officer-jobs",
+    "title": "AIIMS Kalyani (West Bengal) — Nursing Officer & Tutor Tracker",
+    "organization": "AIIMS Kalyani (Institute of National Importance)",
+    "category": "West Bengal",
+    "employment_type": "Semi-Govt / Autonomous",
+    "state": "West Bengal",
+    "location": "Kalyani, Nadia, West Bengal",
+    "priority": true,
+    "qualification": "B.Sc Nursing / Post Basic B.Sc / GNM (2 yrs exp) + Registration",
+    "pay_scale": "Level 7 (Permanent) / Consolidated (Project Contractual)",
+    "vacancies": "Per official AIIMS Kalyani PDF",
+    "posted_date": "2026-12-24",
+    "last_date": "2027-06-30",
+    "status": "Open Portal",
+    "notification_pdf_url": "https://aiimskalyani.edu.in/",
+    "apply_url": "https://aiimskalyani.edu.in/",
+    "official_url": "https://aiimskalyani.edu.in/",
+    "source_name": "AIIMS Kalyani Official",
+    "is_portal_tracker": true,
+    "highlights": [
+      "West Bengal's premier autonomous AIIMS campus in Kalyani, Nadia.",
+      "Monitors permanent NORCET seats plus campus-level contractual nurse, tutor, and ICMR project nurse PDFs."
+    ],
+    "summary": "Priority West Bengal tracker for AIIMS Kalyani Nursing Officer, Tutor, and contractual research nurse recruitment notices."
+  },
+  {
+    "id": "wb-cmoh-dhfws-districts-tracker",
+    "slug": "west-bengal-cmoh-dhfws-23-districts-contractual-nurse",
+    "title": "WB CMOH / DHFWS — All 23 Districts Contractual Staff Nurse & CHO",
+    "organization": "Dept. of Health & Family Welfare, Govt of West Bengal",
+    "category": "West Bengal",
+    "employment_type": "Contractual Govt",
+    "state": "West Bengal",
+    "location": "All 23 WB Districts (Howrah, Hooghly, Nadia, Siliguri, Malda, etc.)",
+    "priority": true,
+    "qualification": "GNM / B.Sc Nursing + WBNC Registration (check district PDF)",
+    "pay_scale": "WB NHM / XV-FC / NUHM Consolidated Monthly Pay",
+    "vacancies": "District-wise rolling PDFs",
+    "posted_date": "2026-12-24",
+    "last_date": "2027-06-30",
+    "status": "Open Portal",
+    "notification_pdf_url": "https://www.wbhealth.gov.in/pages/career",
+    "apply_url": "https://www.wbhealth.gov.in/pages/career",
+    "official_url": "https://www.wbhealth.gov.in/pages/career",
+    "source_name": "Swasthya Bhawan / WB Health",
+    "is_portal_tracker": true,
+    "highlights": [
+      "Official Swasthya Bhawan recruitment feed posting daily district CMOH/DHFWS contractual Staff Nurse, GNM, ANM & CHO PDFs.",
+      "Covers Kolkata, North/South 24 Parganas, Howrah, Hooghly, Nadia, Murshidabad, Malda, Bardhaman, Bankura, Medinipur, Darjeeling, Jalpaiguri, Cooch Behar, Birbhum & Purulia."
+    ],
+    "summary": "Priority West Bengal district-wise tracker for contractual Staff Nurse, Community Health Officer (CHO), and NUHM walk-in PDFs."
+  },
+  {
+    "id": "wb-kmc-kolkata-nuhm-tracker",
+    "slug": "kmc-kolkata-nuhm-staff-nurse-semi-govt-tracker",
+    "title": "KMC Kolkata & Municipal Hospitals — NUHM Staff Nurse Tracker",
+    "organization": "Kolkata Municipal Corporation (KMC) / Semi-Govt Urban Health",
+    "category": "West Bengal",
+    "employment_type": "Semi-Govt / Autonomous",
+    "state": "West Bengal",
+    "location": "Kolkata, West Bengal",
+    "priority": true,
+    "qualification": "GNM / B.Sc Nursing + West Bengal Nursing Council (WBNC)",
+    "pay_scale": "Consolidated Urban Health / Municipal Scale",
+    "vacancies": "Per official KMC notice PDF",
+    "posted_date": "2026-12-24",
+    "last_date": "2027-06-30",
+    "status": "Open Portal",
+    "notification_pdf_url": "https://www.kmcgov.in/",
+    "apply_url": "https://www.kmcgov.in/",
+    "official_url": "https://www.kmcgov.in/",
+    "source_name": "KMC Kolkata Official",
+    "is_portal_tracker": true,
+    "highlights": [
+      "Tracks Kolkata Municipal Corporation (KMC) and urban municipal corporation NUHM Staff Nurse / ANM / Health Officer contractual PDFs.",
+      "Also watch ESIC Joka (Kolkata) on the ESIC central recruitment portal."
+    ],
+    "summary": "Priority Kolkata semi-government municipal recruitment tracker for urban NUHM Staff Nurse and walk-in contractual notices."
   }
 ]

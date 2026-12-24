@@ -1,32 +1,96 @@
 {
-  "description": "Verified RSS/Atom feeds and official portals monitored by scripts/update_daily.py.",
+  "description": "Instant-alert RSS feeds & official portals monitored every 5 minutes (West Bengal Priority First).",
   "feeds": [
     {
-      "id": "who-news",
-      "name": "World Health Organization — News",
-      "url": "https://www.who.int/rss-feeds/news-english.xml",
-      "type": "health_update",
-      "keywords": ["nurse", "nursing", "midwif", "health workforce", "immunization", "vaccine", "infection"],
+      "id": "wb-nursing-wbhrb-cmoh",
+      "name": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
+      "url": "https://news.google.com/rss/search?q=(WBHRB+OR+%22WB+Health%22+OR+CMOH+OR+DHFWS+OR+%22AIIMS+Kalyani%22+OR+%22ESIC+Joka%22+OR+%22Swasthya+Bhawan%22+OR+KMC)+(%22staff+nurse%22+OR+%22nursing+officer%22+OR+nurse+OR+CHO+OR+ANM+OR+GNM)+recruitment&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "job_news",
+      "region": "West Bengal",
+      "priority": "high",
+      "max_items": 6,
+      "keywords": ["west bengal", "wbhrb", "wb health", "wbhealth", "kolkata", "kalyani", "cmoh", "dhfws", "joka", "kmc", "nuhm", "nurse", "nursing", "cho", "anm", "gnm"],
       "enabled": true
     },
     {
-      "id": "google-news-nursing-jobs-india",
-      "name": "Nursing Recruitment News (India)",
-      "url": "https://news.google.com/rss/search?q=(%22staff+nurse%22+OR+%22nursing+officer%22+OR+NORCET+OR+%22ESIC+nursing%22+OR+%22RRB+nursing%22+OR+%22CHO+recruitment%22)+India&hl=en-IN&gl=IN&ceid=IN:en",
+      "id": "wb-district-contractual-jobs",
+      "name": "West Bengal District & Contractual Nurse Alerts",
+      "url": "https://news.google.com/rss/search?q=%22West+Bengal%22+(%22staff+nurse%22+OR+%22nursing+officer%22+OR+%22community+health+officer%22+OR+GNM+OR+ANM)+(recruitment+OR+vacancy+OR+walk-in+OR+contractual+OR+notification)&hl=en-IN&gl=IN&ceid=IN:en",
       "type": "job_news",
-      "keywords": ["nurse", "nursing", "norcet", "esic", "rrb", "nhm", "cho", "recruitment", "vacancy", "staff nurse", "aiims", "contractual", "pgimer", "jipmer"],
+      "region": "West Bengal",
+      "priority": "high",
+      "max_items": 6,
+      "keywords": ["west bengal", "kolkata", "howrah", "hooghly", "nadia", "murshidabad", "malda", "siliguri", "darjeeling", "bardhaman", "burdwan", "bankura", "medinipur", "jalpaiguri", "purulia", "birbhum", "nurse", "nursing", "cho", "anm", "gnm"],
+      "enabled": true
+    },
+    {
+      "id": "aiims-autonomous-nursing",
+      "name": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
+      "url": "https://news.google.com/rss/search?q=(AIIMS+OR+NORCET+OR+PGIMER+OR+JIPMER+OR+NIMHANS+OR+SGPGI)+(%22nursing+officer%22+OR+%22staff+nurse%22+OR+nurse)+(recruitment+OR+notification+OR+result+OR+allotment+OR+vacancy)&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "job_news",
+      "region": "All India",
+      "priority": "normal",
+      "max_items": 4,
+      "keywords": ["aiims", "norcet", "pgimer", "jipmer", "nimhans", "sgpgi", "nurse", "nursing"],
+      "enabled": true
+    },
+    {
+      "id": "esic-rrb-central-nursing",
+      "name": "ESIC / RRB / Central Govt Nursing Jobs",
+      "url": "https://news.google.com/rss/search?q=(ESIC+OR+RRB+OR+Railway+OR+DSSSB+OR+UPPSC)+(%22nursing+officer%22+OR+%22nursing+superintendent%22+OR+%22staff+nurse%22)+(recruitment+OR+vacancy+OR+notification+OR+%22answer+key%22+OR+result)&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "job_news",
+      "region": "All India",
+      "priority": "normal",
+      "max_items": 4,
+      "keywords": ["esic", "rrb", "railway", "dsssb", "uppsc", "nurse", "nursing"],
+      "enabled": true
+    },
+    {
+      "id": "nhm-cho-contractual-india",
+      "name": "NHM / CHO / Contractual Nursing (All India)",
+      "url": "https://news.google.com/rss/search?q=(NHM+OR+CHO+OR+contractual)+(%22staff+nurse%22+OR+%22nursing+officer%22+OR+%22community+health+officer%22)+(recruitment+OR+vacancy+OR+notification+OR+walk-in)+India&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "job_news",
+      "region": "All India",
+      "priority": "normal",
+      "max_items": 4,
+      "keywords": ["nhm", "cho", "contractual", "nurse", "nursing"],
+      "enabled": true
+    },
+    {
+      "id": "psu-defence-nursing",
+      "name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
+      "url": "https://news.google.com/rss/search?q=(%22Military+Nursing%22+OR+MNS+OR+SAIL+OR+BHEL+OR+NTPC+OR+ONGC+OR+NLC+OR+%22Coal+India%22+OR+HAL)+(nurse+OR+nursing+OR+paramedical)+(recruitment+OR+vacancy+OR+notification)&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "job_news",
+      "region": "All India",
+      "priority": "normal",
+      "max_items": 4,
+      "keywords": ["mns", "military nursing", "sail", "bhel", "ntpc", "ongc", "nlc", "coal india", "hal", "nurse", "nursing", "paramedical"],
+      "enabled": true
+    },
+    {
+      "id": "who-news",
+      "name": "World Health Organization — Official News",
+      "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "type": "health_update",
+      "region": "Global",
+      "priority": "normal",
+      "max_items": 2,
+      "keywords": ["nurse", "nursing", "midwif", "health workforce", "immunization", "vaccine", "infection"],
       "enabled": true
     }
   ],
   "official_portals": [
+    { "name": "WB Health Career & CMOH PDFs", "url": "https://www.wbhealth.gov.in/pages/career", "category": "⭐ West Bengal Priority" },
+    { "name": "WBHRB (Staff Nurse Grade II)", "url": "https://www.wbhrb.in/", "category": "⭐ West Bengal Priority" },
+    { "name": "AIIMS Kalyani (West Bengal)", "url": "https://aiimskalyani.edu.in/", "category": "⭐ West Bengal / Autonomous" },
+    { "name": "KMC Kolkata (NUHM / Semi-Govt)", "url": "https://www.kmcgov.in/", "category": "⭐ West Bengal / Municipal" },
     { "name": "AIIMS Exams (NORCET)", "url": "https://www.aiimsexams.ac.in/", "category": "Autonomous / Central" },
-    { "name": "ESIC Recruitments", "url": "https://www.esic.gov.in/recruitments", "category": "Central Govt" },
+    { "name": "ESIC Recruitments (incl. Joka WB)", "url": "https://www.esic.gov.in/recruitments", "category": "Central Govt" },
     { "name": "Indian Railways (RRB)", "url": "https://indianrailways.gov.in/", "category": "Central Govt" },
     { "name": "PGIMER Chandigarh", "url": "https://pgimer.edu.in/", "category": "Semi-Govt / Autonomous" },
     { "name": "JIPMER Puducherry", "url": "https://jipmer.edu.in/", "category": "Semi-Govt / Autonomous" },
     { "name": "NIMHANS Bengaluru", "url": "https://nimhans.ac.in/", "category": "Semi-Govt / Autonomous" },
-    { "name": "DSSSB (Delhi)", "url": "https://dsssb.delhi.gov.in/", "category": "State Govt" },
-    { "name": "National Health Mission", "url": "https://nhm.gov.in/", "category": "Contractual / NHM" },
-    { "name": "Indian Nursing Council", "url": "https://www.indiannursingcouncil.org/", "category": "Official Body" }
+    { "name": "National Health Mission (NHM)", "url": "https://nhm.gov.in/", "category": "Contractual / NHM" },
+    { "name": "Indian Nursing Council (INC)", "url": "https://www.indiannursingcouncil.org/", "category": "Official Body" }
   ]
 }
