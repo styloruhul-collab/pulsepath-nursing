@@ -1,13 +1,13 @@
 {
-  "last_research_utc": "2026-12-24T09:14:13Z",
-  "last_verify_utc": null,
+  "last_research_utc": "2026-12-24T09:14:59Z",
+  "last_verify_utc": "2026-12-24T09:15:37Z",
   "portals_checked": [
     {
       "id": "wbhealth-career",
       "name": "WB Health Career & CMOH (Swasthya Bhawan)",
       "status": "skipped",
       "found": 0,
-      "note": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
+      "note": "<urlopen error timed out>"
     },
     {
       "id": "aiims-exams-recruitments",
@@ -21,21 +21,21 @@
       "name": "JIPMER Puducherry Jobs",
       "status": "skipped",
       "found": 0,
-      "note": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+      "note": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     },
     {
       "id": "esic-recruitments",
       "name": "ESIC Recruitments",
-      "status": "ok",
+      "status": "skipped",
       "found": 0,
-      "note": ""
+      "note": "<urlopen error timed out>"
     },
     {
       "id": "tn-mrb-notifications",
       "name": "Tamil Nadu MRB Notifications",
       "status": "skipped",
       "found": 0,
-      "note": "<urlopen error [Errno 11002] getaddrinfo failed>"
+      "note": "<urlopen error timed out>"
     }
   ],
   "candidates_queued": 0,
