@@ -7,7 +7,13 @@
     "date": "2026-12-24",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["NORCET", "ESIC", "RRB", "Lab Values", "NCLEX"],
+    "tags": [
+      "NORCET",
+      "ESIC",
+      "RRB",
+      "Lab Values",
+      "NCLEX"
+    ],
     "summary": "A quick-reference cheat sheet covering CBC, serum electrolytes, ABG values, coagulation panels, and critical numbers that require immediate physician notification.",
     "key_points": [
       "Always treat the patient first, not just the lab value — assess airway, breathing, circulation, and symptoms while preparing notification.",
@@ -17,20 +23,72 @@
     ],
     "table": {
       "caption": "Core Reference Ranges (Adult)",
-      "headers": ["Test", "Normal Range", "Key Clinical Note"],
+      "headers": [
+        "Test",
+        "Normal Range",
+        "Key Clinical Note"
+      ],
       "rows": [
-        ["WBC", "4,000 – 11,000 /µL", "High in infection/stress; <4,000 neutropenia precautions"],
-        ["Hemoglobin (M / F)", "13.5–17.5 / 12.0–15.5 g/dL", "Assess fatigue, pallor, tachycardia, SpO₂"],
-        ["Platelets", "150,000 – 400,000 /µL", "Avoid IM injections & rectal temps if very low"],
-        ["Sodium (Na⁺)", "135 – 145 mEq/L", "Watch neurological status (confusion, seizures)"],
-        ["Potassium (K⁺)", "3.5 – 5.0 mEq/L", "Always place on cardiac monitor if abnormal"],
-        ["Calcium (Total)", "8.5 – 10.5 mg/dL", "Hypocalcemia → Chvostek's & Trousseau's signs"],
-        ["pH (Arterial)", "7.35 – 7.45", "<7.35 acidemia; >7.45 alkalemia"],
-        ["PaCO₂", "35 – 45 mmHg", "Respiratory component (inverse relationship with pH)"],
-        ["HCO₃⁻", "22 – 26 mEq/L", "Metabolic component (same direction as pH)"],
-        ["INR", "0.8 – 1.1", "Warfarin goal typically 2.0–3.0 (higher for mech. valves)"],
-        ["aPTT", "25 – 35 sec", "Heparin infusion monitoring; antidote: protamine sulfate"],
-        ["Serum Creatinine", "0.6 – 1.2 mg/dL", "Most specific routine marker of kidney function"]
+        [
+          "WBC",
+          "4,000 – 11,000 /µL",
+          "High in infection/stress; <4,000 neutropenia precautions"
+        ],
+        [
+          "Hemoglobin (M / F)",
+          "13.5–17.5 / 12.0–15.5 g/dL",
+          "Assess fatigue, pallor, tachycardia, SpO₂"
+        ],
+        [
+          "Platelets",
+          "150,000 – 400,000 /µL",
+          "Avoid IM injections & rectal temps if very low"
+        ],
+        [
+          "Sodium (Na⁺)",
+          "135 – 145 mEq/L",
+          "Watch neurological status (confusion, seizures)"
+        ],
+        [
+          "Potassium (K⁺)",
+          "3.5 – 5.0 mEq/L",
+          "Always place on cardiac monitor if abnormal"
+        ],
+        [
+          "Calcium (Total)",
+          "8.5 – 10.5 mg/dL",
+          "Hypocalcemia → Chvostek's & Trousseau's signs"
+        ],
+        [
+          "pH (Arterial)",
+          "7.35 – 7.45",
+          "<7.35 acidemia; >7.45 alkalemia"
+        ],
+        [
+          "PaCO₂",
+          "35 – 45 mmHg",
+          "Respiratory component (inverse relationship with pH)"
+        ],
+        [
+          "HCO₃⁻",
+          "22 – 26 mEq/L",
+          "Metabolic component (same direction as pH)"
+        ],
+        [
+          "INR",
+          "0.8 – 1.1",
+          "Warfarin goal typically 2.0–3.0 (higher for mech. valves)"
+        ],
+        [
+          "aPTT",
+          "25 – 35 sec",
+          "Heparin infusion monitoring; antidote: protamine sulfate"
+        ],
+        [
+          "Serum Creatinine",
+          "0.6 – 1.2 mg/dL",
+          "Most specific routine marker of kidney function"
+        ]
       ]
     },
     "mnemonic": {
@@ -70,7 +128,12 @@
     "date": "2026-12-23",
     "read_time": "6 min read",
     "difficulty": "High-Yield",
-    "tags": ["Med-Surg", "NORCET", "ECG", "Electrolytes"],
+    "tags": [
+      "Med-Surg",
+      "NORCET",
+      "ECG",
+      "Electrolytes"
+    ],
     "summary": "Master sodium, potassium, and calcium imbalances using classic bedside signs, hallmark ECG waveforms, and safe IV administration rules.",
     "key_points": [
       "Potassium safety rule: NEVER administer potassium chloride (KCl) as an IV push — always dilute and infuse via an infusion pump (typical peripheral max ~10 mEq/hr).",
@@ -80,13 +143,37 @@
     ],
     "table": {
       "caption": "Electrolyte Imbalance Quick Matrix",
-      "headers": ["Imbalance", "Hallmark Signs / ECG", "Key Nursing Intervention"],
+      "headers": [
+        "Imbalance",
+        "Hallmark Signs / ECG",
+        "Key Nursing Intervention"
+      ],
       "rows": [
-        ["Hypokalemia (<3.5)", "Muscle weakness, cramps, ileus, flat T wave, U wave", "Replace K⁺ safely via pump; monitor Mg²⁺ and digoxin toxicity"],
-        ["Hyperkalemia (>5.0)", "Peaked T waves, widened QRS, weakness, paresthesias", "Calcium gluconate stabilizes myocardium; insulin+dextrose shifts K⁺ into cells"],
-        ["Hyponatremia (<135)", "Confusion, nausea, headache, seizures", "Fluid restriction if hypervolemic; seizure precautions; strict I&O"],
-        ["Hypernatremia (>145)", "Thirst, dry mucous membranes, restlessness, agitation", "Monitor free water deficit; gradual correction with hypotonic fluids as ordered"],
-        ["Hypocalcemia (<8.5)", "Chvostek's & Trousseau's signs, tetany, prolonged QT", "Keep airway equipment & IV calcium gluconate at bedside post-thyroidectomy"]
+        [
+          "Hypokalemia (<3.5)",
+          "Muscle weakness, cramps, ileus, flat T wave, U wave",
+          "Replace K⁺ safely via pump; monitor Mg²⁺ and digoxin toxicity"
+        ],
+        [
+          "Hyperkalemia (>5.0)",
+          "Peaked T waves, widened QRS, weakness, paresthesias",
+          "Calcium gluconate stabilizes myocardium; insulin+dextrose shifts K⁺ into cells"
+        ],
+        [
+          "Hyponatremia (<135)",
+          "Confusion, nausea, headache, seizures",
+          "Fluid restriction if hypervolemic; seizure precautions; strict I&O"
+        ],
+        [
+          "Hypernatremia (>145)",
+          "Thirst, dry mucous membranes, restlessness, agitation",
+          "Monitor free water deficit; gradual correction with hypotonic fluids as ordered"
+        ],
+        [
+          "Hypocalcemia (<8.5)",
+          "Chvostek's & Trousseau's signs, tetany, prolonged QT",
+          "Keep airway equipment & IV calcium gluconate at bedside post-thyroidectomy"
+        ]
       ]
     },
     "mnemonic": {
@@ -126,7 +213,13 @@
     "date": "2026-12-22",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["ABG", "ICU", "NORCET", "ESIC", "Critical Care"],
+    "tags": [
+      "ABG",
+      "ICU",
+      "NORCET",
+      "ESIC",
+      "Critical Care"
+    ],
     "summary": "Decode any arterial blood gas question in under 20 seconds with the ROME rule, compensation checks, and three worked exam examples.",
     "key_points": [
       "Step 1: Check pH (7.35–7.45). Below 7.35 = acidosis; above 7.45 = alkalosis.",
@@ -136,13 +229,43 @@
     ],
     "table": {
       "caption": "Worked ABG Exam Cases",
-      "headers": ["pH", "PaCO₂", "HCO₃⁻", "Interpretation"],
+      "headers": [
+        "pH",
+        "PaCO₂",
+        "HCO₃⁻",
+        "Interpretation"
+      ],
       "rows": [
-        ["7.28", "56 mmHg", "24 mEq/L", "Uncompensated Respiratory Acidosis (e.g., COPD, opioid overdose)"],
-        ["7.50", "28 mmHg", "23 mEq/L", "Uncompensated Respiratory Alkalosis (e.g., hyperventilation, anxiety)"],
-        ["7.26", "39 mmHg", "16 mEq/L", "Uncompensated Metabolic Acidosis (e.g., DKA, severe diarrhea)"],
-        ["7.31", "54 mmHg", "30 mEq/L", "Partially Compensated Respiratory Acidosis"],
-        ["7.38", "30 mmHg", "18 mEq/L", "Fully Compensated Metabolic Acidosis (pH <7.40 favors acidosis)"]
+        [
+          "7.28",
+          "56 mmHg",
+          "24 mEq/L",
+          "Uncompensated Respiratory Acidosis (e.g., COPD, opioid overdose)"
+        ],
+        [
+          "7.50",
+          "28 mmHg",
+          "23 mEq/L",
+          "Uncompensated Respiratory Alkalosis (e.g., hyperventilation, anxiety)"
+        ],
+        [
+          "7.26",
+          "39 mmHg",
+          "16 mEq/L",
+          "Uncompensated Metabolic Acidosis (e.g., DKA, severe diarrhea)"
+        ],
+        [
+          "7.31",
+          "54 mmHg",
+          "30 mEq/L",
+          "Partially Compensated Respiratory Acidosis"
+        ],
+        [
+          "7.38",
+          "30 mmHg",
+          "18 mEq/L",
+          "Fully Compensated Metabolic Acidosis (pH <7.40 favors acidosis)"
+        ]
       ]
     },
     "mnemonic": {
@@ -171,7 +294,13 @@
     "date": "2026-12-21",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["Pharmacology", "NORCET", "RRB", "ESIC", "Antidotes"],
+    "tags": [
+      "Pharmacology",
+      "NORCET",
+      "RRB",
+      "ESIC",
+      "Antidotes"
+    ],
     "summary": "A rapid-revision table of the most frequently tested drug antidotes, toxicity warning signs, and bedside nursing precautions.",
     "key_points": [
       "Antidote questions appear in almost every central and state nursing officer exam — memorize pairs actively.",
@@ -180,17 +309,57 @@
     ],
     "table": {
       "caption": "Must-Know Drug & Antidote Table",
-      "headers": ["Drug / Toxin", "Specific Antidote", "Classic Toxicity Clue"],
+      "headers": [
+        "Drug / Toxin",
+        "Specific Antidote",
+        "Classic Toxicity Clue"
+      ],
       "rows": [
-        ["Heparin (UFH)", "Protamine sulfate", "Elevated aPTT, bleeding, hematuria"],
-        ["Warfarin", "Vitamin K (Phytonadione)", "High INR, ecchymosis, epistaxis"],
-        ["Opioids (Morphine)", "Naloxone (Narcan)", "RR <12/min, pinpoint pupils, sedation"],
-        ["Paracetamol (Acetaminophen)", "N-acetylcysteine (NAC)", "Hepatotoxicity (elevated AST/ALT)"],
-        ["Benzodiazepines", "Flumazenil", "Excess sedation, respiratory depression"],
-        ["Magnesium sulfate", "Calcium gluconate (10%)", "Absent patellar reflex, RR <12/min"],
-        ["Digoxin", "Digoxin immune Fab", "Bradycardia, nausea, yellow-green halos"],
-        ["Iron", "Deferoxamine", "GI distress, metabolic acidosis"],
-        ["Organophosphates", "Atropine (+ Pralidoxime)", "SLUDGE (salivation, lacrimation, urination...)"]
+        [
+          "Heparin (UFH)",
+          "Protamine sulfate",
+          "Elevated aPTT, bleeding, hematuria"
+        ],
+        [
+          "Warfarin",
+          "Vitamin K (Phytonadione)",
+          "High INR, ecchymosis, epistaxis"
+        ],
+        [
+          "Opioids (Morphine)",
+          "Naloxone (Narcan)",
+          "RR <12/min, pinpoint pupils, sedation"
+        ],
+        [
+          "Paracetamol (Acetaminophen)",
+          "N-acetylcysteine (NAC)",
+          "Hepatotoxicity (elevated AST/ALT)"
+        ],
+        [
+          "Benzodiazepines",
+          "Flumazenil",
+          "Excess sedation, respiratory depression"
+        ],
+        [
+          "Magnesium sulfate",
+          "Calcium gluconate (10%)",
+          "Absent patellar reflex, RR <12/min"
+        ],
+        [
+          "Digoxin",
+          "Digoxin immune Fab",
+          "Bradycardia, nausea, yellow-green halos"
+        ],
+        [
+          "Iron",
+          "Deferoxamine",
+          "GI distress, metabolic acidosis"
+        ],
+        [
+          "Organophosphates",
+          "Atropine (+ Pralidoxime)",
+          "SLUDGE (salivation, lacrimation, urination...)"
+        ]
       ]
     },
     "mnemonic": {
@@ -219,7 +388,13 @@
     "date": "2026-12-20",
     "read_time": "6 min read",
     "difficulty": "High-Yield",
-    "tags": ["CHO", "NHM", "Community Health", "Pediatrics", "Vaccines"],
+    "tags": [
+      "CHO",
+      "NHM",
+      "Community Health",
+      "Pediatrics",
+      "Vaccines"
+    ],
     "summary": "Core vaccines under India's Universal Immunization Programme (UIP), routes, sites, cold-chain temperatures, and Vaccine Vial Monitor (VVM) stages.",
     "key_points": [
       "Ice-Lined Refrigerator (ILR) temperature range at PHC level is +2°C to +8°C; deep freezers for ice packs and long-term OPV storage operate at -15°C to -25°C.",
@@ -229,15 +404,55 @@
     ],
     "table": {
       "caption": "Key UIP Vaccines — Dose, Route & Site",
-      "headers": ["Vaccine", "Dose", "Route", "Recommended Site"],
+      "headers": [
+        "Vaccine",
+        "Dose",
+        "Route",
+        "Recommended Site"
+      ],
       "rows": [
-        ["BCG (At birth)", "0.05 mL (<1 mo) / 0.1 mL (>1 mo)", "Intradermal (ID)", "Left upper arm"],
-        ["Hepatitis B (Birth)", "0.5 mL", "Intramuscular (IM)", "Anterolateral mid-thigh (left)"],
-        ["OPV (0, 6, 10, 14 wk)", "2 drops", "Oral", "Mouth"],
-        ["Pentavalent (6, 10, 14 wk)", "0.5 mL", "Intramuscular (IM)", "Anterolateral mid-thigh (left)"],
-        ["fIPV (6, 14 wk, 9 mo)", "0.1 mL", "Intradermal (ID)", "Right upper arm"],
-        ["MR (9–12 mo & 16–24 mo)", "0.5 mL", "Subcutaneous (SC)", "Right upper arm"],
-        ["Rotavirus (6, 10, 14 wk)", "5 drops / 2.5 mL (brand-specific)", "Oral", "Mouth"]
+        [
+          "BCG (At birth)",
+          "0.05 mL (<1 mo) / 0.1 mL (>1 mo)",
+          "Intradermal (ID)",
+          "Left upper arm"
+        ],
+        [
+          "Hepatitis B (Birth)",
+          "0.5 mL",
+          "Intramuscular (IM)",
+          "Anterolateral mid-thigh (left)"
+        ],
+        [
+          "OPV (0, 6, 10, 14 wk)",
+          "2 drops",
+          "Oral",
+          "Mouth"
+        ],
+        [
+          "Pentavalent (6, 10, 14 wk)",
+          "0.5 mL",
+          "Intramuscular (IM)",
+          "Anterolateral mid-thigh (left)"
+        ],
+        [
+          "fIPV (6, 14 wk, 9 mo)",
+          "0.1 mL",
+          "Intradermal (ID)",
+          "Right upper arm"
+        ],
+        [
+          "MR (9–12 mo & 16–24 mo)",
+          "0.5 mL",
+          "Subcutaneous (SC)",
+          "Right upper arm"
+        ],
+        [
+          "Rotavirus (6, 10, 14 wk)",
+          "5 drops / 2.5 mL (brand-specific)",
+          "Oral",
+          "Mouth"
+        ]
       ]
     },
     "mnemonic": {
@@ -266,7 +481,13 @@
     "date": "2026-12-19",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["OBG", "Midwifery", "NORCET", "CHO", "Emergencies"],
+    "tags": [
+      "OBG",
+      "Midwifery",
+      "NORCET",
+      "CHO",
+      "Emergencies"
+    ],
     "summary": "Quick side-by-side comparison of antepartum bleeding causes, the 4 Ts of postpartum hemorrhage (PPH), and immediate nursing priorities.",
     "key_points": [
       "Primary PPH is defined as blood loss ≥500 mL within 24 hours after vaginal birth (or ≥1,000 mL after cesarean section).",
@@ -275,13 +496,37 @@
     ],
     "table": {
       "caption": "Placenta Previa vs. Abruptio Placentae",
-      "headers": ["Feature", "Placenta Previa", "Abruptio Placentae"],
+      "headers": [
+        "Feature",
+        "Placenta Previa",
+        "Abruptio Placentae"
+      ],
       "rows": [
-        ["Bleeding character", "Painless, bright red vaginal bleeding", "Painful, dark red (may be concealed)"],
-        ["Uterine tone", "Soft, relaxed, non-tender", "Rigid, board-like, very tender"],
-        ["Fetal heart rate", "Often normal initially", "Frequently distressed or absent"],
-        ["Digital PV exam", "Strictly contraindicated", "Avoid until previa ruled out by USG"],
-        ["Main risk factor", "Prior cesarean, uterine scars", "Hypertension/preeclampsia, trauma, smoking"]
+        [
+          "Bleeding character",
+          "Painless, bright red vaginal bleeding",
+          "Painful, dark red (may be concealed)"
+        ],
+        [
+          "Uterine tone",
+          "Soft, relaxed, non-tender",
+          "Rigid, board-like, very tender"
+        ],
+        [
+          "Fetal heart rate",
+          "Often normal initially",
+          "Frequently distressed or absent"
+        ],
+        [
+          "Digital PV exam",
+          "Strictly contraindicated",
+          "Avoid until previa ruled out by USG"
+        ],
+        [
+          "Main risk factor",
+          "Prior cesarean, uterine scars",
+          "Hypertension/preeclampsia, trauma, smoking"
+        ]
       ]
     },
     "mnemonic": {

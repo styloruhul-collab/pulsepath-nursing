@@ -6,7 +6,12 @@
     "subject": "Medical-Surgical",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["ECG", "Critical Care", "NORCET", "ACLS"],
+    "tags": [
+      "ECG",
+      "Critical Care",
+      "NORCET",
+      "ACLS"
+    ],
     "summary": "Recognize shockable vs non-shockable cardiac rhythms quickly and know the first bedside nursing response for each.",
     "key_points": [
       "Always assess the patient before treating the monitor — check pulse and responsiveness immediately if a lethal rhythm appears.",
@@ -15,13 +20,37 @@
     ],
     "table": {
       "caption": "Priority Rhythm Matrix",
-      "headers": ["Rhythm", "Key ECG Clue", "Immediate Action"],
+      "headers": [
+        "Rhythm",
+        "Key ECG Clue",
+        "Immediate Action"
+      ],
       "rows": [
-        ["Normal Sinus", "Regular, P before every QRS, 60–100 bpm", "Routine monitoring"],
-        ["Atrial Fibrillation", "Irregularly irregular, no distinct P waves", "Assess rate/hemodynamics; anticoagulation review"],
-        ["Ventricular Tachycardia", "Wide regular QRS >100–150 bpm", "Check pulse! Pulseless → CPR + defibrillate"],
-        ["Ventricular Fibrillation", "Chaotic wavy baseline, no QRS", "Immediate CPR + unsynchronized defibrillation"],
-        ["Asystole", "Flat line (confirm in 2 leads)", "Do NOT shock — CPR + epinephrine"]
+        [
+          "Normal Sinus",
+          "Regular, P before every QRS, 60–100 bpm",
+          "Routine monitoring"
+        ],
+        [
+          "Atrial Fibrillation",
+          "Irregularly irregular, no distinct P waves",
+          "Assess rate/hemodynamics; anticoagulation review"
+        ],
+        [
+          "Ventricular Tachycardia",
+          "Wide regular QRS >100–150 bpm",
+          "Check pulse! Pulseless → CPR + defibrillate"
+        ],
+        [
+          "Ventricular Fibrillation",
+          "Chaotic wavy baseline, no QRS",
+          "Immediate CPR + unsynchronized defibrillation"
+        ],
+        [
+          "Asystole",
+          "Flat line (confirm in 2 leads)",
+          "Do NOT shock — CPR + epinephrine"
+        ]
       ]
     },
     "mnemonic": {
@@ -31,7 +60,12 @@
     "mcqs": [
       {
         "question": "Which cardiac arrest rhythm requires immediate unsynchronized defibrillation?",
-        "options": ["Asystole", "Normal sinus rhythm", "Ventricular fibrillation", "Pulseless electrical activity"],
+        "options": [
+          "Asystole",
+          "Normal sinus rhythm",
+          "Ventricular fibrillation",
+          "Pulseless electrical activity"
+        ],
         "answer_index": 2,
         "explanation": "VF and pulseless VT are shockable rhythms. Asystole and PEA are non-shockable and managed with high-quality CPR and epinephrine."
       }
@@ -44,7 +78,12 @@
     "subject": "Fundamentals",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["Neurology", "GCS", "NORCET", "Trauma"],
+    "tags": [
+      "Neurology",
+      "GCS",
+      "NORCET",
+      "Trauma"
+    ],
     "summary": "Calculate Eye (E), Verbal (V), and Motor (M) scores accurately and spot the critical intubation threshold.",
     "key_points": [
       "Maximum GCS score is 15 (fully alert); minimum possible score is 3 (never 0).",
@@ -53,14 +92,49 @@
     ],
     "table": {
       "caption": "GCS Scoring Breakdown (E4 + V5 + M6 = 15)",
-      "headers": ["Score", "Eye Opening (E)", "Verbal (V)", "Motor (M)"],
+      "headers": [
+        "Score",
+        "Eye Opening (E)",
+        "Verbal (V)",
+        "Motor (M)"
+      ],
       "rows": [
-        ["6", "—", "—", "Obeys commands"],
-        ["5", "—", "Oriented", "Localizes pain"],
-        ["4", "Spontaneous", "Confused", "Withdraws from pain"],
-        ["3", "To speech/sound", "Inappropriate words", "Abnormal flexion (decorticate)"],
-        ["2", "To pressure/pain", "Incomprehensible sounds", "Extension (decerebrate)"],
-        ["1", "None", "None", "None"]
+        [
+          "6",
+          "—",
+          "—",
+          "Obeys commands"
+        ],
+        [
+          "5",
+          "—",
+          "Oriented",
+          "Localizes pain"
+        ],
+        [
+          "4",
+          "Spontaneous",
+          "Confused",
+          "Withdraws from pain"
+        ],
+        [
+          "3",
+          "To speech/sound",
+          "Inappropriate words",
+          "Abnormal flexion (decorticate)"
+        ],
+        [
+          "2",
+          "To pressure/pain",
+          "Incomprehensible sounds",
+          "Extension (decerebrate)"
+        ],
+        [
+          "1",
+          "None",
+          "None",
+          "None"
+        ]
       ]
     },
     "mnemonic": {
@@ -70,7 +144,12 @@
     "mcqs": [
       {
         "question": "A trauma patient opens eyes to verbal command, speaks confused sentences, and localizes to pain. What is their GCS score?",
-        "options": ["10", "11", "12", "13"],
+        "options": [
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
         "answer_index": 2,
         "explanation": "E=3 (to speech) + V=4 (confused) + M=5 (localizes pain) = 12 (moderate head injury)."
       }
@@ -83,7 +162,12 @@
     "subject": "Medical-Surgical",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["Burns", "Emergency", "NORCET", "Calculations"],
+    "tags": [
+      "Burns",
+      "Emergency",
+      "NORCET",
+      "Calculations"
+    ],
     "summary": "Calculate total body surface area (TBSA) and 24-hour Lactated Ringer's fluid resuscitation accurately for adult burn patients.",
     "key_points": [
       "Parkland Formula: 4 mL × Body Weight (kg) × %TBSA burned (partial- and full-thickness).",
@@ -92,14 +176,35 @@
     ],
     "table": {
       "caption": "Adult Rule of Nines (%TBSA)",
-      "headers": ["Body Region", "% TBSA"],
+      "headers": [
+        "Body Region",
+        "% TBSA"
+      ],
       "rows": [
-        ["Head & Neck", "9%"],
-        ["Each Upper Limb", "9% each (18% total)"],
-        ["Anterior Trunk", "18%"],
-        ["Posterior Trunk", "18%"],
-        ["Each Lower Limb", "18% each (36% total)"],
-        ["Perineum", "1%"]
+        [
+          "Head & Neck",
+          "9%"
+        ],
+        [
+          "Each Upper Limb",
+          "9% each (18% total)"
+        ],
+        [
+          "Anterior Trunk",
+          "18%"
+        ],
+        [
+          "Posterior Trunk",
+          "18%"
+        ],
+        [
+          "Each Lower Limb",
+          "18% each (36% total)"
+        ],
+        [
+          "Perineum",
+          "1%"
+        ]
       ]
     },
     "mnemonic": {
@@ -109,7 +214,12 @@
     "mcqs": [
       {
         "question": "A 70 kg adult has 30% TBSA partial-thickness burns. Using Parkland formula, how much Ringer's Lactate goes in the first 8 hours?",
-        "options": ["2,100 mL", "4,200 mL", "6,300 mL", "8,400 mL"],
+        "options": [
+          "2,100 mL",
+          "4,200 mL",
+          "6,300 mL",
+          "8,400 mL"
+        ],
         "answer_index": 1,
         "explanation": "Total 24-hr volume = 4 × 70 × 30 = 8,400 mL. Half in the first 8 hours = 4,200 mL."
       }
@@ -122,7 +232,13 @@
     "subject": "Community Health",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["BMW", "Infection Control", "AIIMS", "ESIC", "CHO"],
+    "tags": [
+      "BMW",
+      "Infection Control",
+      "AIIMS",
+      "ESIC",
+      "CHO"
+    ],
     "summary": "High-frequency Indian nursing exam topic covering Yellow, Red, White, and Blue waste segregation categories.",
     "key_points": [
       "Yellow bags go for incineration/deep burial; Red bags are autoclaved/microwaved then shredded for recycling.",
@@ -130,12 +246,32 @@
     ],
     "table": {
       "caption": "BMW Segregation Guide",
-      "headers": ["Color", "Container", "Examples"],
+      "headers": [
+        "Color",
+        "Container",
+        "Examples"
+      ],
       "rows": [
-        ["Yellow", "Non-chlorinated bag", "Anatomical waste, soiled cotton/gauze, expired medicines, lab cultures"],
-        ["Red", "Non-chlorinated bag", "Contaminated recyclable plastics: IV sets, tubing, catheters, syringes (no needles)"],
-        ["White (Translucent)", "Puncture-proof box", "Metal sharps: needles, scalpels, blades, lancets"],
-        ["Blue", "Cardboard / puncture-proof", "Glassware, vials, ampoules, metallic body implants"]
+        [
+          "Yellow",
+          "Non-chlorinated bag",
+          "Anatomical waste, soiled cotton/gauze, expired medicines, lab cultures"
+        ],
+        [
+          "Red",
+          "Non-chlorinated bag",
+          "Contaminated recyclable plastics: IV sets, tubing, catheters, syringes (no needles)"
+        ],
+        [
+          "White (Translucent)",
+          "Puncture-proof box",
+          "Metal sharps: needles, scalpels, blades, lancets"
+        ],
+        [
+          "Blue",
+          "Cardboard / puncture-proof",
+          "Glassware, vials, ampoules, metallic body implants"
+        ]
       ]
     },
     "mnemonic": {
@@ -145,7 +281,12 @@
     "mcqs": [
       {
         "question": "Into which container should a used plastic IV tubing set (without the needle) be discarded?",
-        "options": ["Yellow bag", "Red bag", "White translucent container", "Blue cardboard box"],
+        "options": [
+          "Yellow bag",
+          "Red bag",
+          "White translucent container",
+          "Blue cardboard box"
+        ],
         "answer_index": 1,
         "explanation": "Contaminated recyclable plastic items such as IV tubing, catheters, urine bags, and needleless syringes go in the Red bag."
       }
@@ -158,7 +299,13 @@
     "subject": "Pediatrics",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["Pediatrics", "OBG", "Newborn", "NORCET", "GNM"],
+    "tags": [
+      "Pediatrics",
+      "OBG",
+      "Newborn",
+      "NORCET",
+      "GNM"
+    ],
     "summary": "Assess newborns at 1 minute and 5 minutes using Appearance, Pulse, Grimace, Activity, and Respiration.",
     "key_points": [
       "Assessed routinely at 1 minute (transition to extrauterine life) and 5 minutes (response to care/resuscitation).",
@@ -167,13 +314,43 @@
     ],
     "table": {
       "caption": "APGAR Scoring Table",
-      "headers": ["Sign", "0 Points", "1 Point", "2 Points"],
+      "headers": [
+        "Sign",
+        "0 Points",
+        "1 Point",
+        "2 Points"
+      ],
       "rows": [
-        ["Appearance (Color)", "Blue / pale all over", "Body pink, hands/feet blue (acrocyanosis)", "Completely pink"],
-        ["Pulse (HR)", "Absent", "<100 bpm", "≥100 bpm"],
-        ["Grimace (Reflex)", "No response", "Grimace / weak cry", "Cry / cough / sneeze"],
-        ["Activity (Tone)", "Limp / flaccid", "Some flexion", "Active motion"],
-        ["Respiration", "Absent", "Slow / irregular / weak cry", "Good strong cry"]
+        [
+          "Appearance (Color)",
+          "Blue / pale all over",
+          "Body pink, hands/feet blue (acrocyanosis)",
+          "Completely pink"
+        ],
+        [
+          "Pulse (HR)",
+          "Absent",
+          "<100 bpm",
+          "≥100 bpm"
+        ],
+        [
+          "Grimace (Reflex)",
+          "No response",
+          "Grimace / weak cry",
+          "Cry / cough / sneeze"
+        ],
+        [
+          "Activity (Tone)",
+          "Limp / flaccid",
+          "Some flexion",
+          "Active motion"
+        ],
+        [
+          "Respiration",
+          "Absent",
+          "Slow / irregular / weak cry",
+          "Good strong cry"
+        ]
       ]
     },
     "mnemonic": {
@@ -183,7 +360,12 @@
     "mcqs": [
       {
         "question": "A newborn at 1 minute is pink with blue hands/feet, HR 125 bpm, cries vigorously, has active flexion, and sneezes on suction. What is the APGAR score?",
-        "options": ["7", "8", "9", "10"],
+        "options": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
         "answer_index": 2,
         "explanation": "Acrocyanosis = 1, Pulse ≥100 = 2, Grimace/sneeze = 2, Active motion = 2, Good cry = 2 → Total = 9."
       }
@@ -196,7 +378,13 @@
     "subject": "Fundamentals",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["Math", "IV Therapy", "NORCET", "ESIC", "RRB"],
+    "tags": [
+      "Math",
+      "IV Therapy",
+      "NORCET",
+      "ESIC",
+      "RRB"
+    ],
     "summary": "Never miss a nursing drug-math MCQ — master gtt/min, mL/hr, and Desire/Have × Volume formulas.",
     "key_points": [
       "Standard macrodrip factors: 10, 15, or 20 gtt/mL (always read the question carefully!). Microdrip is always 60 gtt/mL.",
@@ -205,11 +393,27 @@
     ],
     "table": {
       "caption": "Essential Nursing Math Formulas",
-      "headers": ["Calculation", "Formula", "Example"],
+      "headers": [
+        "Calculation",
+        "Formula",
+        "Example"
+      ],
       "rows": [
-        ["Oral/Injection Dose", "(Desired ÷ Have) × Volume", "(500 ÷ 250) × 5 mL = 10 mL"],
-        ["Infusion Pump Rate", "Total Volume (mL) ÷ Hours", "1000 mL ÷ 8 hr = 125 mL/hr"],
-        ["Manual Drip Rate", "(Volume × Drop Factor) ÷ Time (min)", "(1000 × 15) ÷ 480 = 31 gtt/min"]
+        [
+          "Oral/Injection Dose",
+          "(Desired ÷ Have) × Volume",
+          "(500 ÷ 250) × 5 mL = 10 mL"
+        ],
+        [
+          "Infusion Pump Rate",
+          "Total Volume (mL) ÷ Hours",
+          "1000 mL ÷ 8 hr = 125 mL/hr"
+        ],
+        [
+          "Manual Drip Rate",
+          "(Volume × Drop Factor) ÷ Time (min)",
+          "(1000 × 15) ÷ 480 = 31 gtt/min"
+        ]
       ]
     },
     "mnemonic": {
@@ -219,7 +423,12 @@
     "mcqs": [
       {
         "question": "Order: 1,000 mL NS over 8 hours using a 15 gtt/mL macrodrip set. What is the drip rate (nearest whole number)?",
-        "options": ["21 gtt/min", "31 gtt/min", "42 gtt/min", "60 gtt/min"],
+        "options": [
+          "21 gtt/min",
+          "31 gtt/min",
+          "42 gtt/min",
+          "60 gtt/min"
+        ],
         "answer_index": 1,
         "explanation": "(1000 × 15) ÷ (8 × 60) = 15,000 ÷ 480 = 31.25 → 31 gtt/min."
       }
@@ -232,7 +441,12 @@
     "subject": "Microbiology",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["Infection Control", "PPE", "NORCET", "AIIMS"],
+    "tags": [
+      "Infection Control",
+      "PPE",
+      "NORCET",
+      "AIIMS"
+    ],
     "summary": "Separate Airborne, Droplet, and Contact precautions and memorize the exact sequence for putting on and removing PPE.",
     "key_points": [
       "Airborne infections (tiny nuclei <5 µm) require negative-pressure AIIR room and N95 respirator (TB, Measles, Varicella/Chickenpox).",
@@ -241,12 +455,32 @@
     ],
     "table": {
       "caption": "PPE Donning vs Doffing Sequence (Standard)",
-      "headers": ["Step", "Donning (Putting ON)", "Doffing (Taking OFF — Most Dirty First)"],
+      "headers": [
+        "Step",
+        "Donning (Putting ON)",
+        "Doffing (Taking OFF — Most Dirty First)"
+      ],
       "rows": [
-        ["1", "Gown", "Gloves"],
-        ["2", "Mask / N95 Respirator", "Goggles / Face shield"],
-        ["3", "Goggles / Face shield", "Gown"],
-        ["4", "Gloves (over gown cuffs)", "Mask / N95 (outside room for airborne)"]
+        [
+          "1",
+          "Gown",
+          "Gloves"
+        ],
+        [
+          "2",
+          "Mask / N95 Respirator",
+          "Goggles / Face shield"
+        ],
+        [
+          "3",
+          "Goggles / Face shield",
+          "Gown"
+        ],
+        [
+          "4",
+          "Gloves (over gown cuffs)",
+          "Mask / N95 (outside room for airborne)"
+        ]
       ]
     },
     "mnemonic": {
@@ -256,7 +490,12 @@
     "mcqs": [
       {
         "question": "A patient is admitted with active pulmonary tuberculosis. Which isolation precaution is mandatory?",
-        "options": ["Contact only", "Droplet with surgical mask", "Airborne with N95 and negative-pressure room", "Protective isolation only"],
+        "options": [
+          "Contact only",
+          "Droplet with surgical mask",
+          "Airborne with N95 and negative-pressure room",
+          "Protective isolation only"
+        ],
         "answer_index": 2,
         "explanation": "Pulmonary TB spreads via airborne droplet nuclei and requires Airborne Precautions (negative-pressure room + fit-tested N95 respirator)."
       }
@@ -269,7 +508,13 @@
     "subject": "OBG & Midwifery",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["OBG", "Midwifery", "CHO", "NORCET", "GNM"],
+    "tags": [
+      "OBG",
+      "Midwifery",
+      "CHO",
+      "NORCET",
+      "GNM"
+    ],
     "summary": "Review cervical dilation phases, normal labor durations, active management of third stage (AMTSL), and partograph reading.",
     "key_points": [
       "Stage 1: Onset of true labor → full cervical dilation (10 cm). Latent (0–3/4 cm), Active (4–10 cm).",
@@ -279,11 +524,23 @@
     ],
     "table": {
       "caption": "Partograph Quick Thresholds",
-      "headers": ["Parameter", "Normal / Action Threshold"],
+      "headers": [
+        "Parameter",
+        "Normal / Action Threshold"
+      ],
       "rows": [
-        ["Alert Line", "Expected progress ≥1 cm/hour once in active phase"],
-        ["Action Line", "4 hours to the right of Alert Line → urgent medical review/referral"],
-        ["Normal FHR", "110 – 160 bpm"]
+        [
+          "Alert Line",
+          "Expected progress ≥1 cm/hour once in active phase"
+        ],
+        [
+          "Action Line",
+          "4 hours to the right of Alert Line → urgent medical review/referral"
+        ],
+        [
+          "Normal FHR",
+          "110 – 160 bpm"
+        ]
       ]
     },
     "mnemonic": {
@@ -293,7 +550,12 @@
     "mcqs": [
       {
         "question": "Which intervention is part of Active Management of Third Stage of Labor (AMTSL)?",
-        "options": ["Immediate digital cervical stretch", "Oxytocin 10 IU IM after delivery of the baby", "Routine episiotomy", "Fundal pressure before separation"],
+        "options": [
+          "Immediate digital cervical stretch",
+          "Oxytocin 10 IU IM after delivery of the baby",
+          "Routine episiotomy",
+          "Fundal pressure before separation"
+        ],
         "answer_index": 1,
         "explanation": "Oxytocin 10 IU IM within 1 minute of birth (after ruling out a second twin) is the cornerstone of AMTSL to prevent PPH."
       }
@@ -306,7 +568,12 @@
     "subject": "Mental Health",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["Psychiatric Nursing", "NORCET", "ESIC", "NCLEX"],
+    "tags": [
+      "Psychiatric Nursing",
+      "NORCET",
+      "ESIC",
+      "NCLEX"
+    ],
     "summary": "Score full marks on mental health communication questions by spotting open-ended responses and eliminating 'Why?' traps.",
     "key_points": [
       "Therapeutic responses validate feelings, explore perceptions, stay in the present, and use open-ended statements.",
@@ -315,12 +582,32 @@
     ],
     "table": {
       "caption": "Exam Choice Comparison",
-      "headers": ["Technique", "Example", "Status"],
+      "headers": [
+        "Technique",
+        "Example",
+        "Status"
+      ],
       "rows": [
-        ["Reflection / Empathy", "'You sound really overwhelmed today.'", "Therapeutic"],
-        ["Reality orientation", "'I don't hear the voices, though I know they feel frightening.'", "Therapeutic"],
-        ["False reassurance", "'Don't worry, your surgery will be totally fine.'", "Non-therapeutic"],
-        ["Probing 'Why'", "'Why did you stop taking your medicines?'", "Non-therapeutic"]
+        [
+          "Reflection / Empathy",
+          "'You sound really overwhelmed today.'",
+          "Therapeutic"
+        ],
+        [
+          "Reality orientation",
+          "'I don't hear the voices, though I know they feel frightening.'",
+          "Therapeutic"
+        ],
+        [
+          "False reassurance",
+          "'Don't worry, your surgery will be totally fine.'",
+          "Non-therapeutic"
+        ],
+        [
+          "Probing 'Why'",
+          "'Why did you stop taking your medicines?'",
+          "Non-therapeutic"
+        ]
       ]
     },
     "mnemonic": {
@@ -348,7 +635,12 @@
     "subject": "Pharmacology",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["Diabetes", "Insulin", "Pharmacology", "NORCET"],
+    "tags": [
+      "Diabetes",
+      "Insulin",
+      "Pharmacology",
+      "NORCET"
+    ],
     "summary": "Compare Rapid, Short, Intermediate, and Long-acting insulins plus the exact Clear-to-Cloudy mixing rule.",
     "key_points": [
       "Only Regular (short-acting) insulin is routinely given IV for diabetic ketoacidosis (DKA) and emergencies.",
@@ -357,12 +649,42 @@
     ],
     "table": {
       "caption": "Insulin Pharmacokinetics",
-      "headers": ["Type", "Examples", "Onset", "Peak", "Duration"],
+      "headers": [
+        "Type",
+        "Examples",
+        "Onset",
+        "Peak",
+        "Duration"
+      ],
       "rows": [
-        ["Rapid-acting", "Lispro, Aspart, Glulisine", "10–15 min", "1–2 hr", "3–5 hr"],
-        ["Short-acting", "Regular (Actrapid)", "30 min", "2–4 hr", "5–8 hr"],
-        ["Intermediate", "NPH (Cloudy)", "1–2 hr", "4–12 hr", "12–18 hr"],
-        ["Long-acting", "Glargine, Detemir", "1–2 hr", "Minimal / Peakless", "20–24 hr"]
+        [
+          "Rapid-acting",
+          "Lispro, Aspart, Glulisine",
+          "10–15 min",
+          "1–2 hr",
+          "3–5 hr"
+        ],
+        [
+          "Short-acting",
+          "Regular (Actrapid)",
+          "30 min",
+          "2–4 hr",
+          "5–8 hr"
+        ],
+        [
+          "Intermediate",
+          "NPH (Cloudy)",
+          "1–2 hr",
+          "4–12 hr",
+          "12–18 hr"
+        ],
+        [
+          "Long-acting",
+          "Glargine, Detemir",
+          "1–2 hr",
+          "Minimal / Peakless",
+          "20–24 hr"
+        ]
       ]
     },
     "mnemonic": {
@@ -372,7 +694,12 @@
     "mcqs": [
       {
         "question": "A nurse gives Regular insulin at 7:30 AM. At what time window is the patient at highest risk for hypoglycemia?",
-        "options": ["7:35–7:45 AM", "9:30–11:30 AM", "5:00–7:00 PM", "Midnight"],
+        "options": [
+          "7:35–7:45 AM",
+          "9:30–11:30 AM",
+          "5:00–7:00 PM",
+          "Midnight"
+        ],
         "answer_index": 1,
         "explanation": "Regular insulin peaks in 2–4 hours, placing peak hypoglycemia risk between 9:30 AM and 11:30 AM."
       }
@@ -385,7 +712,12 @@
     "subject": "Medical-Surgical",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["Shock", "Emergency", "ICU", "NORCET"],
+    "tags": [
+      "Shock",
+      "Emergency",
+      "ICU",
+      "NORCET"
+    ],
     "summary": "Differentiate Hypovolemic, Cardiogenic, Septic, Anaphylactic, and Neurogenic shock at a glance.",
     "key_points": [
       "Early sign of shock is tachycardia and restlessness — hypotension is a LATE sign!",
@@ -394,13 +726,43 @@
     ],
     "table": {
       "caption": "Shock Comparison Matrix",
-      "headers": ["Type", "Classic Cause", "Key Clue", "First Priority"],
+      "headers": [
+        "Type",
+        "Classic Cause",
+        "Key Clue",
+        "First Priority"
+      ],
       "rows": [
-        ["Hypovolemic", "Bleeding, severe burns, dehydration", "Cold clammy skin, fast weak pulse", "2 large-bore IVs, isotonic crystalloids/blood"],
-        ["Cardiogenic", "Acute MI, severe HF", "JVD, crackles, chest pain", "Support oxygenation, careful fluids, inotropes"],
-        ["Septic", "Severe infection", "Fever, warm→cool skin, high lactate", "Cultures, early IV antibiotics, IV fluids"],
-        ["Anaphylactic", "Drug/food/insect allergy", "Wheezing, urticaria, angioedema", "IM Epinephrine + airway"],
-        ["Neurogenic", "Spinal cord injury (above T6)", "Hypotension + Bradycardia, warm dry skin", "Immobilize spine, fluids/vasopressors"]
+        [
+          "Hypovolemic",
+          "Bleeding, severe burns, dehydration",
+          "Cold clammy skin, fast weak pulse",
+          "2 large-bore IVs, isotonic crystalloids/blood"
+        ],
+        [
+          "Cardiogenic",
+          "Acute MI, severe HF",
+          "JVD, crackles, chest pain",
+          "Support oxygenation, careful fluids, inotropes"
+        ],
+        [
+          "Septic",
+          "Severe infection",
+          "Fever, warm→cool skin, high lactate",
+          "Cultures, early IV antibiotics, IV fluids"
+        ],
+        [
+          "Anaphylactic",
+          "Drug/food/insect allergy",
+          "Wheezing, urticaria, angioedema",
+          "IM Epinephrine + airway"
+        ],
+        [
+          "Neurogenic",
+          "Spinal cord injury (above T6)",
+          "Hypotension + Bradycardia, warm dry skin",
+          "Immobilize spine, fluids/vasopressors"
+        ]
       ]
     },
     "mnemonic": {
@@ -410,7 +772,12 @@
     "mcqs": [
       {
         "question": "Which finding differentiates neurogenic shock from hypovolemic shock?",
-        "options": ["Tachycardia", "Hypotension", "Bradycardia with warm dry skin", "Oliguria"],
+        "options": [
+          "Tachycardia",
+          "Hypotension",
+          "Bradycardia with warm dry skin",
+          "Oliguria"
+        ],
         "answer_index": 2,
         "explanation": "Loss of sympathetic tone in neurogenic shock causes vasodilation (warm skin) and unopposed vagal tone (bradycardia)."
       }
@@ -423,7 +790,12 @@
     "subject": "Community Health",
     "read_time": "6 min read",
     "difficulty": "High-Yield",
-    "tags": ["CHO", "NHM", "Community Health", "GK"],
+    "tags": [
+      "CHO",
+      "NHM",
+      "Community Health",
+      "GK"
+    ],
     "summary": "Review core goals, launch years, and flagship components of Ayushman Bharat, NTEP, JSY, JSSK, and Mission Indradhanush.",
     "key_points": [
       "NHM (National Health Mission) unites NRHM (2005) and NUHM (2013).",
@@ -432,14 +804,35 @@
     ],
     "table": {
       "caption": "Must-Know Health Programs",
-      "headers": ["Program", "Focus Area"],
+      "headers": [
+        "Program",
+        "Focus Area"
+      ],
       "rows": [
-        ["Ayushman Bharat (HWCs / AAM)", "Comprehensive primary health care + PM-JAY health cover"],
-        ["JSY (Janani Suraksha Yojana)", "Cash incentive to promote institutional delivery"],
-        ["JSSK", "Free delivery, drugs, diagnostics, diet & transport"],
-        ["NTEP", "National Tuberculosis Elimination Programme"],
-        ["Mission Indradhanush", "Closing immunization gaps for children & pregnant women"],
-        ["RBSK", "4 Ds screening: Defects, Deficiencies, Diseases, Development delays"]
+        [
+          "Ayushman Bharat (HWCs / AAM)",
+          "Comprehensive primary health care + PM-JAY health cover"
+        ],
+        [
+          "JSY (Janani Suraksha Yojana)",
+          "Cash incentive to promote institutional delivery"
+        ],
+        [
+          "JSSK",
+          "Free delivery, drugs, diagnostics, diet & transport"
+        ],
+        [
+          "NTEP",
+          "National Tuberculosis Elimination Programme"
+        ],
+        [
+          "Mission Indradhanush",
+          "Closing immunization gaps for children & pregnant women"
+        ],
+        [
+          "RBSK",
+          "4 Ds screening: Defects, Deficiencies, Diseases, Development delays"
+        ]
       ]
     },
     "mnemonic": {
@@ -449,7 +842,12 @@
     "mcqs": [
       {
         "question": "RBSK screens children (0–18 years) specifically for which group of conditions?",
-        "options": ["4 Ts", "4 Ds", "5 Cs", "3 Rs"],
+        "options": [
+          "4 Ts",
+          "4 Ds",
+          "5 Cs",
+          "3 Rs"
+        ],
         "answer_index": 1,
         "explanation": "Rashtriya Bal Swasthya Karyakram (RBSK) targets the 4 Ds: Defects at birth, Deficiencies, Diseases, and Development delays."
       }
@@ -462,7 +860,12 @@
     "subject": "Fundamentals",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["Blood Transfusion", "Safety", "NORCET", "ESIC"],
+    "tags": [
+      "Blood Transfusion",
+      "Safety",
+      "NORCET",
+      "ESIC"
+    ],
     "summary": "Know the right IV gauge, compatible fluid, 15-minute observation window, and emergency steps for transfusion reactions.",
     "key_points": [
       "Use ONLY 0.9% Normal Saline (NS) to prime/flush blood transfusion tubing — dextrose causes hemolysis, RL causes clotting!",
@@ -471,12 +874,27 @@
     ],
     "table": {
       "caption": "If a Reaction Occurs — Act in Order",
-      "headers": ["Step", "Action"],
+      "headers": [
+        "Step",
+        "Action"
+      ],
       "rows": [
-        ["1", "STOP the transfusion immediately"],
-        ["2", "Disconnect blood tubing; keep vein open with NEW 0.9% NS tubing"],
-        ["3", "Notify physician & blood bank immediately"],
-        ["4", "Monitor vitals, save blood bag + tubing for investigation, collect urine if ordered"]
+        [
+          "1",
+          "STOP the transfusion immediately"
+        ],
+        [
+          "2",
+          "Disconnect blood tubing; keep vein open with NEW 0.9% NS tubing"
+        ],
+        [
+          "3",
+          "Notify physician & blood bank immediately"
+        ],
+        [
+          "4",
+          "Monitor vitals, save blood bag + tubing for investigation, collect urine if ordered"
+        ]
       ]
     },
     "mnemonic": {
@@ -486,7 +904,12 @@
     "mcqs": [
       {
         "question": "Which IV solution is safe to infuse with packed red blood cells (PRBCs)?",
-        "options": ["5% Dextrose in Water (D5W)", "0.9% Normal Saline", "Lactated Ringer's", "10% Dextrose"],
+        "options": [
+          "5% Dextrose in Water (D5W)",
+          "0.9% Normal Saline",
+          "Lactated Ringer's",
+          "10% Dextrose"
+        ],
         "answer_index": 1,
         "explanation": "0.9% Normal Saline is the only isotonic crystalloid compatible with blood products."
       }
@@ -499,7 +922,13 @@
     "subject": "Anatomy & Physiology",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["Anatomy", "Neuro", "GNM", "BSc", "NORCET"],
+    "tags": [
+      "Anatomy",
+      "Neuro",
+      "GNM",
+      "BSc",
+      "NORCET"
+    ],
     "summary": "Memorize all 12 cranial nerves in order plus Sensory/Motor/Both functions and bedside tests.",
     "key_points": [
       "CN VII (Facial) controls facial expression; CN V (Trigeminal) supplies facial sensation & chewing.",
@@ -508,17 +937,67 @@
     ],
     "table": {
       "caption": "High-Yield Cranial Nerves",
-      "headers": ["CN", "Name", "Type", "Bedside Test"],
+      "headers": [
+        "CN",
+        "Name",
+        "Type",
+        "Bedside Test"
+      ],
       "rows": [
-        ["I", "Olfactory", "S", "Smell (coffee/mint)"],
-        ["II", "Optic", "S", "Visual acuity (Snellen) & fields"],
-        ["III, IV, VI", "Oculomotor, Trochlear, Abducens", "M", "6 cardinal fields of gaze, PERRLA"],
-        ["V", "Trigeminal", "B", "Light facial touch, jaw clench"],
-        ["VII", "Facial", "B", "Smile, raise eyebrows, puff cheeks"],
-        ["VIII", "Vestibulocochlear", "S", "Whisper, Weber & Rinne tests"],
-        ["IX, X", "Glossopharyngeal, Vagus", "B", "Gag reflex, 'Ahh' palate rise"],
-        ["XI", "Accessory", "M", "Shrug shoulders against resistance"],
-        ["XII", "Hypoglossal", "M", "Stick out tongue midline"]
+        [
+          "I",
+          "Olfactory",
+          "S",
+          "Smell (coffee/mint)"
+        ],
+        [
+          "II",
+          "Optic",
+          "S",
+          "Visual acuity (Snellen) & fields"
+        ],
+        [
+          "III, IV, VI",
+          "Oculomotor, Trochlear, Abducens",
+          "M",
+          "6 cardinal fields of gaze, PERRLA"
+        ],
+        [
+          "V",
+          "Trigeminal",
+          "B",
+          "Light facial touch, jaw clench"
+        ],
+        [
+          "VII",
+          "Facial",
+          "B",
+          "Smile, raise eyebrows, puff cheeks"
+        ],
+        [
+          "VIII",
+          "Vestibulocochlear",
+          "S",
+          "Whisper, Weber & Rinne tests"
+        ],
+        [
+          "IX, X",
+          "Glossopharyngeal, Vagus",
+          "B",
+          "Gag reflex, 'Ahh' palate rise"
+        ],
+        [
+          "XI",
+          "Accessory",
+          "M",
+          "Shrug shoulders against resistance"
+        ],
+        [
+          "XII",
+          "Hypoglossal",
+          "M",
+          "Stick out tongue midline"
+        ]
       ]
     },
     "mnemonic": {
@@ -528,7 +1007,12 @@
     "mcqs": [
       {
         "question": "Before giving water to a post-stroke patient, assessing the gag reflex evaluates which cranial nerves?",
-        "options": ["CN V & VII", "CN III & IV", "CN IX & X", "CN XI & XII"],
+        "options": [
+          "CN V & VII",
+          "CN III & IV",
+          "CN IX & X",
+          "CN XI & XII"
+        ],
         "answer_index": 2,
         "explanation": "Cranial nerves IX (Glossopharyngeal) and X (Vagus) mediate the gag reflex and swallowing."
       }
@@ -541,7 +1025,12 @@
     "subject": "Medical-Surgical",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["Respiratory", "ICU", "NORCET", "Procedures"],
+    "tags": [
+      "Respiratory",
+      "ICU",
+      "NORCET",
+      "Procedures"
+    ],
     "summary": "Know the difference between normal tidaling, continuous bubbling (air leak!), and accidental dislodgement.",
     "key_points": [
       "Always keep the drainage system BELOW chest level to prevent backflow.",
@@ -550,11 +1039,27 @@
     ],
     "table": {
       "caption": "Chamber Assessment",
-      "headers": ["Finding", "Meaning", "Action"],
+      "headers": [
+        "Finding",
+        "Meaning",
+        "Action"
+      ],
       "rows": [
-        ["Tidaling in water seal", "Normal pressure change with breathing", "Document; if suddenly stops, check kinks or lung re-expansion"],
-        ["Continuous bubbling in water seal", "Air leak in system or chest", "Check connections; report immediately"],
-        ["Drainage >100 mL/hr bright red", "Possible active hemorrhage", "Notify physician urgently; monitor vitals"]
+        [
+          "Tidaling in water seal",
+          "Normal pressure change with breathing",
+          "Document; if suddenly stops, check kinks or lung re-expansion"
+        ],
+        [
+          "Continuous bubbling in water seal",
+          "Air leak in system or chest",
+          "Check connections; report immediately"
+        ],
+        [
+          "Drainage >100 mL/hr bright red",
+          "Possible active hemorrhage",
+          "Notify physician urgently; monitor vitals"
+        ]
       ]
     },
     "mnemonic": {
@@ -564,7 +1069,12 @@
     "mcqs": [
       {
         "question": "Continuous vigorous bubbling is noted in the water-seal chamber of a chest tube. What does this indicate?",
-        "options": ["Full lung expansion", "An air leak", "Normal suction", "Blocked tubing"],
+        "options": [
+          "Full lung expansion",
+          "An air leak",
+          "Normal suction",
+          "Blocked tubing"
+        ],
         "answer_index": 1,
         "explanation": "Continuous bubbling in the water-seal chamber indicates an air leak in the tubing, connections, or pleural space."
       }
@@ -577,7 +1087,12 @@
     "subject": "OBG & Midwifery",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["OBG", "Eclampsia", "CHO", "NORCET"],
+    "tags": [
+      "OBG",
+      "Eclampsia",
+      "CHO",
+      "NORCET"
+    ],
     "summary": "Recognize severe features of preeclampsia, seizure precautions, and safe Magnesium Sulfate monitoring.",
     "key_points": [
       "Preeclampsia: BP ≥140/90 mmHg after 20 weeks gestation + proteinuria or end-organ dysfunction.",
@@ -586,11 +1101,23 @@
     ],
     "table": {
       "caption": "MgSO₄ Safety Checklist",
-      "headers": ["Monitor", "Hold & Notify If"],
+      "headers": [
+        "Monitor",
+        "Hold & Notify If"
+      ],
       "rows": [
-        ["Deep Tendon Reflex (Patellar)", "Absent / diminished"],
-        ["Respiratory Rate", "< 12 breaths/min"],
-        ["Urine Output", "< 30 mL/hr"]
+        [
+          "Deep Tendon Reflex (Patellar)",
+          "Absent / diminished"
+        ],
+        [
+          "Respiratory Rate",
+          "< 12 breaths/min"
+        ],
+        [
+          "Urine Output",
+          "< 30 mL/hr"
+        ]
       ]
     },
     "mnemonic": {
@@ -600,7 +1127,12 @@
     "mcqs": [
       {
         "question": "What is the primary purpose of IV magnesium sulfate in severe preeclampsia?",
-        "options": ["Lower blood glucose", "Prevent eclamptic seizures", "Accelerate cervical dilation", "Stop uterine bleeding"],
+        "options": [
+          "Lower blood glucose",
+          "Prevent eclamptic seizures",
+          "Accelerate cervical dilation",
+          "Stop uterine bleeding"
+        ],
         "answer_index": 1,
         "explanation": "Magnesium sulfate acts as a CNS depressant to prevent seizures in severe preeclampsia/eclampsia."
       }
@@ -613,7 +1145,13 @@
     "subject": "Pediatrics",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["Pediatrics", "Growth", "NORCET", "GNM", "CHO"],
+    "tags": [
+      "Pediatrics",
+      "Growth",
+      "NORCET",
+      "GNM",
+      "CHO"
+    ],
     "summary": "Memorize motor, language, and social milestones from 2 months to 3 years — plus weight doubling/tripling rules.",
     "key_points": [
       "Birth weight DOUBLES by 5–6 months and TRIPLES by 12 months (1 year).",
@@ -622,15 +1160,39 @@
     ],
     "table": {
       "caption": "Key Milestones by Age",
-      "headers": ["Age", "Expected Milestone"],
+      "headers": [
+        "Age",
+        "Expected Milestone"
+      ],
       "rows": [
-        ["2 months", "Social smile"],
-        ["3–4 months", "Head control"],
-        ["6 months", "Sits with support; rolls over"],
-        ["8–9 months", "Sits without support; stranger anxiety"],
-        ["10–12 months", "Stands holding on; first words (mama/dada); pincer grasp"],
-        ["12–15 months", "Walks independently"],
-        ["2 years", "Runs, climbs stairs, 2-word phrases"]
+        [
+          "2 months",
+          "Social smile"
+        ],
+        [
+          "3–4 months",
+          "Head control"
+        ],
+        [
+          "6 months",
+          "Sits with support; rolls over"
+        ],
+        [
+          "8–9 months",
+          "Sits without support; stranger anxiety"
+        ],
+        [
+          "10–12 months",
+          "Stands holding on; first words (mama/dada); pincer grasp"
+        ],
+        [
+          "12–15 months",
+          "Walks independently"
+        ],
+        [
+          "2 years",
+          "Runs, climbs stairs, 2-word phrases"
+        ]
       ]
     },
     "mnemonic": {
@@ -640,7 +1202,12 @@
     "mcqs": [
       {
         "question": "At what age does a healthy infant typically triple their birth weight?",
-        "options": ["6 months", "9 months", "12 months", "24 months"],
+        "options": [
+          "6 months",
+          "9 months",
+          "12 months",
+          "24 months"
+        ],
         "answer_index": 2,
         "explanation": "Infants usually double birth weight at ~5–6 months and triple it at 12 months (1 year)."
       }
@@ -653,7 +1220,13 @@
     "subject": "Nutrition",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["Nutrition", "Vitamins", "CHO", "GNM", "RRB"],
+    "tags": [
+      "Nutrition",
+      "Vitamins",
+      "CHO",
+      "GNM",
+      "RRB"
+    ],
     "summary": "Separate fat-soluble vs water-soluble vitamins and review classic exam-tested deficiency syndromes.",
     "key_points": [
       "Fat-soluble vitamins: A, D, E, K (stored in liver/adipose — toxicity possible with excess).",
@@ -662,15 +1235,47 @@
     ],
     "table": {
       "caption": "Classic Vitamin Deficiencies",
-      "headers": ["Vitamin", "Chemical Name", "Deficiency Disease"],
+      "headers": [
+        "Vitamin",
+        "Chemical Name",
+        "Deficiency Disease"
+      ],
       "rows": [
-        ["A", "Retinol", "Night blindness, Bitot's spots, xerophthalmia"],
-        ["B1", "Thiamine", "Beriberi, Wernicke encephalopathy"],
-        ["B3", "Niacin", "Pellagra (3 Ds: Dermatitis, Diarrhea, Dementia)"],
-        ["B9 / B12", "Folate / Cobalamin", "Megaloblastic anemia (+ neuro signs in B12)"],
-        ["C", "Ascorbic acid", "Scurvy (bleeding gums, poor wound healing)"],
-        ["D", "Cholecalciferol", "Rickets (children), Osteomalacia (adults)"],
-        ["K", "Phytonadione", "Bleeding / prolonged PT/INR"]
+        [
+          "A",
+          "Retinol",
+          "Night blindness, Bitot's spots, xerophthalmia"
+        ],
+        [
+          "B1",
+          "Thiamine",
+          "Beriberi, Wernicke encephalopathy"
+        ],
+        [
+          "B3",
+          "Niacin",
+          "Pellagra (3 Ds: Dermatitis, Diarrhea, Dementia)"
+        ],
+        [
+          "B9 / B12",
+          "Folate / Cobalamin",
+          "Megaloblastic anemia (+ neuro signs in B12)"
+        ],
+        [
+          "C",
+          "Ascorbic acid",
+          "Scurvy (bleeding gums, poor wound healing)"
+        ],
+        [
+          "D",
+          "Cholecalciferol",
+          "Rickets (children), Osteomalacia (adults)"
+        ],
+        [
+          "K",
+          "Phytonadione",
+          "Bleeding / prolonged PT/INR"
+        ]
       ]
     },
     "mnemonic": {
@@ -680,7 +1285,12 @@
     "mcqs": [
       {
         "question": "Bitot's spots on the conjunctiva are a classic clinical sign of which deficiency?",
-        "options": ["Vitamin A", "Vitamin C", "Vitamin D", "Thiamine (B1)"],
+        "options": [
+          "Vitamin A",
+          "Vitamin C",
+          "Vitamin D",
+          "Thiamine (B1)"
+        ],
         "answer_index": 0,
         "explanation": "Bitot's spots (foamy triangular patches on the conjunctiva) are characteristic of Vitamin A deficiency."
       }
@@ -693,7 +1303,13 @@
     "subject": "Pharmacology",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["TB", "NTEP", "Pharmacology", "CHO", "NORCET"],
+    "tags": [
+      "TB",
+      "NTEP",
+      "Pharmacology",
+      "CHO",
+      "NORCET"
+    ],
     "summary": "Memorize Rifampicin, Isoniazid, Pyrazinamide, and Ethambutol toxicities in 60 seconds.",
     "key_points": [
       "Reassure patients taking Rifampicin that orange-red discoloration of urine/tears/sweat is harmless.",
@@ -702,12 +1318,32 @@
     ],
     "table": {
       "caption": "RIPE Side Effects",
-      "headers": ["Drug", "Signature Side Effect", "Nursing Clue"],
+      "headers": [
+        "Drug",
+        "Signature Side Effect",
+        "Nursing Clue"
+      ],
       "rows": [
-        ["Rifampicin (R)", "Orange-red body fluids, hepatotoxicity", "May stain contact lenses; reduces OCP efficacy"],
-        ["Isoniazid (I)", "Peripheral neuropathy, hepatotoxicity", "Supplement Vitamin B6 (pyridoxine)"],
-        ["Pyrazinamide (P)", "Hyperuricemia (gout), hepatotoxicity", "Monitor joint pain & uric acid"],
-        ["Ethambutol (E)", "Optic neuritis (red-green color loss)", "Baseline & periodic eye exams"]
+        [
+          "Rifampicin (R)",
+          "Orange-red body fluids, hepatotoxicity",
+          "May stain contact lenses; reduces OCP efficacy"
+        ],
+        [
+          "Isoniazid (I)",
+          "Peripheral neuropathy, hepatotoxicity",
+          "Supplement Vitamin B6 (pyridoxine)"
+        ],
+        [
+          "Pyrazinamide (P)",
+          "Hyperuricemia (gout), hepatotoxicity",
+          "Monitor joint pain & uric acid"
+        ],
+        [
+          "Ethambutol (E)",
+          "Optic neuritis (red-green color loss)",
+          "Baseline & periodic eye exams"
+        ]
       ]
     },
     "mnemonic": {
@@ -717,7 +1353,12 @@
     "mcqs": [
       {
         "question": "A patient on anti-TB therapy complains of difficulty distinguishing red from green colors. Which drug is the likely cause?",
-        "options": ["Rifampicin", "Isoniazid", "Ethambutol", "Pyrazinamide"],
+        "options": [
+          "Rifampicin",
+          "Isoniazid",
+          "Ethambutol",
+          "Pyrazinamide"
+        ],
         "answer_index": 2,
         "explanation": "Ethambutol can cause optic neuritis manifesting as decreased visual acuity and red-green color blindness."
       }
@@ -730,7 +1371,13 @@
     "subject": "Medical-Surgical",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["CPR", "BLS", "Emergency", "NORCET", "AIIMS"],
+    "tags": [
+      "CPR",
+      "BLS",
+      "Emergency",
+      "NORCET",
+      "AIIMS"
+    ],
     "summary": "Keep compression rate, depth, rescue ratios, and pulse-check sites sharp for practical and written exams.",
     "key_points": [
       "Compression rate for ALL ages: 100–120 compressions/min with full chest recoil and minimal interruptions.",
@@ -739,12 +1386,37 @@
     ],
     "table": {
       "caption": "CPR Quick Comparison",
-      "headers": ["Parameter", "Adult", "Child (1 yr–puberty)", "Infant (<1 yr)"],
+      "headers": [
+        "Parameter",
+        "Adult",
+        "Child (1 yr–puberty)",
+        "Infant (<1 yr)"
+      ],
       "rows": [
-        ["Pulse site", "Carotid", "Carotid / Femoral", "Brachial"],
-        ["Depth", "2–2.4 in (5–6 cm)", "~2 in (5 cm)", "~1.5 in (4 cm)"],
-        ["Ratio (1 rescuer)", "30:2", "30:2", "30:2"],
-        ["Ratio (2 rescuers)", "30:2", "15:2", "15:2"]
+        [
+          "Pulse site",
+          "Carotid",
+          "Carotid / Femoral",
+          "Brachial"
+        ],
+        [
+          "Depth",
+          "2–2.4 in (5–6 cm)",
+          "~2 in (5 cm)",
+          "~1.5 in (4 cm)"
+        ],
+        [
+          "Ratio (1 rescuer)",
+          "30:2",
+          "30:2",
+          "30:2"
+        ],
+        [
+          "Ratio (2 rescuers)",
+          "30:2",
+          "15:2",
+          "15:2"
+        ]
       ]
     },
     "mnemonic": {
@@ -754,7 +1426,12 @@
     "mcqs": [
       {
         "question": "What is the correct compression-to-ventilation ratio for TWO rescuers performing CPR on an infant?",
-        "options": ["30:2", "15:2", "5:1", "3:1"],
+        "options": [
+          "30:2",
+          "15:2",
+          "5:1",
+          "3:1"
+        ],
         "answer_index": 1,
         "explanation": "Two-rescuer CPR for both infants and children uses 15 compressions to 2 breaths (3:1 is neonatal resuscitation)."
       }
@@ -767,7 +1444,13 @@
     "subject": "Fundamentals",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["Positions", "Procedures", "NORCET", "GNM", "RRB"],
+    "tags": [
+      "Positions",
+      "Procedures",
+      "NORCET",
+      "GNM",
+      "RRB"
+    ],
     "summary": "Fast recall table matching clinical procedures and emergencies to their exact recommended position.",
     "key_points": [
       "Left Sims' (left lateral) position is used for enemas (follows natural sigmoid colon anatomy).",
@@ -776,14 +1459,35 @@
     ],
     "table": {
       "caption": "Condition / Procedure → Best Position",
-      "headers": ["Procedure / Condition", "Recommended Position"],
+      "headers": [
+        "Procedure / Condition",
+        "Recommended Position"
+      ],
       "rows": [
-        ["Enema / Rectal suppository", "Left lateral (Sims')"],
-        ["Lumbar Puncture (LP)", "Lateral fetal (C-shape) or sitting leaning forward"],
-        ["Thoracentesis", "Sitting upright leaning over bedside table"],
-        ["Dyspnea / Orthopnea", "High Fowler's / Orthopneic"],
-        ["Suspected Air Embolism", "Left lateral Trendelenburg (Durant's maneuver)"],
-        ["Prolapsed Umbilical Cord", "Knee-chest or Trendelenburg (relieve pressure on cord)"]
+        [
+          "Enema / Rectal suppository",
+          "Left lateral (Sims')"
+        ],
+        [
+          "Lumbar Puncture (LP)",
+          "Lateral fetal (C-shape) or sitting leaning forward"
+        ],
+        [
+          "Thoracentesis",
+          "Sitting upright leaning over bedside table"
+        ],
+        [
+          "Dyspnea / Orthopnea",
+          "High Fowler's / Orthopneic"
+        ],
+        [
+          "Suspected Air Embolism",
+          "Left lateral Trendelenburg (Durant's maneuver)"
+        ],
+        [
+          "Prolapsed Umbilical Cord",
+          "Knee-chest or Trendelenburg (relieve pressure on cord)"
+        ]
       ]
     },
     "mnemonic": {
@@ -793,7 +1497,12 @@
     "mcqs": [
       {
         "question": "Which position should a nurse immediately place a laboring patient with a prolapsed umbilical cord?",
-        "options": ["High Fowler's", "Supine flat", "Knee-chest or Trendelenburg", "Right lateral flat"],
+        "options": [
+          "High Fowler's",
+          "Supine flat",
+          "Knee-chest or Trendelenburg",
+          "Right lateral flat"
+        ],
         "answer_index": 2,
         "explanation": "Knee-chest or Trendelenburg uses gravity to shift the fetal presenting part off the compressed cord while summoning emergency delivery."
       }
@@ -806,7 +1515,12 @@
     "subject": "Community Health",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["Epidemiology", "CHO", "NHM", "Research"],
+    "tags": [
+      "Epidemiology",
+      "CHO",
+      "NHM",
+      "Research"
+    ],
     "summary": "Master numerator/denominator formulas for Incidence, Prevalence, IMR, MMR, Sensitivity, and Specificity.",
     "key_points": [
       "Incidence = NEW cases only during a specified period. Prevalence = ALL cases (new + existing) at a point in time.",
@@ -815,12 +1529,27 @@
     ],
     "table": {
       "caption": "Core Public Health Indicators",
-      "headers": ["Indicator", "Denominator"],
+      "headers": [
+        "Indicator",
+        "Denominator"
+      ],
       "rows": [
-        ["Infant Mortality Rate (IMR)", "Per 1,000 live births"],
-        ["Maternal Mortality Ratio (MMR)", "Per 100,000 live births"],
-        ["Crude Birth / Death Rate", "Per 1,000 mid-year population"],
-        ["Case Fatality Rate", "Per 100 cases of the disease"]
+        [
+          "Infant Mortality Rate (IMR)",
+          "Per 1,000 live births"
+        ],
+        [
+          "Maternal Mortality Ratio (MMR)",
+          "Per 100,000 live births"
+        ],
+        [
+          "Crude Birth / Death Rate",
+          "Per 1,000 mid-year population"
+        ],
+        [
+          "Case Fatality Rate",
+          "Per 100 cases of the disease"
+        ]
       ]
     },
     "mnemonic": {
@@ -830,7 +1559,12 @@
     "mcqs": [
       {
         "question": "Which denominator is used to calculate Maternal Mortality Ratio (MMR)?",
-        "options": ["1,000 women of reproductive age", "1,000 live births", "100,000 live births", "10,000 total population"],
+        "options": [
+          "1,000 women of reproductive age",
+          "1,000 live births",
+          "100,000 live births",
+          "10,000 total population"
+        ],
         "answer_index": 2,
         "explanation": "MMR is expressed as maternal deaths per 100,000 live births."
       }
@@ -843,7 +1577,12 @@
     "subject": "Medical-Surgical",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["Endocrine", "Diabetes", "DKA", "NORCET"],
+    "tags": [
+      "Endocrine",
+      "Diabetes",
+      "DKA",
+      "NORCET"
+    ],
     "summary": "Compare Diabetic Ketoacidosis and Hyperosmolar Hyperglycemic State plus priority fluid/electrolyte order.",
     "key_points": [
       "First priority in BOTH DKA and HHS is IV Fluid resuscitation (0.9% NS) — NOT insulin first!",
@@ -852,12 +1591,32 @@
     ],
     "table": {
       "caption": "DKA vs HHS Side-by-Side",
-      "headers": ["Feature", "DKA", "HHS"],
+      "headers": [
+        "Feature",
+        "DKA",
+        "HHS"
+      ],
       "rows": [
-        ["Typical type", "Type 1 DM", "Type 2 DM (older adults)"],
-        ["Blood glucose", "250–600 mg/dL", "Often >600 mg/dL"],
-        ["Ketones / Acidosis", "Strongly positive; pH <7.30", "Absent or minimal; pH >7.30"],
-        ["Respirations", "Kussmaul (deep, rapid)", "Normal / shallow"]
+        [
+          "Typical type",
+          "Type 1 DM",
+          "Type 2 DM (older adults)"
+        ],
+        [
+          "Blood glucose",
+          "250–600 mg/dL",
+          "Often >600 mg/dL"
+        ],
+        [
+          "Ketones / Acidosis",
+          "Strongly positive; pH <7.30",
+          "Absent or minimal; pH >7.30"
+        ],
+        [
+          "Respirations",
+          "Kussmaul (deep, rapid)",
+          "Normal / shallow"
+        ]
       ]
     },
     "mnemonic": {
@@ -867,7 +1626,12 @@
     "mcqs": [
       {
         "question": "A patient in DKA has blood glucose 520 mg/dL and serum potassium 2.9 mEq/L. What should the nurse clarify BEFORE starting IV insulin?",
-        "options": ["Withhold fluids", "Replace potassium before initiating insulin", "Give oral metformin", "Restrict all electrolytes"],
+        "options": [
+          "Withhold fluids",
+          "Replace potassium before initiating insulin",
+          "Give oral metformin",
+          "Restrict all electrolytes"
+        ],
         "answer_index": 1,
         "explanation": "Insulin shifts K⁺ into cells; giving it when K⁺ is already 2.9 mEq/L can trigger fatal cardiac arrhythmias."
       }
@@ -880,7 +1644,12 @@
     "subject": "Fundamentals",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["Wound Care", "Fundamentals", "NORCET", "GNM"],
+    "tags": [
+      "Wound Care",
+      "Fundamentals",
+      "NORCET",
+      "GNM"
+    ],
     "summary": "Distinguish Stage 1 through Stage 4, Unstageable injuries, and Braden Scale risk thresholds.",
     "key_points": [
       "Braden Scale scores 6–23: LOWER score = HIGHER pressure injury risk (≤18 indicates risk; ≤9 very high risk).",
@@ -889,13 +1658,31 @@
     ],
     "table": {
       "caption": "Pressure Injury Staging",
-      "headers": ["Stage", "Tissue Depth / Key Visual"],
+      "headers": [
+        "Stage",
+        "Tissue Depth / Key Visual"
+      ],
       "rows": [
-        ["Stage 1", "Intact skin with non-blanchable erythema"],
-        ["Stage 2", "Partial-thickness skin loss (shallow open ulcer or intact/ruptured serum blister)"],
-        ["Stage 3", "Full-thickness skin loss; subcutaneous fat visible (no bone/tendon)"],
-        ["Stage 4", "Full-thickness tissue loss exposing bone, tendon, or muscle"],
-        ["Unstageable", "Wound bed obscured by slough or eschar"]
+        [
+          "Stage 1",
+          "Intact skin with non-blanchable erythema"
+        ],
+        [
+          "Stage 2",
+          "Partial-thickness skin loss (shallow open ulcer or intact/ruptured serum blister)"
+        ],
+        [
+          "Stage 3",
+          "Full-thickness skin loss; subcutaneous fat visible (no bone/tendon)"
+        ],
+        [
+          "Stage 4",
+          "Full-thickness tissue loss exposing bone, tendon, or muscle"
+        ],
+        [
+          "Unstageable",
+          "Wound bed obscured by slough or eschar"
+        ]
       ]
     },
     "mnemonic": {
@@ -905,7 +1692,12 @@
     "mcqs": [
       {
         "question": "A bedbound patient's Braden Scale score is 11. What does this indicate?",
-        "options": ["No risk", "High risk for pressure injury", "Fully healed skin", "Severe dehydration only"],
+        "options": [
+          "No risk",
+          "High risk for pressure injury",
+          "Fully healed skin",
+          "Severe dehydration only"
+        ],
         "answer_index": 1,
         "explanation": "On the Braden Scale (6–23), lower scores mean higher risk. A score of 10–12 indicates high risk."
       }
@@ -918,7 +1710,12 @@
     "subject": "Mental Health",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["Psychiatry", "Lithium", "Pharmacology", "NORCET"],
+    "tags": [
+      "Psychiatry",
+      "Lithium",
+      "Pharmacology",
+      "NORCET"
+    ],
     "summary": "Keep lithium's narrow therapeutic window (0.6–1.2 mEq/L) and sodium-hydration interaction fresh for exams.",
     "key_points": [
       "Therapeutic serum lithium range: 0.6–1.2 mEq/L. Toxicity begins above 1.5 mEq/L.",
@@ -927,11 +1724,23 @@
     ],
     "table": {
       "caption": "Lithium Level Warning Ladder",
-      "headers": ["Serum Level", "Typical Presentation"],
+      "headers": [
+        "Serum Level",
+        "Typical Presentation"
+      ],
       "rows": [
-        ["0.6 – 1.2 mEq/L", "Therapeutic (fine hand tremor, mild thirst/polyuria possible)"],
-        ["1.5 – 2.0 mEq/L", "Mild–moderate toxicity: coarse tremor, nausea, diarrhea, drowsiness"],
-        ["> 2.0 mEq/L", "Severe toxicity: ataxia, confusion, seizures, arrhythmias (hold & urgent care)"]
+        [
+          "0.6 – 1.2 mEq/L",
+          "Therapeutic (fine hand tremor, mild thirst/polyuria possible)"
+        ],
+        [
+          "1.5 – 2.0 mEq/L",
+          "Mild–moderate toxicity: coarse tremor, nausea, diarrhea, drowsiness"
+        ],
+        [
+          "> 2.0 mEq/L",
+          "Severe toxicity: ataxia, confusion, seizures, arrhythmias (hold & urgent care)"
+        ]
       ]
     },
     "mnemonic": {
@@ -941,7 +1750,12 @@
     "mcqs": [
       {
         "question": "A patient taking lithium reports severe diarrhea, vomiting, and a coarse hand tremor. What is the priority nursing action?",
-        "options": ["Double the next dose", "Hold lithium and notify the provider for a stat lithium level", "Switch to a salt-free diet", "Reassure that coarse tremor is harmless"],
+        "options": [
+          "Double the next dose",
+          "Hold lithium and notify the provider for a stat lithium level",
+          "Switch to a salt-free diet",
+          "Reassure that coarse tremor is harmless"
+        ],
         "answer_index": 1,
         "explanation": "Coarse tremor and GI upset indicate potential lithium toxicity. Hold the dose and check serum lithium immediately."
       }
@@ -954,7 +1768,13 @@
     "subject": "Anatomy & Physiology",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["Anatomy", "Cardiology", "GNM", "BSc", "NORCET"],
+    "tags": [
+      "Anatomy",
+      "Cardiology",
+      "GNM",
+      "BSc",
+      "NORCET"
+    ],
     "summary": "Trace blood cleanly through all 4 chambers & valves plus auscultation landmarks (APE To Man).",
     "key_points": [
       "S1 ('lub') = closure of AV valves (Mitral & Tricuspid). S2 ('dub') = closure of Semilunar valves (Aortic & Pulmonic).",
@@ -963,13 +1783,31 @@
     ],
     "table": {
       "caption": "Auscultation Landmarks",
-      "headers": ["Valve", "Intercostal Space (ICS)"],
+      "headers": [
+        "Valve",
+        "Intercostal Space (ICS)"
+      ],
       "rows": [
-        ["Aortic (A)", "2nd ICS, right sternal border"],
-        ["Pulmonic (P)", "2nd ICS, left sternal border"],
-        ["Erb's Point (E)", "3rd ICS, left sternal border"],
-        ["Tricuspid (T)", "4th/5th ICS, left sternal border"],
-        ["Mitral / Apex (M)", "5th ICS, left midclavicular line"]
+        [
+          "Aortic (A)",
+          "2nd ICS, right sternal border"
+        ],
+        [
+          "Pulmonic (P)",
+          "2nd ICS, left sternal border"
+        ],
+        [
+          "Erb's Point (E)",
+          "3rd ICS, left sternal border"
+        ],
+        [
+          "Tricuspid (T)",
+          "4th/5th ICS, left sternal border"
+        ],
+        [
+          "Mitral / Apex (M)",
+          "5th ICS, left midclavicular line"
+        ]
       ]
     },
     "mnemonic": {
@@ -979,7 +1817,12 @@
     "mcqs": [
       {
         "question": "Where is the Mitral (apical pulse) auscultation point located in an adult?",
-        "options": ["2nd ICS right sternal border", "2nd ICS left sternal border", "5th ICS left midclavicular line", "4th ICS right sternal border"],
+        "options": [
+          "2nd ICS right sternal border",
+          "2nd ICS left sternal border",
+          "5th ICS left midclavicular line",
+          "4th ICS right sternal border"
+        ],
         "answer_index": 2,
         "explanation": "The point of maximal impulse (PMI) / mitral area lies at the 5th intercostal space, left midclavicular line."
       }
@@ -992,7 +1835,12 @@
     "subject": "Medical-Surgical",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["Neuro", "ICP", "ICU", "NORCET"],
+    "tags": [
+      "Neuro",
+      "ICP",
+      "ICU",
+      "NORCET"
+    ],
     "summary": "Catch early signs of rising intracranial pressure before brainstem herniation and know Cushing's triad cold.",
     "key_points": [
       "EARLIEST sign of increased ICP is a subtle change in Level of Consciousness (restlessness, confusion, drowsiness).",
@@ -1001,11 +1849,23 @@
     ],
     "table": {
       "caption": "Cushing's Triad (Late, Life-Threatening Sign)",
-      "headers": ["Component", "Direction"],
+      "headers": [
+        "Component",
+        "Direction"
+      ],
       "rows": [
-        ["Systolic Blood Pressure", "INCREASED (widening pulse pressure)"],
-        ["Heart Rate", "DECREASED (bradycardia)"],
-        ["Respirations", "IRREGULAR (e.g., Cheyne-Stokes)"]
+        [
+          "Systolic Blood Pressure",
+          "INCREASED (widening pulse pressure)"
+        ],
+        [
+          "Heart Rate",
+          "DECREASED (bradycardia)"
+        ],
+        [
+          "Respirations",
+          "IRREGULAR (e.g., Cheyne-Stokes)"
+        ]
       ]
     },
     "mnemonic": {
@@ -1033,7 +1893,13 @@
     "subject": "Pediatrics",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["Pediatrics", "CHO", "NHM", "ORS", "IMNCI"],
+    "tags": [
+      "Pediatrics",
+      "CHO",
+      "NHM",
+      "ORS",
+      "IMNCI"
+    ],
     "summary": "Know WHO low-osmolarity ORS composition, Zinc dosing duration, and dehydration classification.",
     "key_points": [
       "WHO low-osmolarity ORS total osmolarity is 245 mOsm/L (glucose 75, Na⁺ 75, Cl⁻ 65, K⁺ 20, citrate 10 mmol/L).",
@@ -1042,11 +1908,27 @@
     ],
     "table": {
       "caption": "WHO Dehydration Plans",
-      "headers": ["Classification", "Plan", "Key Management"],
+      "headers": [
+        "Classification",
+        "Plan",
+        "Key Management"
+      ],
       "rows": [
-        ["No dehydration", "Plan A", "Home fluids, continued feeding, ORS after loose stools + Zinc"],
-        ["Some dehydration", "Plan B", "ORS 75 mL/kg over 4 hours under supervision + reassess"],
-        ["Severe dehydration", "Plan C", "Urgent IV Ringer's Lactate (100 mL/kg per age protocol)"]
+        [
+          "No dehydration",
+          "Plan A",
+          "Home fluids, continued feeding, ORS after loose stools + Zinc"
+        ],
+        [
+          "Some dehydration",
+          "Plan B",
+          "ORS 75 mL/kg over 4 hours under supervision + reassess"
+        ],
+        [
+          "Severe dehydration",
+          "Plan C",
+          "Urgent IV Ringer's Lactate (100 mL/kg per age protocol)"
+        ]
       ]
     },
     "mnemonic": {
@@ -1056,7 +1938,12 @@
     "mcqs": [
       {
         "question": "For how many days should oral Zinc be administered to a child with acute diarrhea under WHO/IMNCI guidelines?",
-        "options": ["3 days", "5 days", "10 days", "14 days"],
+        "options": [
+          "3 days",
+          "5 days",
+          "10 days",
+          "14 days"
+        ],
         "answer_index": 3,
         "explanation": "WHO recommends daily Zinc supplementation for 14 days to shorten episode duration and lower repeat diarrhea risk."
       }
@@ -1069,7 +1956,13 @@
     "subject": "OBG & Midwifery",
     "read_time": "4 min read",
     "difficulty": "High-Yield",
-    "tags": ["ANC", "CHO", "NHM", "OBG", "Midwifery"],
+    "tags": [
+      "ANC",
+      "CHO",
+      "NHM",
+      "OBG",
+      "Midwifery"
+    ],
     "summary": "Core Indian maternal-health protocols for minimum ANC visits, iron-folic acid, calcium, and Td vaccination.",
     "key_points": [
       "Minimum 4 routine ANC visits recommended (ideally 1st <12 wks, 2nd 14–26 wks, 3rd 28–34 wks, 4th 36 wks–term).",
@@ -1078,12 +1971,27 @@
     ],
     "table": {
       "caption": "Prophylactic Antenatal Supplements (India)",
-      "headers": ["Supplement / Vaccine", "Key Schedule"],
+      "headers": [
+        "Supplement / Vaccine",
+        "Key Schedule"
+      ],
       "rows": [
-        ["Folic Acid (1st trimester)", "400 mcg/day (prevents neural tube defects)"],
-        ["Iron + Folic Acid (from 2nd trim.)", "60 mg elemental iron + 500 mcg FA daily (≥180 days)"],
-        ["Calcium (from 2nd trim.)", "500 mg BD (1000 mg/day) separate from iron"],
-        ["Td-1 & Td-2 (primigravida)", "Td-1 early; Td-2 four weeks later (Td-Booster if prev. in 3 yrs)"]
+        [
+          "Folic Acid (1st trimester)",
+          "400 mcg/day (prevents neural tube defects)"
+        ],
+        [
+          "Iron + Folic Acid (from 2nd trim.)",
+          "60 mg elemental iron + 500 mcg FA daily (≥180 days)"
+        ],
+        [
+          "Calcium (from 2nd trim.)",
+          "500 mg BD (1000 mg/day) separate from iron"
+        ],
+        [
+          "Td-1 & Td-2 (primigravida)",
+          "Td-1 early; Td-2 four weeks later (Td-Booster if prev. in 3 yrs)"
+        ]
       ]
     },
     "mnemonic": {
@@ -1093,7 +2001,12 @@
     "mcqs": [
       {
         "question": "Why should a pregnant woman avoid taking her iron and calcium tablets together?",
-        "options": ["Causes hypertension", "Calcium reduces iron absorption", "Triggers preterm labor", "Deactivates folic acid"],
+        "options": [
+          "Causes hypertension",
+          "Calcium reduces iron absorption",
+          "Triggers preterm labor",
+          "Deactivates folic acid"
+        ],
         "answer_index": 1,
         "explanation": "Calcium competes with iron absorption in the GI tract; separate the two supplements by at least 2 hours."
       }
@@ -1106,7 +2019,13 @@
     "subject": "Research & Management",
     "read_time": "5 min read",
     "difficulty": "High-Yield",
-    "tags": ["Research", "Management", "NORCET", "BSc", "MSc"],
+    "tags": [
+      "Research",
+      "Management",
+      "NORCET",
+      "BSc",
+      "MSc"
+    ],
     "summary": "Quick review of Independent vs Dependent variables, bioethical principles, and leadership styles.",
     "key_points": [
       "Independent variable = manipulated/cause; Dependent variable = measured outcome/effect.",
@@ -1115,13 +2034,31 @@
     ],
     "table": {
       "caption": "Bioethical Principles Quick Guide",
-      "headers": ["Principle", "Simple Meaning"],
+      "headers": [
+        "Principle",
+        "Simple Meaning"
+      ],
       "rows": [
-        ["Autonomy", "Respect patient's informed consent / right to refuse"],
-        ["Beneficence", "Act in the patient's best interest"],
-        ["Non-maleficence", "Avoid causing harm or negligence"],
-        ["Justice", "Treat patients fairly and allocate resources equitably"],
-        ["Fidelity", "Keep promises and professional commitments"]
+        [
+          "Autonomy",
+          "Respect patient's informed consent / right to refuse"
+        ],
+        [
+          "Beneficence",
+          "Act in the patient's best interest"
+        ],
+        [
+          "Non-maleficence",
+          "Avoid causing harm or negligence"
+        ],
+        [
+          "Justice",
+          "Treat patients fairly and allocate resources equitably"
+        ],
+        [
+          "Fidelity",
+          "Keep promises and professional commitments"
+        ]
       ]
     },
     "mnemonic": {
@@ -1131,7 +2068,12 @@
     "mcqs": [
       {
         "question": "A competent adult refuses a recommended blood transfusion for religious reasons. Honoring this decision demonstrates which ethical principle?",
-        "options": ["Non-maleficence", "Justice", "Autonomy", "Paternalism"],
+        "options": [
+          "Non-maleficence",
+          "Justice",
+          "Autonomy",
+          "Paternalism"
+        ],
         "answer_index": 2,
         "explanation": "Respecting an informed, competent patient's right to refuse treatment exemplifies Autonomy."
       }
