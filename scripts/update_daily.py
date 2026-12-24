@@ -123,6 +123,33 @@ JOB_SIGNAL_WORDS = (
 )
 
 
+STOP_WORDS = {
+    "the", "and", "for", "with", "from", "out", "new", "here", "link", "check",
+    "download", "pdf", "at", "in", "of", "to", "on", "is", "by", "this", "direct",
+    "india", "today", "times", "economic", "jagran", "josh", "careers360", "mirror",
+}
+
+
+def title_tokens(text: str) -> set[str]:
+    clean = re.sub(r"\s*[-|–]\s*[^-|–]+$", "", text or "")  # drop trailing "- Publisher"
+    words = re.findall(r"[a-z0-9]{3,}", clean.lower())
+    return {w for w in words if w not in STOP_WORDS}
+
+
+def is_near_duplicate(title: str, existing_token_sets: list[set[str]], threshold: float = 0.55) -> bool:
+    toks = title_tokens(title)
+    if len(toks) < 3:
+        return False
+    for prev in existing_token_sets:
+        if not prev:
+            continue
+        inter = len(toks & prev)
+        union = len(toks | prev)
+        if union and (inter / union) >= threshold:
+            return True
+    return False
+
+
 def matches_keywords(text: str, keywords: list[str], feed_type: str = "") -> bool:
     low = text.lower()
     if any(bad in low for bad in EXCLUDE_NEWS_WORDS):
@@ -155,6 +182,7 @@ def main() -> int:
 
     existing_urls = {j.get("official_url", "").strip().lower() for j in jobs}
     existing_titles = {re.sub(r"\W+", "", j.get("title", "").lower()) for j in jobs}
+    existing_token_sets = [title_tokens(j.get("title", "")) for j in jobs]
 
     feeds_checked = 0
     new_jobs_added = 0
@@ -183,7 +211,11 @@ def main() -> int:
                     continue
 
                 norm_title = re.sub(r"\W+", "", item["title"].lower())
-                if item["link"].lower() in existing_urls or norm_title in existing_titles:
+                if (
+                    item["link"].lower() in existing_urls
+                    or norm_title in existing_titles
+                    or is_near_duplicate(item["title"], existing_token_sets)
+                ):
                     continue
 
                 digest = hashlib.sha1(item["link"].encode("utf-8")).hexdigest()[:8]
@@ -229,6 +261,7 @@ def main() -> int:
                 })
                 existing_urls.add(item["link"].lower())
                 existing_titles.add(norm_title)
+                existing_token_sets.append(title_tokens(item["title"]))
                 new_jobs_added += 1
                 added_from_feed += 1
 
