@@ -1,0 +1,45 @@
+{
+  "last_research_utc": "2026-12-24T09:14:13Z",
+  "last_verify_utc": null,
+  "portals_checked": [
+    {
+      "id": "wbhealth-career",
+      "name": "WB Health Career & CMOH (Swasthya Bhawan)",
+      "status": "skipped",
+      "found": 0,
+      "note": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
+    },
+    {
+      "id": "aiims-exams-recruitments",
+      "name": "AIIMS Exams Recruitments",
+      "status": "ok",
+      "found": 0,
+      "note": ""
+    },
+    {
+      "id": "jipmer-jobs",
+      "name": "JIPMER Puducherry Jobs",
+      "status": "skipped",
+      "found": 0,
+      "note": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "id": "esic-recruitments",
+      "name": "ESIC Recruitments",
+      "status": "ok",
+      "found": 0,
+      "note": ""
+    },
+    {
+      "id": "tn-mrb-notifications",
+      "name": "Tamil Nadu MRB Notifications",
+      "status": "skipped",
+      "found": 0,
+      "note": "<urlopen error [Errno 11002] getaddrinfo failed>"
+    }
+  ],
+  "candidates_queued": 0,
+  "last_promoted": 0,
+  "last_rejected": 0,
+  "recent_decisions": []
+}

@@ -81,14 +81,26 @@ def format_job_alert(job: dict, base_url: str) -> tuple[str, dict]:
     pdf_url = job.get("notification_pdf_url") or job.get("official_url") or page_url
 
     is_wb = bool(job.get("priority")) or (job.get("state") or "").lower() == "west bengal"
-    header = "🔥 <b>WEST BENGAL PRIORITY NURSING ALERT</b>" if is_wb else "🚨 <b>NEW NURSING ALERT</b>"
+    is_fake = bool(job.get("is_fake_alert")) or "fake" in (job.get("verified_label") or "").lower()
+    if is_fake:
+        header = "⚠️ <b>FAKE NOTICE / FACT-CHECK WARNING</b>"
+    elif is_wb:
+        header = "🔥 <b>WEST BENGAL PRIORITY NURSING ALERT</b>"
+    else:
+        header = "🚨 <b>NEW NURSING ALERT</b>"
+
+    vlabel = job.get("verified_label")
+    vscore = job.get("verified_score")
+    verify_line = f"🛡 <b>Verified:</b> {html.escape(str(vlabel))} ({vscore}/100)\n" if vlabel else ""
+
     text = (
         f"{header}\n"
         f"<b>{title}</b>\n\n"
         f"🏥 <b>Org:</b> {org}\n"
         f"🏷 <b>Type:</b> {emp}\n"
         f"📍 <b>State:</b> {state}\n"
-        f"📅 <b>Date:</b> {posted}\n\n"
+        f"📅 <b>Date:</b> {posted}\n"
+        f"{verify_line}\n"
         f"{summary}\n\n"
         f"<i>Verify final eligibility & closing date on the official PDF.</i>"
     )

@@ -2,8 +2,8 @@ name: Fast Nursing Job Alert Watcher (Telegram)
 
 on:
   schedule:
-    # Polls every 5 minutes (West Bengal priority feeds checked first!)
-    # Free & unlimited on public GitHub repositories.
+    # 3-Agent Pipeline runs every 5 minutes (WB priority first):
+    # Research Agent (direct govt portals) + RSS Updater -> Verify Agent -> Telegram Publisher
     - cron: "*/5 * * * *"
   workflow_dispatch:
 
@@ -26,22 +26,28 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Check priority WB & national RSS feeds
+      - name: Stage 1A — Research Agent (Direct Official Govt Portals)
+        run: python scripts/agent_research.py
+
+      - name: Stage 1B — Multi-Feed RSS Updater (WB Priority First)
         run: python scripts/update_daily.py --no-note
 
-      - name: Post new alerts to Telegram (WB priority first)
+      - name: Stage 2 — Verify & Anti-Fake Agent
+        run: python scripts/agent_verify.py
+
+      - name: Stage 3 — Publish Verified Alerts to Telegram
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python scripts/notify_telegram.py --max-posts 8
 
-      - name: Commit newly caught jobs & posted history
+      - name: Commit newly verified jobs, audit report & posted history
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if ! git diff --quiet data/; then
             git add data/
-            git commit -m "chore: instant nursing job alert check ($(date -u +'%Y-%m-%d %H:%M'))"
+            git commit -m "chore: 3-agent verified nursing job check ($(date -u +'%Y-%m-%d %H:%M'))"
             git push
           else
             echo "No new notifications found."
