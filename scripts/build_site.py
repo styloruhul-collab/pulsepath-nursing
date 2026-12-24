@@ -200,6 +200,10 @@ def layout(
 
     index_script = f"<script>window.PULSEPATH_INDEX = {json.dumps(lookup_index, ensure_ascii=False)};</script>"
 
+    tg_url = (config.get("social", {}).get("telegram") or "").strip()
+    tg_live_link = f' · <a href="{esc(tg_url)}" target="_blank" rel="noopener noreferrer">Join Telegram Alerts ↗</a>' if tg_url else ""
+    tg_footer_item = f'<li><a href="{esc(tg_url)}" target="_blank" rel="noopener noreferrer">Telegram Job Alerts ↗</a></li>' if tg_url else ""
+
     return f"""<!DOCTYPE html>
 <html lang="{esc(config.get("language", "en-IN"))}" data-theme="dark">
 <head>
@@ -228,7 +232,7 @@ def layout(
   <div class="live-bar">
     <div class="container live-bar-inner">
       <div><span class="live-dot" aria-hidden="true"></span>Auto-Sync Active: <strong>{esc(last_run)}</strong> · {esc(schedule_label)}</div>
-      <div><a href="{prefix}feed.xml">RSS Feed</a> · <a href="{prefix}about/index.html#disclaimer">Verify Official PDFs</a></div>
+      <div><a href="{prefix}feed.xml">RSS Feed</a>{tg_live_link} · <a href="{prefix}about/index.html#disclaimer">Verify Official PDFs</a></div>
     </div>
   </div>
 
@@ -283,6 +287,7 @@ def layout(
             <li><a href="{prefix}notes/index.html">Daily Exam Notes</a></li>
             <li><a href="{prefix}quiz/index.html">30-Day MCQ Bank</a></li>
             <li><a href="{prefix}books/index.html">In-Site PDF Handbooks</a></li>
+            {tg_footer_item}
           </ul>
         </div>
         <div>
@@ -502,6 +507,12 @@ def build_home(config, log, jobs, notes, queue, books, sources, all_mcqs, lookup
         for p in sources.get("official_portals", [])
     )
 
+    tg_url = (config.get("social", {}).get("telegram") or "").strip()
+    tg_hero_btn = (
+        f'<a class="btn btn-secondary" href="{esc(tg_url)}" target="_blank" rel="noopener noreferrer">Join Telegram ↗</a>'
+        if tg_url else ""
+    )
+
     body = f"""
     <section class="hero">
       <div class="container">
@@ -514,6 +525,7 @@ def build_home(config, log, jobs, notes, queue, books, sources, all_mcqs, lookup
               <a class="btn btn-primary" href="jobs/index.html">Explore {len(jobs)} Job Trackers</a>
               <a class="btn btn-secondary" href="books/index.html">Open PDF Library</a>
               <a class="btn btn-violet" href="quiz/index.html">Practice {len(all_mcqs)} MCQs</a>
+              {tg_hero_btn}
             </div>
           </div>
           {holo_html}
@@ -633,6 +645,12 @@ def build_jobs(config, log, jobs, sources, lookup_index):
         f'<a class="portal-link" href="{esc(p["url"])}" target="_blank" rel="noopener noreferrer">'
         f'<span>{esc(p["name"])}<small>{esc(p["category"])}</small></span><span>↗</span></a>'
         for p in sources.get("official_portals", [])
+    )
+
+    tg_url = (config.get("social", {}).get("telegram") or "").strip()
+    tg_hero_btn = (
+        f'<a class="btn btn-secondary" href="{esc(tg_url)}" target="_blank" rel="noopener noreferrer">Join Telegram ↗</a>'
+        if tg_url else ""
     )
 
     body = f"""
@@ -798,6 +816,12 @@ def build_notes(config, log, notes, queue, lookup_index):
         f'<td><span class="badge badge-violet">{esc(q["subject"])}</span></td>'
         f'<td>{len(q.get("mcqs", []))} MCQ</td></tr>'
         for i, q in enumerate(queue, 1)
+    )
+
+    tg_url = (config.get("social", {}).get("telegram") or "").strip()
+    tg_hero_btn = (
+        f'<a class="btn btn-secondary" href="{esc(tg_url)}" target="_blank" rel="noopener noreferrer">Join Telegram ↗</a>'
+        if tg_url else ""
     )
 
     body = f"""
@@ -993,6 +1017,12 @@ def build_quiz(config, log, all_mcqs, lookup_index):
         for s in subjects
     ]
 
+    tg_url = (config.get("social", {}).get("telegram") or "").strip()
+    tg_hero_btn = (
+        f'<a class="btn btn-secondary" href="{esc(tg_url)}" target="_blank" rel="noopener noreferrer">Join Telegram ↗</a>'
+        if tg_url else ""
+    )
+
     body = f"""
     <section class="page-banner">
       <div class="container">
@@ -1040,6 +1070,12 @@ def build_quiz(config, log, all_mcqs, lookup_index):
 
 
 def build_books(config, log, books, lookup_index):
+    tg_url = (config.get("social", {}).get("telegram") or "").strip()
+    tg_hero_btn = (
+        f'<a class="btn btn-secondary" href="{esc(tg_url)}" target="_blank" rel="noopener noreferrer">Join Telegram ↗</a>'
+        if tg_url else ""
+    )
+
     body = f"""
     <section class="page-banner">
       <div class="container">
@@ -1095,6 +1131,12 @@ def build_about(config, log, lookup_index):
         f'<td><span class="badge badge-open">{esc(h.get("status", "ok"))}</span></td>'
         f'<td>{esc(h.get("summary", ""))}</td></tr>'
         for h in (log.get("history") or [])[:8]
+    )
+
+    tg_url = (config.get("social", {}).get("telegram") or "").strip()
+    tg_hero_btn = (
+        f'<a class="btn btn-secondary" href="{esc(tg_url)}" target="_blank" rel="noopener noreferrer">Join Telegram ↗</a>'
+        if tg_url else ""
     )
 
     body = f"""
