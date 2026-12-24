@@ -1,0 +1,16 @@
+[build]
+  command = "python3 scripts/generate_handbooks.py && python3 scripts/build_site.py"
+  publish = "dist"
+
+[[headers]]
+  for = "/library/*.pdf"
+  [headers.values]
+    Content-Type = "application/pdf"
+    X-Content-Type-Options = "nosniff"
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

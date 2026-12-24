@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""Zero-dependency Telegram Channel Auto-Poster for PulsePath.
+
+Reads newly added nursing jobs (and optionally newly published daily notes)
+from ./data and sends formatted alerts with inline Apply / Official PDF buttons
+to your Telegram channel.
+
+Required environment variables (set as GitHub Actions Secrets — never hardcode):
+  TELEGRAM_BOT_TOKEN   Bot token from @BotFather
+  TELEGRAM_CHAT_ID     Channel username (e.g. @pulsepathnursing) or numeric -100... ID
+
+Flags:
+  --include-notes   Also announce newly published daily exam notes
+  --seed-existing   Mark all current items as already posted (run once on setup)
+  --dry-run         Print formatted Telegram messages without sending or saving
+"""
+
+from __future__ import annotations
+
+import argparse
+import html
+import json
+import os
+import sys
+import urllib.error
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT / "data"
+HISTORY_FILE = DATA_DIR / "posted_history.json"
+
+
+def load_json(name: str, default=None):
+    path = DATA_DIR / name
+    if not path.exists():
+        return default if default is not None else []
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def save_json(name: str, data) -> None:
+    (DATA_DIR / name).write_text(
+        json.dumps(data, indent=2, ensure_ascii=False) + "\n",
+        encoding="utf-8",
+    )
+
+
+def send_telegram_message(token: str, chat_id: str, text: str, reply_markup: dict | None = None) -> dict:
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    payload: dict = {
+        "chat_id": chat_id,
+        "text": text,
+        "parse_mode": "HTML",
+        "disable_web_page_preview": True,
+    }
+    if reply_markup:
+        payload["reply_markup"] = reply_markup
+
+    body = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(
+        url,
+        data=body,
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def format_job_alert(job: dict, base_url: str) -> tuple[str, dict]:
+    title = html.escape(job.get("title", "New Nursing Notification"))
+    org = html.escape(job.get("organization", "Official Portal"))
+    emp = html.escape(job.get("employment_type") or job.get("category", "Govt"))
+    state = html.escape(job.get("state", "All India"))
+    posted = html.escape((job.get("posted_date") or "")[:10])
+    summary = html.escape((job.get("summary") or "")[:260])
+
+    page_url = f"{base_url}/jobs/{job['slug']}.html" if base_url else ""
+    apply_url = job.get("apply_url") or job.get("official_url") or page_url
+    pdf_url = job.get("notification_pdf_url") or job.get("official_url") or page_url
+
+    text = (
+        f"🚨 <b>NEW NURSING ALERT</b>\n"
+        f"<b>{title}</b>\n\n"
+        f"🏥 <b>Org:</b> {org}\n"
+        f"🏷 <b>Type:</b> {emp}\n"
+        f"📍 <b>State:</b> {state}\n"
+        f"📅 <b>Date:</b> {posted}\n\n"
+        f"{summary}\n\n"
+        f"<i>Verify final eligibility & closing date on the official PDF.</i>"
+    )
+
+    buttons = []
+    row1 = []
+    if apply_url.startswith(("https://", "http://")):
+        row1.append({"text": "Apply Online ↗", "url": apply_url})
+    if pdf_url.startswith(("https://", "http://")) and pdf_url != apply_url:
+        row1.append({"text": "Official PDF ↗", "url": pdf_url})
+    if row1:
+        buttons.append(row1)
+    if page_url.startswith(("https://", "http://")):
+        buttons.append([{"text": "View on PulsePath", "url": page_url}])
+
+    return text, {"inline_keyboard": buttons} if buttons else {}
+
+
+def format_note_alert(note: dict, base_url: str) -> tuple[str, dict]:
+    title = html.escape(note.get("title", "Daily Nursing Note"))
+    subject = html.escape(note.get("subject", "Nursing"))
+    summary = html.escape((note.get("summary") or "")[:260])
+    mcq_n = len(note.get("mcqs", []))
+    page_url = f"{base_url}/notes/{note['slug']}.html" if base_url else ""
+
+    text = (
+        f"📚 <b>DAILY EXAM NOTE — {subject.upper()}</b>\n"
+        f"<b>{title}</b>\n\n"
+        f"{summary}\n\n"
+        f"✅ Includes reference table, memory hook & {mcq_n} practice MCQ(s)."
+    )
+    markup = {"inline_keyboard": [[{"text": "Read Note & Practice MCQ →", "url": page_url}]]} if page_url else {}
+    return text, markup
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Post new PulsePath alerts to Telegram")
+    parser.add_argument("--include-notes", action="store_true", help="Also post newly published daily notes")
+    parser.add_argument("--seed-existing", action="store_true", help="Mark current items posted without sending")
+    parser.add_argument("--dry-run", action="store_true", help="Preview messages without sending or saving")
+    parser.add_argument("--max-posts", type=int, default=5, help="Max messages per run to prevent channel spam")
+    args = parser.parse_args()
+
+    config = load_json("site_config.json", {})
+    base_url = (config.get("base_url") or "").rstrip("/")
+    jobs = load_json("jobs.json", [])
+    notes = load_json("notes.json", [])
+    history = load_json("posted_history.json", {"jobs": [], "notes": [], "last_posted_utc": None})
+
+    posted_jobs = set(history.get("jobs", []))
+    posted_notes = set(history.get("notes", []))
+
+    if args.seed_existing:
+        history["jobs"] = sorted(posted_jobs | {j["id"] for j in jobs})
+        history["notes"] = sorted(posted_notes | {n["id"] for n in notes})
+        history["last_posted_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        if not args.dry_run:
+            save_json("posted_history.json", history)
+        print(f"Seeded posted_history.json ({len(history['jobs'])} jobs, {len(history['notes'])} notes marked sent).")
+        return 0
+
+    new_jobs = [j for j in jobs if j["id"] not in posted_jobs and j.get("status") != "Expired"]
+    new_notes = [n for n in notes if args.include_notes and n["id"] not in posted_notes]
+
+    pending: list[tuple[str, str, str, dict]] = []
+    for j in new_jobs:
+        text, markup = format_job_alert(j, base_url)
+        pending.append(("job", j["id"], text, markup))
+    for n in new_notes:
+        text, markup = format_note_alert(n, base_url)
+        pending.append(("note", n["id"], text, markup))
+
+    if not pending:
+        print("No new notifications to post.")
+        return 0
+
+    pending = pending[: args.max_posts]
+
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+
+    if not args.dry_run and (not token or not chat_id):
+        print("Skipping send: TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID not set in environment.")
+        return 0
+
+    sent_count = 0
+    for kind, item_id, text, markup in pending:
+        if args.dry_run:
+            print(f"\n--- [DRY-RUN {kind.upper()}: {item_id}] ---\n{text}\nButtons: {markup}")
+            sent_count += 1
+            continue
+
+        try:
+            res = send_telegram_message(token, chat_id, text, markup)
+            if not res.get("ok"):
+                print(f"WARN: Telegram API returned ok=false for {item_id}", file=sys.stderr)
+                continue
+            if kind == "job":
+                posted_jobs.add(item_id)
+            else:
+                posted_notes.add(item_id)
+            sent_count += 1
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            print(f"WARN: Failed to post {item_id}: {exc}", file=sys.stderr)
+
+    if not args.dry_run and sent_count > 0:
+        history["jobs"] = sorted(posted_jobs)
+        history["notes"] = sorted(posted_notes)
+        history["last_posted_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        save_json("posted_history.json", history)
+
+    print(f"Done: {sent_count} notification(s) {'previewed' if args.dry_run else 'posted to Telegram'}.")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,48 @@
+name: Fast Nursing Job Alert Watcher (Telegram)
+
+on:
+  schedule:
+    # Checks every 15 minutes for newly published nursing job notifications
+    # Note: GitHub Actions free cron may jitter by a few minutes under load.
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "fast-job-alerts"
+  cancel-in-progress: false
+
+jobs:
+  check-and-alert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check RSS feeds for new nursing notifications
+        run: python scripts/update_daily.py --no-note
+
+      - name: Post only new alerts to Telegram Channel
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/notify_telegram.py --max-posts 5
+
+      - name: Commit newly caught jobs & posted history
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet data/; then
+            git add data/
+            git commit -m "chore: new nursing job alert check ($(date -u +'%Y-%m-%d %H:%M'))"
+            git push
+          else
+            echo "No new notifications found."
+          fi

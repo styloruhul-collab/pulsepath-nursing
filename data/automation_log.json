@@ -1,0 +1,15 @@
+{
+  "last_run_utc": "2026-12-24T07:15:00Z",
+  "last_status": "initialized",
+  "feeds_checked": 0,
+  "new_jobs_added": 0,
+  "expired_jobs_marked": 0,
+  "note_published": null,
+  "history": [
+    {
+      "timestamp_utc": "2026-12-24T07:15:00Z",
+      "status": "initialized",
+      "summary": "Initial starter site created with 6 official recruitment trackers, 6 high-yield daily notes, 4 queued notes, and 9 curated book resources."
+    }
+  ]
+}

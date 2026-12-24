@@ -1,0 +1,33 @@
+{
+  "jobs": [
+    "aiims-norcet-portal",
+    "bihar-shsb-btsc-tracker",
+    "dsssb-delhi-nursing-tracker",
+    "esic-nursing-officer-portal",
+    "gujarat-nhm-gpssb-tracker",
+    "haryana-odisha-assam-nhm",
+    "jipmer-puducherry-tracker",
+    "karnataka-kpsc-nhm-tracker",
+    "kerala-psc-nhm-tracker",
+    "maharashtra-arogya-dmer-nhm",
+    "mns-indian-army-nursing",
+    "mp-nhm-esb-tracker",
+    "nimhans-bengaluru-tracker",
+    "pgimer-chandigarh-tracker",
+    "psu-hospital-nursing-tracker",
+    "rajasthan-rsmssb-nhm-tracker",
+    "rrb-nursing-superintendent-portal",
+    "tamil-nadu-mrb-nursing",
+    "up-nhm-uppsc-sgpgi-tracker",
+    "west-bengal-wbhrb-nhm"
+  ],
+  "notes": [
+    "abg-interpretation-rome-method",
+    "fluid-electrolyte-imbalances",
+    "high-alert-pharmacology-antidotes",
+    "immunization-schedule-cold-chain",
+    "maternal-obstetric-emergencies",
+    "normal-lab-values-critical-alerts"
+  ],
+  "last_posted_utc": "2026-12-24T08:25:00Z"
+}

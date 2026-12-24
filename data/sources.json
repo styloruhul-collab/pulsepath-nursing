@@ -1,0 +1,32 @@
+{
+  "description": "Verified RSS/Atom feeds and official portals monitored by scripts/update_daily.py.",
+  "feeds": [
+    {
+      "id": "who-news",
+      "name": "World Health Organization — News",
+      "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "type": "health_update",
+      "keywords": ["nurse", "nursing", "midwif", "health workforce", "immunization", "vaccine", "infection"],
+      "enabled": true
+    },
+    {
+      "id": "google-news-nursing-jobs-india",
+      "name": "Nursing Recruitment News (India)",
+      "url": "https://news.google.com/rss/search?q=(%22staff+nurse%22+OR+%22nursing+officer%22+OR+NORCET+OR+%22ESIC+nursing%22+OR+%22RRB+nursing%22+OR+%22CHO+recruitment%22)+India&hl=en-IN&gl=IN&ceid=IN:en",
+      "type": "job_news",
+      "keywords": ["nurse", "nursing", "norcet", "esic", "rrb", "nhm", "cho", "recruitment", "vacancy", "staff nurse", "aiims", "contractual", "pgimer", "jipmer"],
+      "enabled": true
+    }
+  ],
+  "official_portals": [
+    { "name": "AIIMS Exams (NORCET)", "url": "https://www.aiimsexams.ac.in/", "category": "Autonomous / Central" },
+    { "name": "ESIC Recruitments", "url": "https://www.esic.gov.in/recruitments", "category": "Central Govt" },
+    { "name": "Indian Railways (RRB)", "url": "https://indianrailways.gov.in/", "category": "Central Govt" },
+    { "name": "PGIMER Chandigarh", "url": "https://pgimer.edu.in/", "category": "Semi-Govt / Autonomous" },
+    { "name": "JIPMER Puducherry", "url": "https://jipmer.edu.in/", "category": "Semi-Govt / Autonomous" },
+    { "name": "NIMHANS Bengaluru", "url": "https://nimhans.ac.in/", "category": "Semi-Govt / Autonomous" },
+    { "name": "DSSSB (Delhi)", "url": "https://dsssb.delhi.gov.in/", "category": "State Govt" },
+    { "name": "National Health Mission", "url": "https://nhm.gov.in/", "category": "Contractual / NHM" },
+    { "name": "Indian Nursing Council", "url": "https://www.indiannursingcouncil.org/", "category": "Official Body" }
+  ]
+}
