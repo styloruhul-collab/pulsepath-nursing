@@ -1,11 +1,16 @@
 {
-  "last_run_utc": "2026-12-24T08:50:11Z",
+  "last_run_utc": "2026-12-24T09:05:12Z",
   "last_status": "ok",
   "feeds_checked": 2,
-  "new_jobs_added": 5,
+  "new_jobs_added": 3,
   "expired_jobs_marked": 0,
   "note_published": null,
   "history": [
+    {
+      "timestamp_utc": "2026-12-24T09:05:12Z",
+      "status": "ok",
+      "summary": "Checked 2 feed(s), added 3 item(s), expired 0."
+    },
     {
       "timestamp_utc": "2026-12-24T08:50:11Z",
       "status": "ok",

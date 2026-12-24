@@ -1,6 +1,11 @@
 {
   "jobs": [
     "aiims-norcet-portal",
+    "auto-00aa012f",
+    "auto-58315810",
+    "auto-b9d3b940",
+    "auto-cc8255ad",
+    "auto-ebb9311e",
     "bihar-shsb-btsc-tracker",
     "dsssb-delhi-nursing-tracker",
     "esic-nursing-officer-portal",
@@ -29,5 +34,5 @@
     "maternal-obstetric-emergencies",
     "normal-lab-values-critical-alerts"
   ],
-  "last_posted_utc": "2026-12-24T08:25:00Z"
+  "last_posted_utc": "2026-12-24T09:05:17Z"
 }
