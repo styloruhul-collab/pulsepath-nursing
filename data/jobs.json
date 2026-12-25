@@ -24,7 +24,8 @@
       "Also check AIIMS CRE & campus-wise contractual nursing officer notices on the recruitment page.",
       "Verify exact seat matrix, fee, and CBT dates inside the official notification PDF before applying."
     ],
-    "summary": "Official recruitment & notification archive tracker for AIIMS NORCET permanent and autonomous campus Nursing Officer cycles."
+    "summary": "Official recruitment & notification archive tracker for AIIMS NORCET permanent and autonomous campus Nursing Officer cycles.",
+    "fingerprint": "norcet:recruitment"
   },
   {
     "id": "esic-nursing-officer-portal",
@@ -50,7 +51,8 @@
       "ESIC publishes both regular UPSC/ESIC Nursing Officer posts and walk-in contractual nurse PDFs.",
       "Regional medical college hospitals release short-notice PDFs regularly throughout the year."
     ],
-    "summary": "Direct tracker for ESIC permanent Nursing Officer and regional contractual Staff Nurse hospital notifications."
+    "summary": "Direct tracker for ESIC permanent Nursing Officer and regional contractual Staff Nurse hospital notifications.",
+    "fingerprint": "esic:notice"
   },
   {
     "id": "rrb-nursing-superintendent-portal",
@@ -76,7 +78,8 @@
       "Applications for Railway Paramedical categories run through the centralized RRB Apply portal.",
       "Exam pattern focuses 70% on Nursing ability + 30% on GA, Arithmetic, Reasoning & Science."
     ],
-    "summary": "Track Railway Recruitment Board permanent Nursing Superintendent CEN PDFs and centralized online application links."
+    "summary": "Track Railway Recruitment Board permanent Nursing Superintendent CEN PDFs and centralized online application links.",
+    "fingerprint": "rrb:notice"
   },
   {
     "id": "pgimer-chandigarh-tracker",
@@ -102,7 +105,8 @@
       "Autonomous premier institute under Ministry of Health & Family Welfare.",
       "Check the 'Recruitment' section for both permanent Nursing Officer exams and ICMR/project contractual nurse PDFs."
     ],
-    "summary": "Official recruitment tracker for PGIMER Chandigarh regular Nursing Officer and research/hospital contractual nursing vacancies."
+    "summary": "Official recruitment tracker for PGIMER Chandigarh regular Nursing Officer and research/hospital contractual nursing vacancies.",
+    "fingerprint": "pgimer:notice"
   },
   {
     "id": "jipmer-puducherry-tracker",
@@ -128,7 +132,8 @@
       "Publishes permanent Nursing Officer advertisements plus frequent project nurse/study coordinator contractual PDFs.",
       "Always inspect individual advertisement PDFs for walk-in dates and document checklists."
     ],
-    "summary": "Monitor JIPMER Puducherry autonomous permanent Nursing Officer and contractual research/clinical nurse job PDFs."
+    "summary": "Monitor JIPMER Puducherry autonomous permanent Nursing Officer and contractual research/clinical nurse job PDFs.",
+    "fingerprint": "jipmer:notice"
   },
   {
     "id": "nimhans-bengaluru-tracker",
@@ -154,7 +159,8 @@
       "Top autonomous mental health & neurosciences institute issuing frequent permanent and contractual nursing circulars.",
       "Strong focus on Psychiatric Nursing, Neuro ICU, and therapeutic communication in selection exams."
     ],
-    "summary": "Official tracker for NIMHANS Bengaluru Nursing Officer, Tutor, and contractual research nurse recruitment PDFs."
+    "summary": "Official tracker for NIMHANS Bengaluru Nursing Officer, Tutor, and contractual research nurse recruitment PDFs.",
+    "fingerprint": "nimhans:notice"
   },
   {
     "id": "mns-indian-army-nursing",
@@ -180,7 +186,8 @@
       "Prestigious Short Service Commission (SSC) Nursing Officer track for eligible nursing graduates.",
       "Always download the official Defence notification PDF directly from joinindianarmy.nic.in."
     ],
-    "summary": "Track official Military Nursing Service (MNS) Short Service Commission and B.Sc Nursing entry notifications."
+    "summary": "Track official Military Nursing Service (MNS) Short Service Commission and B.Sc Nursing entry notifications.",
+    "fingerprint": "mns_army:notice"
   },
   {
     "id": "psu-hospital-nursing-tracker",
@@ -206,7 +213,8 @@
       "Major PSUs recruit nurses periodically for township hospitals on permanent or fixed-term contractual basis.",
       "Check SAIL, BHEL, Coal India, NTPC, IOCL, and ONGC official career portals directly — avoid paid broker sites."
     ],
-    "summary": "Semi-government PSU hospital recruitment tracker covering permanent and contractual Staff Nurse / Nursing Officer openings."
+    "summary": "Semi-government PSU hospital recruitment tracker covering permanent and contractual Staff Nurse / Nursing Officer openings.",
+    "fingerprint": "sail:notice"
   },
   {
     "id": "dsssb-delhi-nursing-tracker",
@@ -232,7 +240,8 @@
       "Covers Delhi Govt hospitals (LNJP, GTB, Safdarjung/central via separate portals, etc.).",
       "Check OARS portal (dsssbonline.nic.in) for official online application windows."
     ],
-    "summary": "Delhi state tracker for DSSSB permanent Nursing Officer ads and Delhi Health Department contractual staff nurse notices."
+    "summary": "Delhi state tracker for DSSSB permanent Nursing Officer ads and Delhi Health Department contractual staff nurse notices.",
+    "fingerprint": "dsssb:notice"
   },
   {
     "id": "up-nhm-uppsc-sgpgi-tracker",
@@ -258,7 +267,8 @@
       "Major recurring UP nursing pipelines: UP NHM CHO & Staff Nurse (contractual), UPPSC Staff Nurse (permanent), SGPGI & KGMU autonomous Nursing Officer.",
       "UP NHM updates PDFs directly under the official 'Updates' feed."
     ],
-    "summary": "State tracker for Uttar Pradesh contractual CHO, NHM Staff Nurse, ANM, and permanent hospital nursing recruitment PDFs."
+    "summary": "State tracker for Uttar Pradesh contractual CHO, NHM Staff Nurse, ANM, and permanent hospital nursing recruitment PDFs.",
+    "fingerprint": "sgpgi:notice"
   },
   {
     "id": "bihar-shsb-btsc-tracker",
@@ -284,7 +294,8 @@
       "SHSB publishes CHO, ANM, and contractual nurse advertisements as PDFs on its official portal.",
       "Keep Bihar Nursing Registration Council (BNRC) documents ready prior to applying."
     ],
-    "summary": "Official Bihar tracker covering SHSB contractual CHO/nurse drives and state commission regular vacancies."
+    "summary": "Official Bihar tracker covering SHSB contractual CHO/nurse drives and state commission regular vacancies.",
+    "fingerprint": "generic:notice:bihar-btsc-cho-contractual"
   },
   {
     "id": "rajasthan-rsmssb-nhm-tracker",
@@ -310,7 +321,8 @@
       "Online applications generally route through Rajasthan SSO ID portal.",
       "Check both permanent Nursing Officer/ANM drives and NHM contractual CHO PDF notices."
     ],
-    "summary": "Rajasthan state nursing recruitment tracker covering NHM contractual CHO and RSSB permanent vacancies."
+    "summary": "Rajasthan state nursing recruitment tracker covering NHM contractual CHO and RSSB permanent vacancies.",
+    "fingerprint": "generic:notice:cho-contractual-nhm-rajasthan"
   },
   {
     "id": "mp-nhm-esb-tracker",
@@ -336,7 +348,8 @@
       "Covers MP NHM contractual Staff Nurse, CHO, and MPESB Group-5 permanent nursing posts.",
       "Monitor rulebooks and corrigendum PDFs on official MP portals."
     ],
-    "summary": "State recruitment tracker for Madhya Pradesh contractual NHM/CHO and regular Group-5 Staff Nurse notices."
+    "summary": "State recruitment tracker for Madhya Pradesh contractual NHM/CHO and regular Group-5 Staff Nurse notices.",
+    "fingerprint": "mp_nhm:notice"
   },
   {
     "id": "maharashtra-arogya-dmer-nhm",
@@ -362,7 +375,8 @@
       "Covers district-level contractual NHM Staff Nurse/CHO, DMER medical colleges, and municipal (BMC) hospital notices.",
       "Maharashtra Nursing Council registration is commonly mandatory."
     ],
-    "summary": "Track Maharashtra permanent Staff Nurse, municipal semi-govt hospital, and district NHM contractual PDFs."
+    "summary": "Track Maharashtra permanent Staff Nurse, municipal semi-govt hospital, and district NHM contractual PDFs.",
+    "fingerprint": "generic:notice:arogya-contractual-dmer-maharashtra"
   },
   {
     "id": "west-bengal-wbhrb-nhm",
@@ -389,7 +403,8 @@
       "Check Bengali/Nepali language requirement inside each official advertisement."
     ],
     "summary": "Official West Bengal tracker for WBHRB permanent Staff Nurse and district contractual CMOH/NHM nursing circulars.",
-    "priority": true
+    "priority": true,
+    "fingerprint": "wbhrb:notice"
   },
   {
     "id": "tamil-nadu-mrb-nursing",
@@ -415,7 +430,8 @@
       "TN MRB recruits Nurses on consolidated pay with absorption pathways, plus District Health Society contractual posts.",
       "Official notification PDFs archive directly on mrb.tn.gov.in/notifications.html."
     ],
-    "summary": "Official Tamil Nadu MRB Nurse notification PDF archive and state recruitment tracker."
+    "summary": "Official Tamil Nadu MRB Nurse notification PDF archive and state recruitment tracker.",
+    "fingerprint": "generic:notice:contractual-district-mrb-nadu"
   },
   {
     "id": "karnataka-kpsc-nhm-tracker",
@@ -441,7 +457,8 @@
       "Monitors Karnataka NHM CHO, Staff Nurse contractual announcements, and autonomous medical college recruitments.",
       "Check Kannada language & KNC registration requirements in each PDF."
     ],
-    "summary": "Karnataka state nursing tracker for NHM contractual CHO, Staff Nurse, and govt hospital vacancies."
+    "summary": "Karnataka state nursing tracker for NHM contractual CHO, Staff Nurse, and govt hospital vacancies.",
+    "fingerprint": "generic:notice:cho-contractual-district-karnataka"
   },
   {
     "id": "kerala-psc-nhm-tracker",
@@ -467,7 +484,8 @@
       "Permanent Staff Nurse Grade II applications run via Kerala PSC Thulasi one-time registration.",
       "Also monitor Arogyakeralam (NHM) for district-level contractual MLSP / Staff Nurse PDFs."
     ],
-    "summary": "Official Kerala tracker for permanent PSC Staff Nurse and Arogyakeralam contractual nursing circulars."
+    "summary": "Official Kerala tracker for permanent PSC Staff Nurse and Arogyakeralam contractual nursing circulars.",
+    "fingerprint": "generic:notice:arogyakeralam-kerala-nhm-psc"
   },
   {
     "id": "gujarat-nhm-gpssb-tracker",
@@ -493,7 +511,8 @@
       "Covers Staff Nurse, Female Health Worker (FHW), and contractual CHO notifications released via OJAS & Aarogyasathi.",
       "Check municipal corporations (AMC/SMC/VMC) for semi-govt hospital nurse jobs too."
     ],
-    "summary": "Gujarat state tracker for OJAS permanent/fixed-pay Staff Nurse and contractual NHM CHO openings."
+    "summary": "Gujarat state tracker for OJAS permanent/fixed-pay Staff Nurse and contractual NHM CHO openings.",
+    "fingerprint": "generic:notice:cho-gpssb-gujarat-nhm"
   },
   {
     "id": "haryana-odisha-assam-nhm",
@@ -519,7 +538,8 @@
       "Central entry point linking to every state NHM portal for CHO, ANM, and contractual Staff Nurse PDFs.",
       "Filter by your state council registration requirements before submitting forms."
     ],
-    "summary": "Multi-state contractual NHM & Community Health Officer (CHO) recruitment hub for rolling state circulars."
+    "summary": "Multi-state contractual NHM & Community Health Officer (CHO) recruitment hub for rolling state circulars.",
+    "fingerprint": "generic:notice:assam-haryana-hub-national"
   },
   {
     "id": "wb-aiims-kalyani-tracker",
@@ -546,7 +566,8 @@
       "West Bengal's premier autonomous AIIMS campus in Kalyani, Nadia.",
       "Monitors permanent NORCET seats plus campus-level contractual nurse, tutor, and ICMR project nurse PDFs."
     ],
-    "summary": "Priority West Bengal tracker for AIIMS Kalyani Nursing Officer, Tutor, and contractual research nurse recruitment notices."
+    "summary": "Priority West Bengal tracker for AIIMS Kalyani Nursing Officer, Tutor, and contractual research nurse recruitment notices.",
+    "fingerprint": "aiims_kalyani:notice"
   },
   {
     "id": "wb-cmoh-dhfws-districts-tracker",
@@ -573,7 +594,8 @@
       "Official Swasthya Bhawan recruitment feed posting daily district CMOH/DHFWS contractual Staff Nurse, GNM, ANM & CHO PDFs.",
       "Covers Kolkata, North/South 24 Parganas, Howrah, Hooghly, Nadia, Murshidabad, Malda, Bardhaman, Bankura, Medinipur, Darjeeling, Jalpaiguri, Cooch Behar, Birbhum & Purulia."
     ],
-    "summary": "Priority West Bengal district-wise tracker for contractual Staff Nurse, Community Health Officer (CHO), and NUHM walk-in PDFs."
+    "summary": "Priority West Bengal district-wise tracker for contractual Staff Nurse, Community Health Officer (CHO), and NUHM walk-in PDFs.",
+    "fingerprint": "generic:notice:cho-cmoh-contractual-dhfws"
   },
   {
     "id": "wb-kmc-kolkata-nuhm-tracker",
@@ -600,147 +622,8 @@
       "Tracks Kolkata Municipal Corporation (KMC) and urban municipal corporation NUHM Staff Nurse / ANM / Health Officer contractual PDFs.",
       "Also watch ESIC Joka (Kolkata) on the ESIC central recruitment portal."
     ],
-    "summary": "Priority Kolkata semi-government municipal recruitment tracker for urban NUHM Staff Nurse and walk-in contractual notices."
-  },
-  {
-    "id": "auto-05e0cdfa",
-    "slug": "cmoh-murshidabad-recruitment-2026-184-vacancies-apply-on-05e0cdfa",
-    "title": "CMOH Murshidabad Recruitment 2026: 184 Vacancies, Apply Online - FreeJobAlert.Com",
-    "organization": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
-    "category": "West Bengal",
-    "employment_type": "Contractual Govt",
-    "state": "West Bengal",
-    "location": "West Bengal",
-    "priority": true,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-22",
-    "last_date": "2027-01-05",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNXUxLWpvdGxqNDNyMFFqdVgxZVBZekc1bWVNSDFtODU0Z0xKeVQ3NmVNbWJ0d3RGZURfVWpoQ3JZeWZYUlVhbzJDYkIwRVBUM0ZJbWtNMXcyd0pobmh2aURxSkJKSTFLNXJ2UERySzhWaGVwcUNRQkduR29ZZnZPOHhXM1l5OGkxN3BhWUxVSzhTRlk5U3pHUmpWcnQtazRiYWFnWUNzMnU?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNXUxLWpvdGxqNDNyMFFqdVgxZVBZekc1bWVNSDFtODU0Z0xKeVQ3NmVNbWJ0d3RGZURfVWpoQ3JZeWZYUlVhbzJDYkIwRVBUM0ZJbWtNMXcyd0pobmh2aURxSkJKSTFLNXJ2UERySzhWaGVwcUNRQkduR29ZZnZPOHhXM1l5OGkxN3BhWUxVSzhTRlk5U3pHUmpWcnQtazRiYWFnWUNzMnU?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNXUxLWpvdGxqNDNyMFFqdVgxZVBZekc1bWVNSDFtODU0Z0xKeVQ3NmVNbWJ0d3RGZURfVWpoQ3JZeWZYUlVhbzJDYkIwRVBUM0ZJbWtNMXcyd0pobmh2aURxSkJKSTFLNXJ2UERySzhWaGVwcUNRQkduR29ZZnZPOHhXM1l5OGkxN3BhWUxVSzhTRlk5U3pHUmpWcnQtazRiYWFnWUNzMnU?oc=5",
-    "source_name": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from West Bengal Nursing (WBHRB / WB Health / CMOH).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "CMOH Murshidabad Recruitment 2026: 184 Vacancies, Apply Online FreeJobAlert.Com"
-  },
-  {
-    "id": "auto-304ee2d7",
-    "slug": "aiims-kalyani-project-nurse-i-recruitment-2026-apply-onl-304ee2d7",
-    "title": "AIIMS Kalyani Project Nurse–I Recruitment 2026 – Apply Online - FreeJobAlert.Com",
-    "organization": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
-    "category": "West Bengal",
-    "employment_type": "Job Alert",
-    "state": "West Bengal",
-    "location": "West Bengal",
-    "priority": true,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-23",
-    "last_date": "2027-01-06",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNEc1UXdZWGtZWXM1NmIxWFlmVEMwUmtxeFYyblFzZjBwdHBhQVZXVElNLU16MHhIdEtiMjFiQy1rU3Qza2ZBU3hSbFFDZU1UZWM1Rm53OGtXWXZVUE1YN3N0V0FjcUdSRUtvRjhndHp1V1VYajM0QWxnRTZNaVgwOTNqWUhITVpGUWROZ0pEUnRjN2Y3WEkwUmVnOGZuVWlIZGFCNnoyZGg?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNEc1UXdZWGtZWXM1NmIxWFlmVEMwUmtxeFYyblFzZjBwdHBhQVZXVElNLU16MHhIdEtiMjFiQy1rU3Qza2ZBU3hSbFFDZU1UZWM1Rm53OGtXWXZVUE1YN3N0V0FjcUdSRUtvRjhndHp1V1VYajM0QWxnRTZNaVgwOTNqWUhITVpGUWROZ0pEUnRjN2Y3WEkwUmVnOGZuVWlIZGFCNnoyZGg?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNEc1UXdZWGtZWXM1NmIxWFlmVEMwUmtxeFYyblFzZjBwdHBhQVZXVElNLU16MHhIdEtiMjFiQy1rU3Qza2ZBU3hSbFFDZU1UZWM1Rm53OGtXWXZVUE1YN3N0V0FjcUdSRUtvRjhndHp1V1VYajM0QWxnRTZNaVgwOTNqWUhITVpGUWROZ0pEUnRjN2Y3WEkwUmVnOGZuVWlIZGFCNnoyZGg?oc=5",
-    "source_name": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from West Bengal Nursing (WBHRB / WB Health / CMOH).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "AIIMS Kalyani Project Nurse–I Recruitment 2026 – Apply Online FreeJobAlert.Com"
-  },
-  {
-    "id": "auto-e5582675",
-    "slug": "dhfws-purulia-recruitment-2026-apply-online-for-52-staff-e5582675",
-    "title": "DHFWS Purulia Recruitment 2026 – Apply Online for 52 Staff Nurse, Medical Officer and Other Posts - FreeJobAlert.Com",
-    "organization": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
-    "category": "West Bengal",
-    "employment_type": "Contractual Govt",
-    "state": "West Bengal",
-    "location": "West Bengal",
-    "priority": true,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-14",
-    "last_date": "2026-12-28",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNFBFc1N3RDd3b1BXVzFmUmUwN0Zha19sczBRTENyQUE0ZWp2UDNnakZTNG1STTdPS1BuRk9rYXg5WloyS1NDR0ZzYUdSWXg2VEd4WFdjRk5kczdza2F4MXFWMWtLNE1sTUhwUURMVWRoWERTUjNObjd2WE5JdEVMR01B?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNFBFc1N3RDd3b1BXVzFmUmUwN0Zha19sczBRTENyQUE0ZWp2UDNnakZTNG1STTdPS1BuRk9rYXg5WloyS1NDR0ZzYUdSWXg2VEd4WFdjRk5kczdza2F4MXFWMWtLNE1sTUhwUURMVWRoWERTUjNObjd2WE5JdEVMR01B?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNFBFc1N3RDd3b1BXVzFmUmUwN0Zha19sczBRTENyQUE0ZWp2UDNnakZTNG1STTdPS1BuRk9rYXg5WloyS1NDR0ZzYUdSWXg2VEd4WFdjRk5kczdza2F4MXFWMWtLNE1sTUhwUURMVWRoWERTUjNObjd2WE5JdEVMR01B?oc=5",
-    "source_name": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from West Bengal Nursing (WBHRB / WB Health / CMOH).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "DHFWS Purulia Recruitment 2026 – Apply Online for 52 Staff Nurse, Medical Officer and Other Posts FreeJobAlert.Com"
-  },
-  {
-    "id": "auto-7577b52b",
-    "slug": "dh-fws-purulia-recruitment-2026-apply-online-for-108-pha-7577b52b",
-    "title": "DH&FWS Purulia Recruitment 2026 – Apply Online for 108 Pharmacist, Staff Nurse and More Posts - FreeJobAlert.Com",
-    "organization": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
-    "category": "West Bengal",
-    "employment_type": "Job Alert",
-    "state": "West Bengal",
-    "location": "West Bengal",
-    "priority": true,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-14",
-    "last_date": "2026-12-28",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYmJSamN6VzJRS2VkcDRtenhHRzNySHB4cnBKLUVHYm14NmtIWnR6bkZhMFZtSTV1cHpHR2h3STY5MWZHemRZVDhNWmJGU0FkaU0tVFR4N08teFRlVThTVExkbG91eDdQNGxZV2dxczJRSVFGUi1ielk3UUdyaGxRUzhRYkNlUV82M1MwMXhZcWc3dUN6SzAwTVFLRi00TVA2QkQtWXpEc1ZhRlZyX3NzaC1wcERSZE85MnFlWUpXeHp3NDJ6N3dKZ0t5QldBSjFNSVE?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYmJSamN6VzJRS2VkcDRtenhHRzNySHB4cnBKLUVHYm14NmtIWnR6bkZhMFZtSTV1cHpHR2h3STY5MWZHemRZVDhNWmJGU0FkaU0tVFR4N08teFRlVThTVExkbG91eDdQNGxZV2dxczJRSVFGUi1ielk3UUdyaGxRUzhRYkNlUV82M1MwMXhZcWc3dUN6SzAwTVFLRi00TVA2QkQtWXpEc1ZhRlZyX3NzaC1wcERSZE85MnFlWUpXeHp3NDJ6N3dKZ0t5QldBSjFNSVE?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYmJSamN6VzJRS2VkcDRtenhHRzNySHB4cnBKLUVHYm14NmtIWnR6bkZhMFZtSTV1cHpHR2h3STY5MWZHemRZVDhNWmJGU0FkaU0tVFR4N08teFRlVThTVExkbG91eDdQNGxZV2dxczJRSVFGUi1ielk3UUdyaGxRUzhRYkNlUV82M1MwMXhZcWc3dUN6SzAwTVFLRi00TVA2QkQtWXpEc1ZhRlZyX3NzaC1wcERSZE85MnFlWUpXeHp3NDJ6N3dKZ0t5QldBSjFNSVE?oc=5",
-    "source_name": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from West Bengal Nursing (WBHRB / WB Health / CMOH).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "DH&FWS Purulia Recruitment 2026 – Apply Online for 108 Pharmacist, Staff Nurse and More Posts FreeJobAlert.Com"
-  },
-  {
-    "id": "auto-430f5e99",
-    "slug": "dhfws-mysuru-audiologist-recruitment-2026-apply-offline-430f5e99",
-    "title": "DHFWS Mysuru Audiologist Recruitment 2026 – Apply Offline - FreeJobAlert.Com",
-    "organization": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
-    "category": "West Bengal",
-    "employment_type": "Contractual Govt",
-    "state": "West Bengal",
-    "location": "West Bengal",
-    "priority": true,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-08",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGgyd1hzYlFVMlJ0aklGOU9zRUdUTEZhTzBSbFBRVTlheVd2STk0ak1nVmZhT2VvcExoVEk0eU1SZF9NbnZzbE1OQXZsN05BMzN3YkJydE1sWDRrYmxsVjd3QXFzMnN5NnhhYmFlbnIwa242c1ZnMTI0ZnZZbDM0XzliY1FDZS00Nk8zTllNUHphYlRxTmpHaGZndFMxSmxZY01EZTZTbFlFd2JoTmlPRjdn?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGgyd1hzYlFVMlJ0aklGOU9zRUdUTEZhTzBSbFBRVTlheVd2STk0ak1nVmZhT2VvcExoVEk0eU1SZF9NbnZzbE1OQXZsN05BMzN3YkJydE1sWDRrYmxsVjd3QXFzMnN5NnhhYmFlbnIwa242c1ZnMTI0ZnZZbDM0XzliY1FDZS00Nk8zTllNUHphYlRxTmpHaGZndFMxSmxZY01EZTZTbFlFd2JoTmlPRjdn?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGgyd1hzYlFVMlJ0aklGOU9zRUdUTEZhTzBSbFBRVTlheVd2STk0ak1nVmZhT2VvcExoVEk0eU1SZF9NbnZzbE1OQXZsN05BMzN3YkJydE1sWDRrYmxsVjd3QXFzMnN5NnhhYmFlbnIwa242c1ZnMTI0ZnZZbDM0XzliY1FDZS00Nk8zTllNUHphYlRxTmpHaGZndFMxSmxZY01EZTZTbFlFd2JoTmlPRjdn?oc=5",
-    "source_name": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from West Bengal Nursing (WBHRB / WB Health / CMOH).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "DHFWS Mysuru Audiologist Recruitment 2026 – Apply Offline FreeJobAlert.Com"
+    "summary": "Priority Kolkata semi-government municipal recruitment tracker for urban NUHM Staff Nurse and walk-in contractual notices.",
+    "fingerprint": "kmc:notice"
   },
   {
     "id": "auto-dd727656",
@@ -768,13 +651,14 @@
       "Collected automatically from West Bengal District & Contractual Nurse Alerts.",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "MP NHM Staff Nurse Exam Date 2026, Check Expected Exam Schedule and Latest Updates Adda247"
+    "summary": "MP NHM Staff Nurse Exam Date 2026, Check Expected Exam Schedule and Latest Updates Adda247",
+    "fingerprint": "mp_nhm:exam_date"
   },
   {
-    "id": "auto-d3ed8619",
-    "slug": "jrhms-community-health-officer-exam-date-2026-check-expe-d3ed8619",
-    "title": "JRHMS Community Health Officer Exam Date 2026, Check Expected Exam Schedule for 1,038 CHO Posts - Adda247",
-    "organization": "West Bengal District & Contractual Nurse Alerts",
+    "id": "auto-e5582675",
+    "slug": "dhfws-purulia-recruitment-2026-apply-online-for-52-staff-e5582675",
+    "title": "DHFWS Purulia Recruitment 2026 – Apply Online for 52 Staff Nurse, Medical Officer and Other Posts - FreeJobAlert.Com",
+    "organization": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
     "category": "West Bengal",
     "employment_type": "Contractual Govt",
     "state": "West Bengal",
@@ -783,216 +667,21 @@
     "qualification": "Check original announcement",
     "pay_scale": "See official notification",
     "vacancies": "Verify at source",
-    "posted_date": "2026-12-18",
-    "last_date": "2027-01-01",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdERHNHZheWxCcG1LeEdVVnBtVVBhNUF2WWR0S19LNmlQbThuRGJjYzR5ZXdiYWd3aGRVQ3hzNjJLeW9EWWllUXRrTGZ2eFAzRFNPVmpMcFhudkdFVmIwM3pya2FLSHM3d0o4RHM1YkNjRVFXSTJhV241ZVdtVkJtcUlSSUhYaU8tUE13NC16SQ?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdERHNHZheWxCcG1LeEdVVnBtVVBhNUF2WWR0S19LNmlQbThuRGJjYzR5ZXdiYWd3aGRVQ3hzNjJLeW9EWWllUXRrTGZ2eFAzRFNPVmpMcFhudkdFVmIwM3pya2FLSHM3d0o4RHM1YkNjRVFXSTJhV241ZVdtVkJtcUlSSUhYaU8tUE13NC16SQ?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdERHNHZheWxCcG1LeEdVVnBtVVBhNUF2WWR0S19LNmlQbThuRGJjYzR5ZXdiYWd3aGRVQ3hzNjJLeW9EWWllUXRrTGZ2eFAzRFNPVmpMcFhudkdFVmIwM3pya2FLSHM3d0o4RHM1YkNjRVFXSTJhV241ZVdtVkJtcUlSSUhYaU8tUE13NC16SQ?oc=5",
-    "source_name": "West Bengal District & Contractual Nurse Alerts",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from West Bengal District & Contractual Nurse Alerts.",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "JRHMS Community Health Officer Exam Date 2026, Check Expected Exam Schedule for 1,038 CHO Posts Adda247"
-  },
-  {
-    "id": "auto-cbc71d0b",
-    "slug": "all-india-institute-of-medical-sciences-aiims-kalyani-re-cbc71d0b",
-    "title": "ALL INDIA INSTITUTE OF MEDICAL SCIENCES (AIIMS), KALYANI RECRUITMENT NOTIFICATION – PROJECT TECHNICAL SUPPORT-III - AIIMS Kalyani",
-    "organization": "Official AIIMS Kalyani (West Bengal)",
-    "category": "West Bengal",
-    "employment_type": "Job Alert",
-    "state": "West Bengal",
-    "location": "West Bengal",
-    "priority": true,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-17",
-    "last_date": "2026-12-31",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUEd1OU9wNVRWUlBRdVlmUzJfM0pnMk1SVXF6X0Jwa3Nob3pSckZQU1M0Snl1Z2R2TEFLSEY0cERmS1dyaTNZelBUQmY0bVF3U3Bsd3ZxaWlzSWJZOTBxNjBCV0V3R0N6ZWdsS0RNWXlGMDNwQVhNVkxueFliVzlZRzN0Rlg5UFB4NXhlMlpTU01FTXlsWnJEZnUwV1pjS1lQT0o0YU9ydTRIcDdMU2NKMGJOTEx4SUxULVBjc0E0LWJiVldoa29wUUluVlk?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUEd1OU9wNVRWUlBRdVlmUzJfM0pnMk1SVXF6X0Jwa3Nob3pSckZQU1M0Snl1Z2R2TEFLSEY0cERmS1dyaTNZelBUQmY0bVF3U3Bsd3ZxaWlzSWJZOTBxNjBCV0V3R0N6ZWdsS0RNWXlGMDNwQVhNVkxueFliVzlZRzN0Rlg5UFB4NXhlMlpTU01FTXlsWnJEZnUwV1pjS1lQT0o0YU9ydTRIcDdMU2NKMGJOTEx4SUxULVBjc0E0LWJiVldoa29wUUluVlk?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUEd1OU9wNVRWUlBRdVlmUzJfM0pnMk1SVXF6X0Jwa3Nob3pSckZQU1M0Snl1Z2R2TEFLSEY0cERmS1dyaTNZelBUQmY0bVF3U3Bsd3ZxaWlzSWJZOTBxNjBCV0V3R0N6ZWdsS0RNWXlGMDNwQVhNVkxueFliVzlZRzN0Rlg5UFB4NXhlMlpTU01FTXlsWnJEZnUwV1pjS1lQT0o0YU9ydTRIcDdMU2NKMGJOTEx4SUxULVBjc0E0LWJiVldoa29wUUluVlk?oc=5",
-    "source_name": "Official AIIMS Kalyani (West Bengal)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official AIIMS Kalyani (West Bengal).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "ALL INDIA INSTITUTE OF MEDICAL SCIENCES (AIIMS), KALYANI RECRUITMENT NOTIFICATION – PROJECT TECHNICAL SUPPORT-III AIIMS Kalyani"
-  },
-  {
-    "id": "auto-5b6bdc75",
-    "slug": "sl-no-name-of-post-minimum-essential-qualification-no-of-5b6bdc75",
-    "title": "Sl. No. Name of post Minimum essential qualification No. of posts Maximum age Salary - AIIMS Kalyani",
-    "organization": "Official AIIMS Kalyani (West Bengal)",
-    "category": "West Bengal",
-    "employment_type": "Job Alert",
-    "state": "West Bengal",
-    "location": "West Bengal",
-    "priority": true,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-11-26",
-    "last_date": "2026-12-27",
+    "posted_date": "2026-12-14",
+    "last_date": "2026-12-28",
     "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWkIzX0J6Umh3bVMzYnAxaVIyYU12U013RU9ZVTMzUmNUZlNFQVNKaERsTXBLbk9IU1RTd19OX00xTWpSRWhtNmlyNTY3dXYzZE1fZEJjRDFDdTRmY1lZdW1QM0xRMTlueTlEZ2VTWGgzX0JZcTlDVU9jQ1RlYmUzLUp4ckhIWmJoTEZzUVlKN0QtTDhIeDIwOUdLcGpYRnN0WmRxNmg3dE5hSmFOWjdlY0x4cEpmaTkwdzRGWXV6R296b2UyZnU4S08wdWxoa08wWldrdw?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWkIzX0J6Umh3bVMzYnAxaVIyYU12U013RU9ZVTMzUmNUZlNFQVNKaERsTXBLbk9IU1RTd19OX00xTWpSRWhtNmlyNTY3dXYzZE1fZEJjRDFDdTRmY1lZdW1QM0xRMTlueTlEZ2VTWGgzX0JZcTlDVU9jQ1RlYmUzLUp4ckhIWmJoTEZzUVlKN0QtTDhIeDIwOUdLcGpYRnN0WmRxNmg3dE5hSmFOWjdlY0x4cEpmaTkwdzRGWXV6R296b2UyZnU4S08wdWxoa08wWldrdw?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWkIzX0J6Umh3bVMzYnAxaVIyYU12U013RU9ZVTMzUmNUZlNFQVNKaERsTXBLbk9IU1RTd19OX00xTWpSRWhtNmlyNTY3dXYzZE1fZEJjRDFDdTRmY1lZdW1QM0xRMTlueTlEZ2VTWGgzX0JZcTlDVU9jQ1RlYmUzLUp4ckhIWmJoTEZzUVlKN0QtTDhIeDIwOUdLcGpYRnN0WmRxNmg3dE5hSmFOWjdlY0x4cEpmaTkwdzRGWXV6R296b2UyZnU4S08wdWxoa08wWldrdw?oc=5",
-    "source_name": "Official AIIMS Kalyani (West Bengal)",
+    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNFBFc1N3RDd3b1BXVzFmUmUwN0Zha19sczBRTENyQUE0ZWp2UDNnakZTNG1STTdPS1BuRk9rYXg5WloyS1NDR0ZzYUdSWXg2VEd4WFdjRk5kczdza2F4MXFWMWtLNE1sTUhwUURMVWRoWERTUjNObjd2WE5JdEVMR01B?oc=5",
+    "apply_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNFBFc1N3RDd3b1BXVzFmUmUwN0Zha19sczBRTENyQUE0ZWp2UDNnakZTNG1STTdPS1BuRk9rYXg5WloyS1NDR0ZzYUdSWXg2VEd4WFdjRk5kczdza2F4MXFWMWtLNE1sTUhwUURMVWRoWERTUjNObjd2WE5JdEVMR01B?oc=5",
+    "official_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNFBFc1N3RDd3b1BXVzFmUmUwN0Zha19sczBRTENyQUE0ZWp2UDNnakZTNG1STTdPS1BuRk9rYXg5WloyS1NDR0ZzYUdSWXg2VEd4WFdjRk5kczdza2F4MXFWMWtLNE1sTUhwUURMVWRoWERTUjNObjd2WE5JdEVMR01B?oc=5",
+    "source_name": "West Bengal Nursing (WBHRB / WB Health / CMOH)",
     "is_portal_tracker": false,
     "is_automated": true,
     "highlights": [
-      "Collected automatically from Official AIIMS Kalyani (West Bengal).",
+      "Collected automatically from West Bengal Nursing (WBHRB / WB Health / CMOH).",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "Sl. No. Name of post Minimum essential qualification No. of posts Maximum age Salary AIIMS Kalyani"
-  },
-  {
-    "id": "auto-4a364646",
-    "slug": "cancellation-of-the-interview-it-is-hereby-notified-that-4a364646",
-    "title": "Cancellation of the interview It is hereby notified that the walk-in interview (Ref. No.: DROFF/RES/103/2026-O/o DR/637, dated 0 - AIIMS Kal",
-    "organization": "Official AIIMS Kalyani (West Bengal)",
-    "category": "West Bengal",
-    "employment_type": "Contractual Govt",
-    "state": "West Bengal",
-    "location": "West Bengal",
-    "priority": true,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-11-27",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQXJVaW9maU43bHpTOGxhWFY4XzdNdHVGcGMzeU81azBOaUJkcFE1VjJrc1RjTEQ1Rk1KV2tDdkJTN0ZSQWpLWDRNaWI2eEhSbllGN3NBWFB2d3BFMW5tMy1zVkhscTZmeXVibHR1ZDYyYXNRdjFBMW5ILWdvOFFHR0NZTDlZMjZiUmZKNXFhZ3F1eFU3ZWJWRjNqcm1IelJDNTNpS09CeC1ybUdRR2RvcW5vQzl6c21MeWtPS2FOOWo?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQXJVaW9maU43bHpTOGxhWFY4XzdNdHVGcGMzeU81azBOaUJkcFE1VjJrc1RjTEQ1Rk1KV2tDdkJTN0ZSQWpLWDRNaWI2eEhSbllGN3NBWFB2d3BFMW5tMy1zVkhscTZmeXVibHR1ZDYyYXNRdjFBMW5ILWdvOFFHR0NZTDlZMjZiUmZKNXFhZ3F1eFU3ZWJWRjNqcm1IelJDNTNpS09CeC1ybUdRR2RvcW5vQzl6c21MeWtPS2FOOWo?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQXJVaW9maU43bHpTOGxhWFY4XzdNdHVGcGMzeU81azBOaUJkcFE1VjJrc1RjTEQ1Rk1KV2tDdkJTN0ZSQWpLWDRNaWI2eEhSbllGN3NBWFB2d3BFMW5tMy1zVkhscTZmeXVibHR1ZDYyYXNRdjFBMW5ILWdvOFFHR0NZTDlZMjZiUmZKNXFhZ3F1eFU3ZWJWRjNqcm1IelJDNTNpS09CeC1ybUdRR2RvcW5vQzl6c21MeWtPS2FOOWo?oc=5",
-    "source_name": "Official AIIMS Kalyani (West Bengal)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official AIIMS Kalyani (West Bengal).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Cancellation of the interview It is hereby notified that the walk-in interview (Ref. No.: DROFF/RES/103/2026-O/o DR/637, dated 0 AIIMS Kalyani"
-  },
-  {
-    "id": "auto-72fe37d2",
-    "slug": "final-result-aiims-kalyani-72fe37d2",
-    "title": "FINAL RESULT - AIIMS Kalyani",
-    "organization": "Official AIIMS Kalyani (West Bengal)",
-    "category": "West Bengal",
-    "employment_type": "Job Alert",
-    "state": "West Bengal",
-    "location": "West Bengal",
-    "priority": true,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-08",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNazNocUd5MFk0SF9KRzVHQUQzUFVyeFB5VHZUd09IbmFUQ1NrTk81SUw2WW5qbVI3Vld3dlF5bWFGeXA3NWItMzQzM2RmWkFISUVqSTJSM3VsaTBZZ1NldUcxaU5Ebk5NOGU0YllVYUJZUzhDb3g4RTI1Tzg4OV9neHRidllOODFWSlBNWXRiMmVhRlp1MWhOYm14WW5NWjRqVjhlWFBRbGZubURJRy1qbnhVcXA3ZGpRT1ZENWE0QlFwNGVtMkNERFdzWkpQWXVXQXhVVDJPR1hoTXpFQ01QcldRR08yWnpvMzJYSl9Rb2FMVFZFYWMwSFVIZnN1dw?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNazNocUd5MFk0SF9KRzVHQUQzUFVyeFB5VHZUd09IbmFUQ1NrTk81SUw2WW5qbVI3Vld3dlF5bWFGeXA3NWItMzQzM2RmWkFISUVqSTJSM3VsaTBZZ1NldUcxaU5Ebk5NOGU0YllVYUJZUzhDb3g4RTI1Tzg4OV9neHRidllOODFWSlBNWXRiMmVhRlp1MWhOYm14WW5NWjRqVjhlWFBRbGZubURJRy1qbnhVcXA3ZGpRT1ZENWE0QlFwNGVtMkNERFdzWkpQWXVXQXhVVDJPR1hoTXpFQ01QcldRR08yWnpvMzJYSl9Rb2FMVFZFYWMwSFVIZnN1dw?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNazNocUd5MFk0SF9KRzVHQUQzUFVyeFB5VHZUd09IbmFUQ1NrTk81SUw2WW5qbVI3Vld3dlF5bWFGeXA3NWItMzQzM2RmWkFISUVqSTJSM3VsaTBZZ1NldUcxaU5Ebk5NOGU0YllVYUJZUzhDb3g4RTI1Tzg4OV9neHRidllOODFWSlBNWXRiMmVhRlp1MWhOYm14WW5NWjRqVjhlWFBRbGZubURJRy1qbnhVcXA3ZGpRT1ZENWE0QlFwNGVtMkNERFdzWkpQWXVXQXhVVDJPR1hoTXpFQ01QcldRR08yWnpvMzJYSl9Rb2FMVFZFYWMwSFVIZnN1dw?oc=5",
-    "source_name": "Official AIIMS Kalyani (West Bengal)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official AIIMS Kalyani (West Bengal).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "FINAL RESULT AIIMS Kalyani"
-  },
-  {
-    "id": "auto-83805361",
-    "slug": "advertisement-for-vacancy-in-a-research-project-aiims-ka-83805361",
-    "title": "ADVERTISEMENT FOR VACANCY IN A RESEARCH PROJECT - AIIMS Kalyani",
-    "organization": "Official AIIMS Kalyani (West Bengal)",
-    "category": "West Bengal",
-    "employment_type": "Job Alert",
-    "state": "West Bengal",
-    "location": "West Bengal",
-    "priority": true,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-01",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEMzX01fNWx3b0tiSm82cDlYWmtIcEk1UnZoRUF5Q3JHM0txSDhPZGVkUHdZNUZEM0hlWTZiWTVBYXZKdmFXYnpsRmRvYVRkbE83djl2Z2R2NllFcGg2MWZZWGl1VF9EWk05dWJHdXIwUDVsUF9mMDRYV25vMkVXRC1ReFQtNkRRZGxkNy1HUHYwa01SMlFYSE13dkVvWVAzY2JVZGpkMXNveHo4ekdMVzM1Vkl1VDJkNS1nbF9Ga09peVdqVWJrbTU5WnNROTV6RjlGYm5icVo2OEpzZGJiVW5GRGlwWXlva29xcVl6QQ?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEMzX01fNWx3b0tiSm82cDlYWmtIcEk1UnZoRUF5Q3JHM0txSDhPZGVkUHdZNUZEM0hlWTZiWTVBYXZKdmFXYnpsRmRvYVRkbE83djl2Z2R2NllFcGg2MWZZWGl1VF9EWk05dWJHdXIwUDVsUF9mMDRYV25vMkVXRC1ReFQtNkRRZGxkNy1HUHYwa01SMlFYSE13dkVvWVAzY2JVZGpkMXNveHo4ekdMVzM1Vkl1VDJkNS1nbF9Ga09peVdqVWJrbTU5WnNROTV6RjlGYm5icVo2OEpzZGJiVW5GRGlwWXlva29xcVl6QQ?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTEMzX01fNWx3b0tiSm82cDlYWmtIcEk1UnZoRUF5Q3JHM0txSDhPZGVkUHdZNUZEM0hlWTZiWTVBYXZKdmFXYnpsRmRvYVRkbE83djl2Z2R2NllFcGg2MWZZWGl1VF9EWk05dWJHdXIwUDVsUF9mMDRYV25vMkVXRC1ReFQtNkRRZGxkNy1HUHYwa01SMlFYSE13dkVvWVAzY2JVZGpkMXNveHo4ekdMVzM1Vkl1VDJkNS1nbF9Ga09peVdqVWJrbTU5WnNROTV6RjlGYm5icVo2OEpzZGJiVW5GRGlwWXlva29xcVl6QQ?oc=5",
-    "source_name": "Official AIIMS Kalyani (West Bengal)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official AIIMS Kalyani (West Bengal).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "ADVERTISEMENT FOR VACANCY IN A RESEARCH PROJECT AIIMS Kalyani"
-  },
-  {
-    "id": "auto-7c346ebf",
-    "slug": "department-of-psychiatry-aiims-kalyani-list-of-shortlist-7c346ebf",
-    "title": "Department of Psychiatry, AIIMS Kalyani List of Shortlisted Candidates for ICMR-funded Project to Appear for Interview - AIIMS Kalyani",
-    "organization": "Official AIIMS Kalyani (West Bengal)",
-    "category": "West Bengal",
-    "employment_type": "Job Alert",
-    "state": "West Bengal",
-    "location": "West Bengal",
-    "priority": true,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-10",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWo2MjlDSUdlYmhZcE9VRC1lTjd0WUZqY0NJYnJvaW1nZHQ2a2drTXA3cFZ0aDM0YXRtbHpuOEJRNDg5WmZiWXZEQTlJY0xjNFk3UDV6bXcwUUNEeGswUjRaT2hwelM5bGdac2ZsaGM4TnZDVVJRYlFpd1l1VHIweE9pTjA1bWhPZGZMbzV4TXZXeUhab2dkZDlGYzROT05oeXNWWTAyUmpDYzNtZGFna0JtVjljTllPUnc?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWo2MjlDSUdlYmhZcE9VRC1lTjd0WUZqY0NJYnJvaW1nZHQ2a2drTXA3cFZ0aDM0YXRtbHpuOEJRNDg5WmZiWXZEQTlJY0xjNFk3UDV6bXcwUUNEeGswUjRaT2hwelM5bGdac2ZsaGM4TnZDVVJRYlFpd1l1VHIweE9pTjA1bWhPZGZMbzV4TXZXeUhab2dkZDlGYzROT05oeXNWWTAyUmpDYzNtZGFna0JtVjljTllPUnc?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbWo2MjlDSUdlYmhZcE9VRC1lTjd0WUZqY0NJYnJvaW1nZHQ2a2drTXA3cFZ0aDM0YXRtbHpuOEJRNDg5WmZiWXZEQTlJY0xjNFk3UDV6bXcwUUNEeGswUjRaT2hwelM5bGdac2ZsaGM4TnZDVVJRYlFpd1l1VHIweE9pTjA1bWhPZGZMbzV4TXZXeUhab2dkZDlGYzROT05oeXNWWTAyUmpDYzNtZGFna0JtVjljTllPUnc?oc=5",
-    "source_name": "Official AIIMS Kalyani (West Bengal)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official AIIMS Kalyani (West Bengal).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Department of Psychiatry, AIIMS Kalyani List of Shortlisted Candidates for ICMR-funded Project to Appear for Interview AIIMS Kalyani"
-  },
-  {
-    "id": "auto-ae895d1f",
-    "slug": "academic-section-2026-date-12-2026-corrigendum-the-insti-ae895d1f",
-    "title": "Academic Section/2026/ Date: .12.2026 CORRIGENDUM The Institute, vide notification no. 2823/E-12015/26/26 - AIIMS Kalyani",
-    "organization": "Official AIIMS Kalyani (West Bengal)",
-    "category": "West Bengal",
-    "employment_type": "Job Alert",
-    "state": "West Bengal",
-    "location": "West Bengal",
-    "priority": true,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-17",
-    "last_date": "2026-12-31",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdnphdV9qNnh2U2xaV1lIU09Ra2pPM2loMFk4RDY3WUd1MmV2ejBYVFhLUF9sVXZTLXhFVDdWR0tPVXpSYTVKWkZKeU8yUldLVDZMMEZUbXJwQmhURmZZWE5BR3VDdWRTekFxcGtZc200bjVMRWdxVi1SVkRFTzctUEtxWXY1bEtPVG9vWk1NZGtmZXBIX2stMHpWTVYxVTY5Z1FmLWFabjhHZzFCS3MzNzhTaENqT0lkcUtj?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdnphdV9qNnh2U2xaV1lIU09Ra2pPM2loMFk4RDY3WUd1MmV2ejBYVFhLUF9sVXZTLXhFVDdWR0tPVXpSYTVKWkZKeU8yUldLVDZMMEZUbXJwQmhURmZZWE5BR3VDdWRTekFxcGtZc200bjVMRWdxVi1SVkRFTzctUEtxWXY1bEtPVG9vWk1NZGtmZXBIX2stMHpWTVYxVTY5Z1FmLWFabjhHZzFCS3MzNzhTaENqT0lkcUtj?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdnphdV9qNnh2U2xaV1lIU09Ra2pPM2loMFk4RDY3WUd1MmV2ejBYVFhLUF9sVXZTLXhFVDdWR0tPVXpSYTVKWkZKeU8yUldLVDZMMEZUbXJwQmhURmZZWE5BR3VDdWRTekFxcGtZc200bjVMRWdxVi1SVkRFTzctUEtxWXY1bEtPVG9vWk1NZGtmZXBIX2stMHpWTVYxVTY5Z1FmLWFabjhHZzFCS3MzNzhTaENqT0lkcUtj?oc=5",
-    "source_name": "Official AIIMS Kalyani (West Bengal)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official AIIMS Kalyani (West Bengal).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Academic Section/2026/ Date: .12.2026 CORRIGENDUM The Institute, vide notification no. 2823/E-12015/26/26 AIIMS Kalyani"
+    "summary": "DHFWS Purulia Recruitment 2026 – Apply Online for 52 Staff Nurse, Medical Officer and Other Posts FreeJobAlert.Com",
+    "fingerprint": "purulia:recruitment:52"
   },
   {
     "id": "auto-82e1ec5f",
@@ -1020,511 +709,8 @@
       "Collected automatically from ESIC / RRB / Central Govt Nursing Jobs.",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "RRB Nursing Superintendent Result Date 2026, Direct Link PW"
-  },
-  {
-    "id": "auto-a38c6f21",
-    "slug": "rrb-ntpc-graduate-admit-card-2026-out-download-cen-06-20-a38c6f21",
-    "title": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket - Adda247",
-    "organization": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-24",
-    "last_date": "2027-01-07",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ3JYWmstTkVtdHRRVkgwSnI1U3pGSEpoVnRJUm5OWklwZlM4WkNHSmV4d2xTejZHS2pDNWRITHloSGlpWTljMmhUanpkc2VNRlo2by1mLXNpajY1SG52MkxTVFVSVVgyOXpBbllvRXpRNHpDNEZuT042WGQzN3o4elZ5aGM?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ3JYWmstTkVtdHRRVkgwSnI1U3pGSEpoVnRJUm5OWklwZlM4WkNHSmV4d2xTejZHS2pDNWRITHloSGlpWTljMmhUanpkc2VNRlo2by1mLXNpajY1SG52MkxTVFVSVVgyOXpBbllvRXpRNHpDNEZuT042WGQzN3o4elZ5aGM?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ3JYWmstTkVtdHRRVkgwSnI1U3pGSEpoVnRJUm5OWklwZlM4WkNHSmV4d2xTejZHS2pDNWRITHloSGlpWTljMmhUanpkc2VNRlo2by1mLXNpajY1SG52MkxTVFVSVVgyOXpBbllvRXpRNHpDNEZuT042WGQzN3o4elZ5aGM?oc=5",
-    "source_name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket Adda247"
-  },
-  {
-    "id": "auto-931c634a",
-    "slug": "rolling-advertisement-for-recruitment-of-senior-resident-931c634a",
-    "title": "ROLLING ADVERTISEMENT FOR RECRUITMENT OF SENIOR RESIDENT ON REGULAR BASIS (TENURE) - DECEMBER 2026 AT JIPMER PUDUCHERRY & JIPMER KARAIKAL | ",
-    "organization": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-24",
-    "last_date": "2027-01-07",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaDg3Y0lHQUQyZXhVbVZmM0NxUTJMUkZUeFNaVjVSS0VQRDc0X2lYdWx1OGxOWm5tbld0N2I0UTJyOFhaUS1UdFRKVXZiazlXM0pSUDhqaE1nVDRuNkxvUmJjV09XZnFLZmdMZWJ2bm1HWHhqZl91WGJ4TzYyYXNyMFVjMjdXSjdnVm0ySFVUZWFYZHRKQmlMMjdpNXE4b0g5NEgyV0UzUkR2QkpCcENtdVoxTndVUU1zbnVF?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaDg3Y0lHQUQyZXhVbVZmM0NxUTJMUkZUeFNaVjVSS0VQRDc0X2lYdWx1OGxOWm5tbld0N2I0UTJyOFhaUS1UdFRKVXZiazlXM0pSUDhqaE1nVDRuNkxvUmJjV09XZnFLZmdMZWJ2bm1HWHhqZl91WGJ4TzYyYXNyMFVjMjdXSjdnVm0ySFVUZWFYZHRKQmlMMjdpNXE4b0g5NEgyV0UzUkR2QkpCcENtdVoxTndVUU1zbnVF?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaDg3Y0lHQUQyZXhVbVZmM0NxUTJMUkZUeFNaVjVSS0VQRDc0X2lYdWx1OGxOWm5tbld0N2I0UTJyOFhaUS1UdFRKVXZiazlXM0pSUDhqaE1nVDRuNkxvUmJjV09XZnFLZmdMZWJ2bm1HWHhqZl91WGJ4TzYyYXNyMFVjMjdXSjdnVm0ySFVUZWFYZHRKQmlMMjdpNXE4b0g5NEgyV0UzUkR2QkpCcENtdVoxTndVUU1zbnVF?oc=5",
-    "source_name": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "ROLLING ADVERTISEMENT FOR RECRUITMENT OF SENIOR RESIDENT ON REGULAR BASIS (TENURE) - DECEMBER 2026 AT JIPMER PUDUCHERRY & JIPMER KARAIKAL | Jawaharlal Institute of Postgraduate Medical Education & Research Jipmer"
-  },
-  {
-    "id": "auto-332f62cc",
-    "slug": "project-manpower-recruitment-notification-for-multiple-p-332f62cc",
-    "title": "Project Manpower Recruitment Notification for Multiple Posts – Department of Cardiology, JIPMER - Jipmer",
-    "organization": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-24",
-    "last_date": "2027-01-07",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN2lhMFEzc0h3ZjdGWm5EX1p2STNBTHFCdDVOVHVmM0JTS1BRTzk4eGM3ckFhaXUwWW5uUmFxejRYMm9EV0NkNkx0aTduUzFSX2VvLXpycllVVjliamwtSU82NE1OaG90MW9VZUlNZXN3RUJ4Rm92bVljRGN4ZGszYVdVdDVIdXpxY1RqeVRMZVJTVGQxMWUxVkU5azdFeG9mT3VGcU9uTmI0OVdFOVZrWjRLU3NLSWlkSVN1SVYtWVNZUnYwZU1KT1B3?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN2lhMFEzc0h3ZjdGWm5EX1p2STNBTHFCdDVOVHVmM0JTS1BRTzk4eGM3ckFhaXUwWW5uUmFxejRYMm9EV0NkNkx0aTduUzFSX2VvLXpycllVVjliamwtSU82NE1OaG90MW9VZUlNZXN3RUJ4Rm92bVljRGN4ZGszYVdVdDVIdXpxY1RqeVRMZVJTVGQxMWUxVkU5azdFeG9mT3VGcU9uTmI0OVdFOVZrWjRLU3NLSWlkSVN1SVYtWVNZUnYwZU1KT1B3?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN2lhMFEzc0h3ZjdGWm5EX1p2STNBTHFCdDVOVHVmM0JTS1BRTzk4eGM3ckFhaXUwWW5uUmFxejRYMm9EV0NkNkx0aTduUzFSX2VvLXpycllVVjliamwtSU82NE1OaG90MW9VZUlNZXN3RUJ4Rm92bVljRGN4ZGszYVdVdDVIdXpxY1RqeVRMZVJTVGQxMWUxVkU5azdFeG9mT3VGcU9uTmI0OVdFOVZrWjRLU3NLSWlkSVN1SVYtWVNZUnYwZU1KT1B3?oc=5",
-    "source_name": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Project Manpower Recruitment Notification for Multiple Posts – Department of Cardiology, JIPMER Jipmer"
-  },
-  {
-    "id": "auto-107cab5e",
-    "slug": "recruitment-notice-for-the-posts-of-project-technical-su-107cab5e",
-    "title": "Recruitment Notice for the Posts of Project Technical Support-III and Project Nurse-II under the ICMR-Funded Metformin Trial – Department of",
-    "organization": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-24",
-    "last_date": "2027-01-07",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmNONmFQektaV3U3NDViTWZ6V1paZnlfOXdnTDd0V08xM04ybUYxaV8wVTY4SmF4bVZsb09xMk1HUjB5SFdkVUI3dlluT2VaTGdOSmxES3kyUWliN0duaDZTTjJXaHMzUkx1NHdIY29hZW5vRW9IQ1JVUWJYd01Vby1ieFotZmNnZlBiTVVsVTJucGxpQWt4UklUcXYyZEpRNF9GU1VDV09OLVR1RHUwLWFLRkNCbTlCQnIyTXpn?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmNONmFQektaV3U3NDViTWZ6V1paZnlfOXdnTDd0V08xM04ybUYxaV8wVTY4SmF4bVZsb09xMk1HUjB5SFdkVUI3dlluT2VaTGdOSmxES3kyUWliN0duaDZTTjJXaHMzUkx1NHdIY29hZW5vRW9IQ1JVUWJYd01Vby1ieFotZmNnZlBiTVVsVTJucGxpQWt4UklUcXYyZEpRNF9GU1VDV09OLVR1RHUwLWFLRkNCbTlCQnIyTXpn?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmNONmFQektaV3U3NDViTWZ6V1paZnlfOXdnTDd0V08xM04ybUYxaV8wVTY4SmF4bVZsb09xMk1HUjB5SFdkVUI3dlluT2VaTGdOSmxES3kyUWliN0duaDZTTjJXaHMzUkx1NHdIY29hZW5vRW9IQ1JVUWJYd01Vby1ieFotZmNnZlBiTVVsVTJucGxpQWt4UklUcXYyZEpRNF9GU1VDV09OLVR1RHUwLWFLRkNCbTlCQnIyTXpn?oc=5",
-    "source_name": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Recruitment Notice for the Posts of Project Technical Support-III and Project Nurse-II under the ICMR-Funded Metformin Trial – Department of Neurology, JIPMER, Puducherry. | Jawaharlal Institute of Postgraduate Medical Education & Research Jipmer"
-  },
-  {
-    "id": "auto-da07a24d",
-    "slug": "rrb-ntpc-graduate-cbt-1-exam-analysis-2026-starts-check-da07a24d",
-    "title": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 Starts, Check Exam Difficulty Level and Good Attempts - Adda247",
-    "organization": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-23",
-    "last_date": "2027-01-06",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2duU3hCa19GcmwxMW5TQzdVRmkzWGtWRFVWQm9ObExXZ015NzBWcHNWVHl0WkR2bEE2dGxGRE16RTBZZlc3bndabFVScWxmQTVIcjE1ZnJWS0dBWnV6NDdaampBbHQ1ZjVTU1kyendfZW5pdEFsVnpBeVQydTdCYnhzdHlqal91?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2duU3hCa19GcmwxMW5TQzdVRmkzWGtWRFVWQm9ObExXZ015NzBWcHNWVHl0WkR2bEE2dGxGRE16RTBZZlc3bndabFVScWxmQTVIcjE1ZnJWS0dBWnV6NDdaampBbHQ1ZjVTU1kyendfZW5pdEFsVnpBeVQydTdCYnhzdHlqal91?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2duU3hCa19GcmwxMW5TQzdVRmkzWGtWRFVWQm9ObExXZ015NzBWcHNWVHl0WkR2bEE2dGxGRE16RTBZZlc3bndabFVScWxmQTVIcjE1ZnJWS0dBWnV6NDdaampBbHQ1ZjVTU1kyendfZW5pdEFsVnpBeVQydTdCYnhzdHlqal91?oc=5",
-    "source_name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 Starts, Check Exam Difficulty Level and Good Attempts Adda247"
-  },
-  {
-    "id": "auto-52e64623",
-    "slug": "rec-02-advertisement-format-advt-no-jip-med-onco-veincan-52e64623",
-    "title": "REC-02: Advertisement Format Advt. No. JIP/MED ONCO/VEINCAN/2026 Date: 04-12-2026 Advertisement for Recruitment to Project Posts - Jipmer",
-    "organization": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-23",
-    "last_date": "2027-01-06",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ05WVDJud1VFUWk4QzZxZlRnN29SQVdlTnN0WG9hbktBLWVWeHNOSjVpZTc2OFA2ak1hY3plOW9QeHJMU0ZDaGhFcTN0VU1janBaMzliZ0xyc05LaFBmRFBaTk5ERnJRUjBqV0FKbzVpQnRNVkVKeFItT0MxMklaWWNrbEdkSC1FNWNDd05EZ204d250Zi0xcVZUMm85UE0?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ05WVDJud1VFUWk4QzZxZlRnN29SQVdlTnN0WG9hbktBLWVWeHNOSjVpZTc2OFA2ak1hY3plOW9QeHJMU0ZDaGhFcTN0VU1janBaMzliZ0xyc05LaFBmRFBaTk5ERnJRUjBqV0FKbzVpQnRNVkVKeFItT0MxMklaWWNrbEdkSC1FNWNDd05EZ204d250Zi0xcVZUMm85UE0?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ05WVDJud1VFUWk4QzZxZlRnN29SQVdlTnN0WG9hbktBLWVWeHNOSjVpZTc2OFA2ak1hY3plOW9QeHJMU0ZDaGhFcTN0VU1janBaMzliZ0xyc05LaFBmRFBaTk5ERnJRUjBqV0FKbzVpQnRNVkVKeFItT0MxMklaWWNrbEdkSC1FNWNDd05EZ204d250Zi0xcVZUMm85UE0?oc=5",
-    "source_name": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "REC-02: Advertisement Format Advt. No. JIP/MED ONCO/VEINCAN/2026 Date: 04-12-2026 Advertisement for Recruitment to Project Posts Jipmer"
-  },
-  {
-    "id": "auto-fc66dce1",
-    "slug": "rec-02-advertisement-format-advt-no-peds-icmr-ped-nephro-fc66dce1",
-    "title": "REC-02: Advertisement Format Advt. No. Peds/ICMR/Ped Nephro/2026/1 Date: 22/12/2026 Advertisement for Recruitment to Project Po - Jipmer",
-    "organization": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-22",
-    "last_date": "2027-01-05",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSDZkNXlEcDRleXpRVkc2SVZXRlpndEVxdnB0eHdvc3F0Z0FjNHNnQ29YSnFFNHV3VnM1c0dWRU00QkxkN0xsdHlrMmFhVzkyd2JTd2dSaUNGcXhmZnRZS21HQmlaTnlsRTVoUG1sSzJOcVVEZWM3SENPWEVhWmhBWm91ODU4VUJ3UEl0YVJUcFNHOER5T1BuYzJCSjlmMXJIR3lRcGtMVm1qc00weFE?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSDZkNXlEcDRleXpRVkc2SVZXRlpndEVxdnB0eHdvc3F0Z0FjNHNnQ29YSnFFNHV3VnM1c0dWRU00QkxkN0xsdHlrMmFhVzkyd2JTd2dSaUNGcXhmZnRZS21HQmlaTnlsRTVoUG1sSzJOcVVEZWM3SENPWEVhWmhBWm91ODU4VUJ3UEl0YVJUcFNHOER5T1BuYzJCSjlmMXJIR3lRcGtMVm1qc00weFE?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSDZkNXlEcDRleXpRVkc2SVZXRlpndEVxdnB0eHdvc3F0Z0FjNHNnQ29YSnFFNHV3VnM1c0dWRU00QkxkN0xsdHlrMmFhVzkyd2JTd2dSaUNGcXhmZnRZS21HQmlaTnlsRTVoUG1sSzJOcVVEZWM3SENPWEVhWmhBWm91ODU4VUJ3UEl0YVJUcFNHOER5T1BuYzJCSjlmMXJIR3lRcGtMVm1qc00weFE?oc=5",
-    "source_name": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "REC-02: Advertisement Format Advt. No. Peds/ICMR/Ped Nephro/2026/1 Date: 22/12/2026 Advertisement for Recruitment to Project Po Jipmer"
-  },
-  {
-    "id": "auto-91c73768",
-    "slug": "recruitment-advertisement-for-the-post-of-project-techni-91c73768",
-    "title": "Recruitment Advertisement for the Post of Project Technical Support–III under the DIGI-CARE Project, Department of Preventive and Social Med",
-    "organization": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-22",
-    "last_date": "2027-01-05",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOUF6LTM2bW96dExkNjJ2eDItOFJILXppTHhkY1BVSFZyc2hkT01QQ3M2N3VWTnpQaHhac2RkN1U3Tnduc2Fsc29EcVVyVFgzMUpocXo4cUhlR3V0ekw0ZldlX3JGdnV1dzB1UFBCVXh3QW9Zdm9yUURPaHdlVXBHUlM4SnE5QTF2d1ZicktPY3BOdzN5WkxwbXBDbzQxd2VpdUNEUk9LNTU2YlJZVEphakxTWktuRUdPTmtoRG1XZVNHNXplenc?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOUF6LTM2bW96dExkNjJ2eDItOFJILXppTHhkY1BVSFZyc2hkT01QQ3M2N3VWTnpQaHhac2RkN1U3Tnduc2Fsc29EcVVyVFgzMUpocXo4cUhlR3V0ekw0ZldlX3JGdnV1dzB1UFBCVXh3QW9Zdm9yUURPaHdlVXBHUlM4SnE5QTF2d1ZicktPY3BOdzN5WkxwbXBDbzQxd2VpdUNEUk9LNTU2YlJZVEphakxTWktuRUdPTmtoRG1XZVNHNXplenc?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOUF6LTM2bW96dExkNjJ2eDItOFJILXppTHhkY1BVSFZyc2hkT01QQ3M2N3VWTnpQaHhac2RkN1U3Tnduc2Fsc29EcVVyVFgzMUpocXo4cUhlR3V0ekw0ZldlX3JGdnV1dzB1UFBCVXh3QW9Zdm9yUURPaHdlVXBHUlM4SnE5QTF2d1ZicktPY3BOdzN5WkxwbXBDbzQxd2VpdUNEUk9LNTU2YlJZVEphakxTWktuRUdPTmtoRG1XZVNHNXplenc?oc=5",
-    "source_name": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Recruitment Advertisement for the Post of Project Technical Support–III under the DIGI-CARE Project, Department of Preventive and Social Medicine, JIPMER, Puducherry | Jawaharlal Institute of Postgraduate Medical Education & Research Jipmer"
-  },
-  {
-    "id": "auto-90b78eb7",
-    "slug": "advertisement-for-recruitment-of-project-nurse-iii-proje-90b78eb7",
-    "title": "Advertisement for recruitment of Project Nurse III, Project Technical Support-II and Project Research Scientist - I (Non-Medical) for an ICM",
-    "organization": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-22",
-    "last_date": "2027-01-05",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeU50SFRGYk5RRHNTRWhibGF1QVZZc01wVU1aRlljRVc0TFhZRnZRSDQ3MnpzSVpha3YzWUhCZ2RWZkgzTWpBMUJZdlV5aTN6WWY1X2U5Y2RTbnNjdGlqU0RZX2VWTmgwZWJvR000X25fMkE5UVpUTXJDZTlJMmNEcXp1VEFkdzJmT0E1eE5TNkU3SmtaaWZsNGZfaU1HQWtKNm5mb2pFTEkxSHdVVjhucTZkQVRFYkRqYjhz?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeU50SFRGYk5RRHNTRWhibGF1QVZZc01wVU1aRlljRVc0TFhZRnZRSDQ3MnpzSVpha3YzWUhCZ2RWZkgzTWpBMUJZdlV5aTN6WWY1X2U5Y2RTbnNjdGlqU0RZX2VWTmgwZWJvR000X25fMkE5UVpUTXJDZTlJMmNEcXp1VEFkdzJmT0E1eE5TNkU3SmtaaWZsNGZfaU1HQWtKNm5mb2pFTEkxSHdVVjhucTZkQVRFYkRqYjhz?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeU50SFRGYk5RRHNTRWhibGF1QVZZc01wVU1aRlljRVc0TFhZRnZRSDQ3MnpzSVpha3YzWUhCZ2RWZkgzTWpBMUJZdlV5aTN6WWY1X2U5Y2RTbnNjdGlqU0RZX2VWTmgwZWJvR000X25fMkE5UVpUTXJDZTlJMmNEcXp1VEFkdzJmT0E1eE5TNkU3SmtaaWZsNGZfaU1HQWtKNm5mb2pFTEkxSHdVVjhucTZkQVRFYkRqYjhz?oc=5",
-    "source_name": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Advertisement for recruitment of Project Nurse III, Project Technical Support-II and Project Research Scientist - I (Non-Medical) for an ICMR Project in the Dept of Paediatrics Jipmer"
-  },
-  {
-    "id": "auto-cae8d201",
-    "slug": "pgimer-chandigarh-mts-exam-date-2026-out-at-pgimer-edu-i-cae8d201",
-    "title": "PGIMER Chandigarh MTS Exam Date 2026 Out at pgimer.edu.in, Check Exam Schedule Details - Adda247",
-    "organization": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-21",
-    "last_date": "2027-01-04",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqblVhWG1EX1VlRVdTZ0R4enNaSXhHQmFreVU3cWZhMjFkajdleU1FYm9UUFBLWHJmUU9FQVlCSklLNFdRYnIySGxBREQ4aG1BU3ppR0cwNDA3QkppOVE3MlZwTV9WaXUtX2otRWdyeEpFQlZYOTQxZlBySk5MTlE?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqblVhWG1EX1VlRVdTZ0R4enNaSXhHQmFreVU3cWZhMjFkajdleU1FYm9UUFBLWHJmUU9FQVlCSklLNFdRYnIySGxBREQ4aG1BU3ppR0cwNDA3QkppOVE3MlZwTV9WaXUtX2otRWdyeEpFQlZYOTQxZlBySk5MTlE?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqblVhWG1EX1VlRVdTZ0R4enNaSXhHQmFreVU3cWZhMjFkajdleU1FYm9UUFBLWHJmUU9FQVlCSklLNFdRYnIySGxBREQ4aG1BU3ppR0cwNDA3QkppOVE3MlZwTV9WaXUtX2otRWdyeEpFQlZYOTQxZlBySk5MTlE?oc=5",
-    "source_name": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from AIIMS / PGIMER / JIPMER / NIMHANS Nursing.",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "PGIMER Chandigarh MTS Exam Date 2026 Out at pgimer.edu.in, Check Exam Schedule Details Adda247"
-  },
-  {
-    "id": "auto-37e70c3e",
-    "slug": "rrb-ntpc-exam-date-2026-out-for-graduate-and-undergradua-37e70c3e",
-    "title": "RRB NTPC Exam Date 2026 Out For Graduate and Undergraduate Posts, Check Official Notice - Adda247",
-    "organization": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-21",
-    "last_date": "2027-01-04",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GN2c4N1VvM1pnNjRIOTBBYXFfSGtaSUtiZVZ1clZvSm1BcFc1dlRYaFpEajB1ekFBRlNOR1IyaDh0THFjSl9jZ0tTVDQtNWNFXy1wbzl6OTZZMnRtdWZ1Q0xCSUkxc0d2N0V5MA?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GN2c4N1VvM1pnNjRIOTBBYXFfSGtaSUtiZVZ1clZvSm1BcFc1dlRYaFpEajB1ekFBRlNOR1IyaDh0THFjSl9jZ0tTVDQtNWNFXy1wbzl6OTZZMnRtdWZ1Q0xCSUkxc0d2N0V5MA?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GN2c4N1VvM1pnNjRIOTBBYXFfSGtaSUtiZVZ1clZvSm1BcFc1dlRYaFpEajB1ekFBRlNOR1IyaDh0THFjSl9jZ0tTVDQtNWNFXy1wbzl6OTZZMnRtdWZ1Q0xCSUkxc0d2N0V5MA?oc=5",
-    "source_name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "RRB NTPC Exam Date 2026 Out For Graduate and Undergraduate Posts, Check Official Notice Adda247"
-  },
-  {
-    "id": "auto-f65f2d2e",
-    "slug": "rrb-ntpc-city-intimation-slip-2026-out-for-31st-december-f65f2d2e",
-    "title": "RRB NTPC City Intimation Slip 2026 Out For 31st December, Check Your Exam City and Location - Adda247",
-    "organization": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-21",
-    "last_date": "2027-01-04",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUNrTWN5UkprRWtBb2VsTlE3UWlNeEJKMEkteVI3WjZpTEtVQ0VQcng4V1VQMGI3U29hVlpCWHZHb3VrMDI5bnE3VFNObjZzS25rMkI2V1hDSVprQml5SWN3NW5qSVBnOUdkWk04ZW9FZEZRQi1WajJwODhUdmUycG1iemQ0YnppWTNvZg?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUNrTWN5UkprRWtBb2VsTlE3UWlNeEJKMEkteVI3WjZpTEtVQ0VQcng4V1VQMGI3U29hVlpCWHZHb3VrMDI5bnE3VFNObjZzS25rMkI2V1hDSVprQml5SWN3NW5qSVBnOUdkWk04ZW9FZEZRQi1WajJwODhUdmUycG1iemQ0YnppWTNvZg?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUNrTWN5UkprRWtBb2VsTlE3UWlNeEJKMEkteVI3WjZpTEtVQ0VQcng4V1VQMGI3U29hVlpCWHZHb3VrMDI5bnE3VFNObjZzS25rMkI2V1hDSVprQml5SWN3NW5qSVBnOUdkWk04ZW9FZEZRQi1WajJwODhUdmUycG1iemQ0YnppWTNvZg?oc=5",
-    "source_name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "RRB NTPC City Intimation Slip 2026 Out For 31st December, Check Your Exam City and Location Adda247"
-  },
-  {
-    "id": "auto-69136359",
-    "slug": "f-no-a-12011-1-2026-exam-result-notice-recruitment-of-te-69136359",
-    "title": "F.No. A-12011/1/2026-Exam RESULT NOTICE RECRUITMENT OF TEACHING FACULTY (PROFESSORS) IN ESIC PGIMSRS & ESIC MEDICAL COLLEGES - Employees' St",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-21",
-    "last_date": "2027-01-04",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMUxyS1B5SVN0NGNlTl9VR09vVHgzTkpjajBMVVRSV1BtZDhtY1RLdGZOMW1NWEVwcDFxWnFTVGpBQVVBOG9fLWRvODNUUHhCNTFqYm1aSURVSnBhVXprd3NOdVd4SzBVTkxVT01qQXh5TzFfNHVMWV8weWt0WTVsSWc3Q1pOTlRYMDZaTy1CeWJRWEwtejNaTlZaZUdYT1EtZ2NRYnJzOHlZcm9TejVlcDRrczB5NGxCWmoxWW8zUkE?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMUxyS1B5SVN0NGNlTl9VR09vVHgzTkpjajBMVVRSV1BtZDhtY1RLdGZOMW1NWEVwcDFxWnFTVGpBQVVBOG9fLWRvODNUUHhCNTFqYm1aSURVSnBhVXprd3NOdVd4SzBVTkxVT01qQXh5TzFfNHVMWV8weWt0WTVsSWc3Q1pOTlRYMDZaTy1CeWJRWEwtejNaTlZaZUdYT1EtZ2NRYnJzOHlZcm9TejVlcDRrczB5NGxCWmoxWW8zUkE?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMUxyS1B5SVN0NGNlTl9VR09vVHgzTkpjajBMVVRSV1BtZDhtY1RLdGZOMW1NWEVwcDFxWnFTVGpBQVVBOG9fLWRvODNUUHhCNTFqYm1aSURVSnBhVXprd3NOdVd4SzBVTkxVT01qQXh5TzFfNHVMWV8weWt0WTVsSWc3Q1pOTlRYMDZaTy1CeWJRWEwtejNaTlZaZUdYT1EtZ2NRYnJzOHlZcm9TejVlcDRrczB5NGxCWmoxWW8zUkE?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "F.No. A-12011/1/2026-Exam RESULT NOTICE RECRUITMENT OF TEACHING FACULTY (PROFESSORS) IN ESIC PGIMSRS & ESIC MEDICAL COLLEGES Employees' State Insurance Corporation"
-  },
-  {
-    "id": "auto-c20c050a",
-    "slug": "rrb-ntpc-final-result-2026-out-download-cen-06-2025-resu-c20c050a",
-    "title": "RRB NTPC Final Result 2026 Out, Download CEN 06/2025 Result PDF, Check Cut Off Marks - Adda247",
-    "organization": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-21",
-    "last_date": "2027-01-04",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZlpSWFdCOVRRVFVYOEZHV29pcWtYaTVzS0kzekNELVdzVFh6QWQ3eGZRN29ic05WZk9pdE9HMXVBNVVway1FYVRiUUxTX185ZGlSRnBkMnRMNTNxMTdDQkJKU0FjMFVyN0xNQk1wczN2TnVyZm9JUDlxaUtaNU5UeDZNZkU?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZlpSWFdCOVRRVFVYOEZHV29pcWtYaTVzS0kzekNELVdzVFh6QWQ3eGZRN29ic05WZk9pdE9HMXVBNVVway1FYVRiUUxTX185ZGlSRnBkMnRMNTNxMTdDQkJKU0FjMFVyN0xNQk1wczN2TnVyZm9JUDlxaUtaNU5UeDZNZkU?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZlpSWFdCOVRRVFVYOEZHV29pcWtYaTVzS0kzekNELVdzVFh6QWQ3eGZRN29ic05WZk9pdE9HMXVBNVVway1FYVRiUUxTX185ZGlSRnBkMnRMNTNxMTdDQkJKU0FjMFVyN0xNQk1wczN2TnVyZm9JUDlxaUtaNU5UeDZNZkU?oc=5",
-    "source_name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "RRB NTPC Final Result 2026 Out, Download CEN 06/2025 Result PDF, Check Cut Off Marks Adda247"
-  },
-  {
-    "id": "auto-ed6ce4b2",
-    "slug": "staff-recruitment-for-multidisciplinary-research-unit-mr-ed6ce4b2",
-    "title": "STAFF RECRUITMENT FOR MULTIDISCIPLINARY RESEARCH UNIT (MRU), ESIC MEDICAL COLLEGE AND HOSPITAL, FARIDABAD Advertisement Applicat - ESIC Medi",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-19",
-    "last_date": "2027-01-02",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYVNiclgwaTJsLUo5UGVKbGZmZEpaZnVqYUVpd09ZVXFfcjZDOXZLYTEwOVdDelJnX1J3ZFNWek9GRkJoLTRlRUhhcGEwRy1sa3hWQmFsbHpsTTBhVDNweFNEQ1Qzc0twc3N0eThsc2wweTBEeVNZYW00eFJWMFZZbUd2anFJOVVhTGwySFpPSG5HMVVabU56aG1WMk9Xc3dqUDhPOXNoQ3NKQlh2SENycFFTRzI0X1VOTk5udXFWS2dqRHhKam9EYXJudmFZeFJLOWd3SW5kNkl6Uk9XUkdzU2RDd05JNkZ6bmwxc2JPOE1VV2hWbFFqN0pJa2hnbWZFWnc?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYVNiclgwaTJsLUo5UGVKbGZmZEpaZnVqYUVpd09ZVXFfcjZDOXZLYTEwOVdDelJnX1J3ZFNWek9GRkJoLTRlRUhhcGEwRy1sa3hWQmFsbHpsTTBhVDNweFNEQ1Qzc0twc3N0eThsc2wweTBEeVNZYW00eFJWMFZZbUd2anFJOVVhTGwySFpPSG5HMVVabU56aG1WMk9Xc3dqUDhPOXNoQ3NKQlh2SENycFFTRzI0X1VOTk5udXFWS2dqRHhKam9EYXJudmFZeFJLOWd3SW5kNkl6Uk9XUkdzU2RDd05JNkZ6bmwxc2JPOE1VV2hWbFFqN0pJa2hnbWZFWnc?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYVNiclgwaTJsLUo5UGVKbGZmZEpaZnVqYUVpd09ZVXFfcjZDOXZLYTEwOVdDelJnX1J3ZFNWek9GRkJoLTRlRUhhcGEwRy1sa3hWQmFsbHpsTTBhVDNweFNEQ1Qzc0twc3N0eThsc2wweTBEeVNZYW00eFJWMFZZbUd2anFJOVVhTGwySFpPSG5HMVVabU56aG1WMk9Xc3dqUDhPOXNoQ3NKQlh2SENycFFTRzI0X1VOTk5udXFWS2dqRHhKam9EYXJudmFZeFJLOWd3SW5kNkl6Uk9XUkdzU2RDd05JNkZ6bmwxc2JPOE1VV2hWbFFqN0pJa2hnbWZFWnc?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "STAFF RECRUITMENT FOR MULTIDISCIPLINARY RESEARCH UNIT (MRU), ESIC MEDICAL COLLEGE AND HOSPITAL, FARIDABAD Advertisement Applicat ESIC Medical College Alwar"
-  },
-  {
-    "id": "auto-e39d765d",
-    "slug": "draft-page-of-file-with-number-514-a-12-16-admin-recruit-e39d765d",
-    "title": "Draft page of file with number 514-A/12/16/ADMIN/RECRUITMENT/2024/ESICHTRP - eOffice - Employees' State Insurance Corporation",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-19",
-    "last_date": "2027-01-02",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOanY4ZEROVXdIS1pRZS1NZU5ld2hicHF2cXZOTlpNUEFPRmNCelBjNDVSNlN2ajd4MTZhM2JwUUJUN0RfaEJEVXlMZFgzMmxtVEx5NExIdk11dzZfM08wNDNaSGZTNFpqR3hzUUxaQy14S1kyUUdHdmdnWGhMNC0wUWhmcUczalJydTJtVHNrb2ZId3lkUkxDbjB6a2lzblU3NFJtLVZOQmdrWWNlMTUxVm41UnFpaVZHbHJDUkxBeVdHay1nOUJMLXRWdlFUbE5KNVYwM05Na2pPRzVNR1B5R2Vzd2FZMzhfS3R0bE5tSFJHQXJGTFJZWHBIbmp5M2NZdEpkaHB3ZU0zMVE4dGVybkxR?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOanY4ZEROVXdIS1pRZS1NZU5ld2hicHF2cXZOTlpNUEFPRmNCelBjNDVSNlN2ajd4MTZhM2JwUUJUN0RfaEJEVXlMZFgzMmxtVEx5NExIdk11dzZfM08wNDNaSGZTNFpqR3hzUUxaQy14S1kyUUdHdmdnWGhMNC0wUWhmcUczalJydTJtVHNrb2ZId3lkUkxDbjB6a2lzblU3NFJtLVZOQmdrWWNlMTUxVm41UnFpaVZHbHJDUkxBeVdHay1nOUJMLXRWdlFUbE5KNVYwM05Na2pPRzVNR1B5R2Vzd2FZMzhfS3R0bE5tSFJHQXJGTFJZWHBIbmp5M2NZdEpkaHB3ZU0zMVE4dGVybkxR?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOanY4ZEROVXdIS1pRZS1NZU5ld2hicHF2cXZOTlpNUEFPRmNCelBjNDVSNlN2ajd4MTZhM2JwUUJUN0RfaEJEVXlMZFgzMmxtVEx5NExIdk11dzZfM08wNDNaSGZTNFpqR3hzUUxaQy14S1kyUUdHdmdnWGhMNC0wUWhmcUczalJydTJtVHNrb2ZId3lkUkxDbjB6a2lzblU3NFJtLVZOQmdrWWNlMTUxVm41UnFpaVZHbHJDUkxBeVdHay1nOUJMLXRWdlFUbE5KNVYwM05Na2pPRzVNR1B5R2Vzd2FZMzhfS3R0bE5tSFJHQXJGTFJZWHBIbmp5M2NZdEpkaHB3ZU0zMVE4dGVybkxR?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Draft page of file with number 514-A/12/16/ADMIN/RECRUITMENT/2024/ESICHTRP - eOffice Employees' State Insurance Corporation"
-  },
-  {
-    "id": "auto-260382d6",
-    "slug": "recruitment-for-the-post-of-junior-residents-for-january-260382d6",
-    "title": "Recruitment for the post of Junior Residents for January 2027 Session for AIIMS, New Delhi - aiims",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-17",
-    "last_date": "2026-12-31",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XVDhYSERRbTlkSU43YUF0LWdrb2NjMTlPLVZxRlpPd1ZQcXpGWUVMVU1lc1NBTWNnclBTd1pHQ1h6OE5WUU5oamNUZDFZS1o0bjVzNllCOU9xaVNoME5hbUI4YnJKSFh1dUFpbVppUkNUX201TEE?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XVDhYSERRbTlkSU43YUF0LWdrb2NjMTlPLVZxRlpPd1ZQcXpGWUVMVU1lc1NBTWNnclBTd1pHQ1h6OE5WUU5oamNUZDFZS1o0bjVzNllCOU9xaVNoME5hbUI4YnJKSFh1dUFpbVppUkNUX201TEE?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XVDhYSERRbTlkSU43YUF0LWdrb2NjMTlPLVZxRlpPd1ZQcXpGWUVMVU1lc1NBTWNnclBTd1pHQ1h6OE5WUU5oamNUZDFZS1o0bjVzNllCOU9xaVNoME5hbUI4YnJKSFh1dUFpbVppUkNUX201TEE?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Recruitment for the post of Junior Residents for January 2027 Session for AIIMS, New Delhi aiims"
-  },
-  {
-    "id": "auto-16397fd4",
-    "slug": "total-vacancy-norcet-10-v3-xlsx-aiims-16397fd4",
-    "title": "Total Vacancy NORCET-10 v3 -.xlsx - aiims",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-17",
-    "last_date": "2026-12-31",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQN3RIdlZHbzZnSHVMYnhoYmxpcGhLMFF4RkwwemRYZEJSVmkzOUhOQVlkUGpaYnJLeFNpXzYyRkFienZCREkxUTM5M1VUTkJjQWN4VDkxdEt4ZVMwNk54bGdHeWNGTEgtdWR5UjU1Y2VleU5vMDliRmRpcWU0U0FmVGZDRFpKbTg0YklNbzJqX1dlX2M1YllNRkxkQ3FncW5CUFhCWmxpMDN3a3FZbUtPQl94bjZhZHphXzY4c1FjT1hMRDdqbURpeWl3WWpfUWNSWEhUMENHeTR5eUplaEswdEplbEtEQkdiUEFyVWNvWDFSU0M1b2g5dDBfZEFmd3R6U0ZraUZJYmwtTEVHcDg5VnZzOTBXWTl2dnVFdmUta2VJMGxYN1pSalRON3c2V3FQcVdGMHJPNkMzcXpzMUNDTVlvZ0RqNFh1VG5WSFhKYi0yejlPOGhUbHJhc2NvNlIxWkxYZkM2ellZeWlYenk3MzZnd3Y3U3hhbklrQV9uUlhqTXpubDVKNkFTUXBCUGl6d0tFSU1SU0RYN2djNXlTU25fXzh1QUVOVUJ3R3hkOWZnSVJnRlhERXU1NVVPOGE3OWl0VVV3cVRnQ24xLVRMajZLeGUwNEd4dG5lbThjc1JqeTRad3pBdlFqLVNPakNfNXdmTXJNNnRnWUc1WXdjWGxnVG5fajBLXzZob2llM0k?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQN3RIdlZHbzZnSHVMYnhoYmxpcGhLMFF4RkwwemRYZEJSVmkzOUhOQVlkUGpaYnJLeFNpXzYyRkFienZCREkxUTM5M1VUTkJjQWN4VDkxdEt4ZVMwNk54bGdHeWNGTEgtdWR5UjU1Y2VleU5vMDliRmRpcWU0U0FmVGZDRFpKbTg0YklNbzJqX1dlX2M1YllNRkxkQ3FncW5CUFhCWmxpMDN3a3FZbUtPQl94bjZhZHphXzY4c1FjT1hMRDdqbURpeWl3WWpfUWNSWEhUMENHeTR5eUplaEswdEplbEtEQkdiUEFyVWNvWDFSU0M1b2g5dDBfZEFmd3R6U0ZraUZJYmwtTEVHcDg5VnZzOTBXWTl2dnVFdmUta2VJMGxYN1pSalRON3c2V3FQcVdGMHJPNkMzcXpzMUNDTVlvZ0RqNFh1VG5WSFhKYi0yejlPOGhUbHJhc2NvNlIxWkxYZkM2ellZeWlYenk3MzZnd3Y3U3hhbklrQV9uUlhqTXpubDVKNkFTUXBCUGl6d0tFSU1SU0RYN2djNXlTU25fXzh1QUVOVUJ3R3hkOWZnSVJnRlhERXU1NVVPOGE3OWl0VVV3cVRnQ24xLVRMajZLeGUwNEd4dG5lbThjc1JqeTRad3pBdlFqLVNPakNfNXdmTXJNNnRnWUc1WXdjWGxnVG5fajBLXzZob2llM0k?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQN3RIdlZHbzZnSHVMYnhoYmxpcGhLMFF4RkwwemRYZEJSVmkzOUhOQVlkUGpaYnJLeFNpXzYyRkFienZCREkxUTM5M1VUTkJjQWN4VDkxdEt4ZVMwNk54bGdHeWNGTEgtdWR5UjU1Y2VleU5vMDliRmRpcWU0U0FmVGZDRFpKbTg0YklNbzJqX1dlX2M1YllNRkxkQ3FncW5CUFhCWmxpMDN3a3FZbUtPQl94bjZhZHphXzY4c1FjT1hMRDdqbURpeWl3WWpfUWNSWEhUMENHeTR5eUplaEswdEplbEtEQkdiUEFyVWNvWDFSU0M1b2g5dDBfZEFmd3R6U0ZraUZJYmwtTEVHcDg5VnZzOTBXWTl2dnVFdmUta2VJMGxYN1pSalRON3c2V3FQcVdGMHJPNkMzcXpzMUNDTVlvZ0RqNFh1VG5WSFhKYi0yejlPOGhUbHJhc2NvNlIxWkxYZkM2ellZeWlYenk3MzZnd3Y3U3hhbklrQV9uUlhqTXpubDVKNkFTUXBCUGl6d0tFSU1SU0RYN2djNXlTU25fXzh1QUVOVUJ3R3hkOWZnSVJnRlhERXU1NVVPOGE3OWl0VVV3cVRnQ24xLVRMajZLeGUwNEd4dG5lbThjc1JqeTRad3pBdlFqLVNPakNfNXdmTXJNNnRnWUc1WXdjWGxnVG5fajBLXzZob2llM0k?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Total Vacancy NORCET-10 v3 -.xlsx aiims"
+    "summary": "RRB Nursing Superintendent Result Date 2026, Direct Link PW",
+    "fingerprint": "rrb:result"
   },
   {
     "id": "auto-838fe82b",
@@ -1552,35 +738,8 @@
       "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "Recruitment for the Post of Project Nurse-II under the NECOL Project, Department of Neonatology Jipmer"
-  },
-  {
-    "id": "auto-5e19bdf7",
-    "slug": "recruitment-for-various-posts-under-the-indo-us-tb-proje-5e19bdf7",
-    "title": "Recruitment for Various Posts under the Indo-US TB Project, Department of Preventive and Social Medicine, JIPMER - Jipmer",
-    "organization": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-17",
-    "last_date": "2026-12-31",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTBNRTJVbF9lU3BET0RhZUFmOEY2bG15QVI1UEYyTXZOcnotcC1aRzJyYktaMjVUOEdZcTNPaWRBUXU5T3RHWlVYaE5tWWtRSXVyQ2NSaHdscDZrV09uMDNFVlRzeWV5WmNXbU9GdEYzX043R2pOLU5HazJFUzhQS3FNOHRuemlLYVRHb3d2SkJhUmJrcFFSUnZyM05KS3BhM05yWUVBQm5IZUF6RHVGYUNyekwzZVdwVDdERw?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTBNRTJVbF9lU3BET0RhZUFmOEY2bG15QVI1UEYyTXZOcnotcC1aRzJyYktaMjVUOEdZcTNPaWRBUXU5T3RHWlVYaE5tWWtRSXVyQ2NSaHdscDZrV09uMDNFVlRzeWV5WmNXbU9GdEYzX043R2pOLU5HazJFUzhQS3FNOHRuemlLYVRHb3d2SkJhUmJrcFFSUnZyM05KS3BhM05yWUVBQm5IZUF6RHVGYUNyekwzZVdwVDdERw?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTBNRTJVbF9lU3BET0RhZUFmOEY2bG15QVI1UEYyTXZOcnotcC1aRzJyYktaMjVUOEdZcTNPaWRBUXU5T3RHWlVYaE5tWWtRSXVyQ2NSaHdscDZrV09uMDNFVlRzeWV5WmNXbU9GdEYzX043R2pOLU5HazJFUzhQS3FNOHRuemlLYVRHb3d2SkJhUmJrcFFSUnZyM05KS3BhM05yWUVBQm5IZUF6RHVGYUNyekwzZVdwVDdERw?oc=5",
-    "source_name": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Recruitment for Various Posts under the Indo-US TB Project, Department of Preventive and Social Medicine, JIPMER Jipmer"
+    "summary": "Recruitment for the Post of Project Nurse-II under the NECOL Project, Department of Neonatology Jipmer",
+    "fingerprint": "generic:recruitment:necol-neonatology-project-under"
   },
   {
     "id": "auto-bbe9b31c",
@@ -1608,63 +767,8 @@
       "Collected automatically from ESIC / RRB / Central Govt Nursing Jobs.",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "KEA ESI Nursing Officer Final List 2026 OUT: Download Pharmacy Officer, KREIS Result PDF Link Jagran Josh"
-  },
-  {
-    "id": "auto-f3f51adb",
-    "slug": "all-india-institute-of-medical-sciences-ansari-nagar-new-f3f51adb",
-    "title": "ALL INDIA INSTITUTE OF MEDICAL SCIENCES ANSARI NAGAR, NEW DELHI - 110029 EXAMINATION SECTION No.F.AIIMS/Exam.Sec./7-10/(B.Sc-M.S - aiims",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-16",
-    "last_date": "2026-12-30",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPdGVLbU53cGxsLTB1UTNJVmJDdXNiMkIwWXlzOFhfRmxGbFJuN181d2lrbDM2RktRSnlLQ21rMDNTWWtWY1VCQUZ2Z3U4UVdpMldTQ0NMRW1LTjE1TEpvMVRQUW5aaHo3cDZoTDZJZldsVjZmcWJuSkMzcDQyMlptRzF6TkVMV05QbllKUjRjbThua29aa2hWb2F5SEJ0QWpCZ1NyektMVVFVd3VXSUNEcDBhckxkQlFGVkhwbWR1Y2k4d0ZSZVlwbGljRllnWVBQOV8zb2haRFdnVmJ1d09oWU9iZ1lYaFVYU3FvN2pZbmI4ZDNuY3VVZkZCS2pmTm95di1MMmVrQmtYMFM0ZWktbUhSNzZscUt0MHNrTjlFbDkwTmhKN3EwcFZZUVpMbXg5cjBwM3o0MDdFaW5KWnE1anYxbnBmYndoNG1rbm9yRGtzWFZiYko3bVJMRkVENG1rY3piN2kwTWtBVkVfUDcwb09na05QcmpsMnlESl9peXZxQmlsVTdKUGxfcUVpX0d2emZVYV81VGdqR1l5Z25lVkFMYVdfVEdPRXNua0ZmeGxEN3hWeG9YbnVNQ1doNXlhQlJpYVNxV1hvQzhfNmNGQnZpb3RPMERpcmVtb25FYkpRb3Iwd2s3LURCdU9lTWFLNW1ubVVoRE5PR1pYSkgwZlFqbWJKS01MM01EWUFLZHI?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPdGVLbU53cGxsLTB1UTNJVmJDdXNiMkIwWXlzOFhfRmxGbFJuN181d2lrbDM2RktRSnlLQ21rMDNTWWtWY1VCQUZ2Z3U4UVdpMldTQ0NMRW1LTjE1TEpvMVRQUW5aaHo3cDZoTDZJZldsVjZmcWJuSkMzcDQyMlptRzF6TkVMV05QbllKUjRjbThua29aa2hWb2F5SEJ0QWpCZ1NyektMVVFVd3VXSUNEcDBhckxkQlFGVkhwbWR1Y2k4d0ZSZVlwbGljRllnWVBQOV8zb2haRFdnVmJ1d09oWU9iZ1lYaFVYU3FvN2pZbmI4ZDNuY3VVZkZCS2pmTm95di1MMmVrQmtYMFM0ZWktbUhSNzZscUt0MHNrTjlFbDkwTmhKN3EwcFZZUVpMbXg5cjBwM3o0MDdFaW5KWnE1anYxbnBmYndoNG1rbm9yRGtzWFZiYko3bVJMRkVENG1rY3piN2kwTWtBVkVfUDcwb09na05QcmpsMnlESl9peXZxQmlsVTdKUGxfcUVpX0d2emZVYV81VGdqR1l5Z25lVkFMYVdfVEdPRXNua0ZmeGxEN3hWeG9YbnVNQ1doNXlhQlJpYVNxV1hvQzhfNmNGQnZpb3RPMERpcmVtb25FYkpRb3Iwd2s3LURCdU9lTWFLNW1ubVVoRE5PR1pYSkgwZlFqbWJKS01MM01EWUFLZHI?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxPdGVLbU53cGxsLTB1UTNJVmJDdXNiMkIwWXlzOFhfRmxGbFJuN181d2lrbDM2RktRSnlLQ21rMDNTWWtWY1VCQUZ2Z3U4UVdpMldTQ0NMRW1LTjE1TEpvMVRQUW5aaHo3cDZoTDZJZldsVjZmcWJuSkMzcDQyMlptRzF6TkVMV05QbllKUjRjbThua29aa2hWb2F5SEJ0QWpCZ1NyektMVVFVd3VXSUNEcDBhckxkQlFGVkhwbWR1Y2k4d0ZSZVlwbGljRllnWVBQOV8zb2haRFdnVmJ1d09oWU9iZ1lYaFVYU3FvN2pZbmI4ZDNuY3VVZkZCS2pmTm95di1MMmVrQmtYMFM0ZWktbUhSNzZscUt0MHNrTjlFbDkwTmhKN3EwcFZZUVpMbXg5cjBwM3o0MDdFaW5KWnE1anYxbnBmYndoNG1rbm9yRGtzWFZiYko3bVJMRkVENG1rY3piN2kwTWtBVkVfUDcwb09na05QcmpsMnlESl9peXZxQmlsVTdKUGxfcUVpX0d2emZVYV81VGdqR1l5Z25lVkFMYVdfVEdPRXNua0ZmeGxEN3hWeG9YbnVNQ1doNXlhQlJpYVNxV1hvQzhfNmNGQnZpb3RPMERpcmVtb25FYkpRb3Iwd2s3LURCdU9lTWFLNW1ubVVoRE5PR1pYSkgwZlFqbWJKS01MM01EWUFLZHI?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "ALL INDIA INSTITUTE OF MEDICAL SCIENCES ANSARI NAGAR, NEW DELHI - 110029 EXAMINATION SECTION No.F.AIIMS/Exam.Sec./7-10/(B.Sc-M.S aiims"
-  },
-  {
-    "id": "auto-3f38843e",
-    "slug": "pgimer-chandigarh-recruitment-2026-out-for-group-b-and-c-3f38843e",
-    "title": "PGIMER Chandigarh Recruitment 2026 Out for Group B and C Posts, Apply Online Starts - Adda247",
-    "organization": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-15",
-    "last_date": "2026-12-29",
-    "status": "Open",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZExfT2NYNldjYkkzWW8tUml0amFEQ3lWdHhlX0pFOEF2aFpMN3lkOGh4eWVyejI1VDl2WWVlcVA0WmloblpHSkdQVUNtcXdIcEV3MnBfWGlwX3dvYW1HdUZIMThrd19teTc5WjhqMTJqTHpNSFhpU0NnbHQyVFFLZ196bkJaWnBSZ2dNOFlfVQ?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZExfT2NYNldjYkkzWW8tUml0amFEQ3lWdHhlX0pFOEF2aFpMN3lkOGh4eWVyejI1VDl2WWVlcVA0WmloblpHSkdQVUNtcXdIcEV3MnBfWGlwX3dvYW1HdUZIMThrd19teTc5WjhqMTJqTHpNSFhpU0NnbHQyVFFLZ196bkJaWnBSZ2dNOFlfVQ?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZExfT2NYNldjYkkzWW8tUml0amFEQ3lWdHhlX0pFOEF2aFpMN3lkOGh4eWVyejI1VDl2WWVlcVA0WmloblpHSkdQVUNtcXdIcEV3MnBfWGlwX3dvYW1HdUZIMThrd19teTc5WjhqMTJqTHpNSFhpU0NnbHQyVFFLZ196bkJaWnBSZ2dNOFlfVQ?oc=5",
-    "source_name": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from AIIMS / PGIMER / JIPMER / NIMHANS Nursing.",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "PGIMER Chandigarh Recruitment 2026 Out for Group B and C Posts, Apply Online Starts Adda247"
+    "summary": "KEA ESI Nursing Officer Final List 2026 OUT: Download Pharmacy Officer, KREIS Result PDF Link Jagran Josh",
+    "fingerprint": "esic:seat_allotment"
   },
   {
     "id": "auto-513e85db",
@@ -1692,231 +796,8 @@
       "Collected automatically from ESIC / RRB / Central Govt Nursing Jobs.",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "RRB Paramedical Recruitment 2027 - Notification (Soon), Vacancies, Eligibility, Salary, Dates Careers360"
-  },
-  {
-    "id": "auto-e567fe8e",
-    "slug": "aiims-norcet-12-syllabus-2027-complete-list-of-subject-w-e567fe8e",
-    "title": "AIIMS NORCET 12 Syllabus 2027: Complete List of Subject-Wise Prelims and Mains Topics - Careers360",
-    "organization": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-14",
-    "last_date": "2026-12-28",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91VjR0X2doUmp4WFBZOUlUUkE0aFBiM3dqWEgxbTMxZF9ObmlFN1FFZ1BtZ2xtSFoxRHhacFZ6QzNwNG5TX0duNnh0MENfajl0MnZicWxZN1RUNDJOSUdVSnVfU1NOSXFhYzFMbUtFM3VLMTAwaUxsSlh3?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91VjR0X2doUmp4WFBZOUlUUkE0aFBiM3dqWEgxbTMxZF9ObmlFN1FFZ1BtZ2xtSFoxRHhacFZ6QzNwNG5TX0duNnh0MENfajl0MnZicWxZN1RUNDJOSUdVSnVfU1NOSXFhYzFMbUtFM3VLMTAwaUxsSlh3?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91VjR0X2doUmp4WFBZOUlUUkE0aFBiM3dqWEgxbTMxZF9ObmlFN1FFZ1BtZ2xtSFoxRHhacFZ6QzNwNG5TX0duNnh0MENfajl0MnZicWxZN1RUNDJOSUdVSnVfU1NOSXFhYzFMbUtFM3VLMTAwaUxsSlh3?oc=5",
-    "source_name": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from AIIMS / PGIMER / JIPMER / NIMHANS Nursing.",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "AIIMS NORCET 12 Syllabus 2027: Complete List of Subject-Wise Prelims and Mains Topics Careers360"
-  },
-  {
-    "id": "auto-74c97174",
-    "slug": "rrb-ntpc-ug-application-status-2026-out-check-accepted-a-74c97174",
-    "title": "RRB NTPC UG Application Status 2026 Out, Check Accepted and Rejected Form Status at rrbapply.gov.in - Adda247",
-    "organization": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-14",
-    "last_date": "2026-12-28",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFEwNl9IaE5BZmpmNnJnQ1QxMWZYRWxQSkM3T1NSTjFmRTFmMzFUQTVTdW5fRlBPZDI5ZW5ZSlUwTFptWWtzdExpVU9rRVpKaTVRUnYtMWQ0aGppRzk2U0RfZ2pKUE9rMUVLbEtINE4tLTV5QkZBby1JOUxwOWhqb3kwU0RmeE5ZbVR3YnotSHQ?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFEwNl9IaE5BZmpmNnJnQ1QxMWZYRWxQSkM3T1NSTjFmRTFmMzFUQTVTdW5fRlBPZDI5ZW5ZSlUwTFptWWtzdExpVU9rRVpKaTVRUnYtMWQ0aGppRzk2U0RfZ2pKUE9rMUVLbEtINE4tLTV5QkZBby1JOUxwOWhqb3kwU0RmeE5ZbVR3YnotSHQ?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSFEwNl9IaE5BZmpmNnJnQ1QxMWZYRWxQSkM3T1NSTjFmRTFmMzFUQTVTdW5fRlBPZDI5ZW5ZSlUwTFptWWtzdExpVU9rRVpKaTVRUnYtMWQ0aGppRzk2U0RfZ2pKUE9rMUVLbEtINE4tLTV5QkZBby1JOUxwOWhqb3kwU0RmeE5ZbVR3YnotSHQ?oc=5",
-    "source_name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "RRB NTPC UG Application Status 2026 Out, Check Accepted and Rejected Form Status at rrbapply.gov.in Adda247"
-  },
-  {
-    "id": "auto-03e39232",
-    "slug": "all-india-institute-of-medical-sciences-new-delhi-examin-03e39232",
-    "title": "ALL INDIA INSTITUTE OF MEDICAL SCIENCES, NEW DELHI EXAMINATION SECTION NORCET-11 Frequently Asked Questions (FAQ) - aiims",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-13",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQUjc2MERzclFLbXhPbXJaWnp5bE9YOGRBNEhNR1lXcjdBWnhjVFNkd29Ba1NSdkJCeWZzYzdkQVMwS1JWS0hXOWt4UXlNd1VSU3hMTUxNZDJYX1NWajlYTkpEemVEN0JfdTNkTXBoNDZfand6b2czT2pLcFFLUVJIVGFUZ1VRTzMtNUxZTzlfbnVzX2hhYl8wNDFGYWtnV2RlSWRIWVhKWkVxNmRVaVloNzFYZFhpLTFNa1BKTm9HZDdTbkVwS2dieVlsM09EZEJTOUtFb0tWdGF6Nk5CaTNmRlZXZjJtbzl1b2twOEtSMDQ0SzJKTktRcjFyVTVZY3NFeXlQOGxzMTdCQWx6N3ZHNEQ2ZHc4Z1k2ZkRualJ3c2hGT25vck9WMlpBMl9WVWItYmU4N2VtREk1eTlPd016aFBYcDlGcm5GSzEwdFRyaThIc2JpUnZtcnlqMkZoc2Z4aHZxLXR1cmZGbWkzcU5CNm9Iem1pWHNBRi0xa2FMclZVZE1wdUUzWGZnY2dnazJOYldyRmdvaW5yUGZ6ejdtUWlXMHFjck0yQ0N6UzNPYmJ0N2UwbHhlVjgwcFRkTTRMVUpsWGhETkx1RmpZYk9lWnFPRVZvZmlROGdoZV9hTjFyX3dWYi1FUzR1Sy1MSWU4ZGdmZHdsaUdyLTAwU0RnU0JHdWNXQm9mNWFlOGwwWV8?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQUjc2MERzclFLbXhPbXJaWnp5bE9YOGRBNEhNR1lXcjdBWnhjVFNkd29Ba1NSdkJCeWZzYzdkQVMwS1JWS0hXOWt4UXlNd1VSU3hMTUxNZDJYX1NWajlYTkpEemVEN0JfdTNkTXBoNDZfand6b2czT2pLcFFLUVJIVGFUZ1VRTzMtNUxZTzlfbnVzX2hhYl8wNDFGYWtnV2RlSWRIWVhKWkVxNmRVaVloNzFYZFhpLTFNa1BKTm9HZDdTbkVwS2dieVlsM09EZEJTOUtFb0tWdGF6Nk5CaTNmRlZXZjJtbzl1b2twOEtSMDQ0SzJKTktRcjFyVTVZY3NFeXlQOGxzMTdCQWx6N3ZHNEQ2ZHc4Z1k2ZkRualJ3c2hGT25vck9WMlpBMl9WVWItYmU4N2VtREk1eTlPd016aFBYcDlGcm5GSzEwdFRyaThIc2JpUnZtcnlqMkZoc2Z4aHZxLXR1cmZGbWkzcU5CNm9Iem1pWHNBRi0xa2FMclZVZE1wdUUzWGZnY2dnazJOYldyRmdvaW5yUGZ6ejdtUWlXMHFjck0yQ0N6UzNPYmJ0N2UwbHhlVjgwcFRkTTRMVUpsWGhETkx1RmpZYk9lWnFPRVZvZmlROGdoZV9hTjFyX3dWYi1FUzR1Sy1MSWU4ZGdmZHdsaUdyLTAwU0RnU0JHdWNXQm9mNWFlOGwwWV8?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxQUjc2MERzclFLbXhPbXJaWnp5bE9YOGRBNEhNR1lXcjdBWnhjVFNkd29Ba1NSdkJCeWZzYzdkQVMwS1JWS0hXOWt4UXlNd1VSU3hMTUxNZDJYX1NWajlYTkpEemVEN0JfdTNkTXBoNDZfand6b2czT2pLcFFLUVJIVGFUZ1VRTzMtNUxZTzlfbnVzX2hhYl8wNDFGYWtnV2RlSWRIWVhKWkVxNmRVaVloNzFYZFhpLTFNa1BKTm9HZDdTbkVwS2dieVlsM09EZEJTOUtFb0tWdGF6Nk5CaTNmRlZXZjJtbzl1b2twOEtSMDQ0SzJKTktRcjFyVTVZY3NFeXlQOGxzMTdCQWx6N3ZHNEQ2ZHc4Z1k2ZkRualJ3c2hGT25vck9WMlpBMl9WVWItYmU4N2VtREk1eTlPd016aFBYcDlGcm5GSzEwdFRyaThIc2JpUnZtcnlqMkZoc2Z4aHZxLXR1cmZGbWkzcU5CNm9Iem1pWHNBRi0xa2FMclZVZE1wdUUzWGZnY2dnazJOYldyRmdvaW5yUGZ6ejdtUWlXMHFjck0yQ0N6UzNPYmJ0N2UwbHhlVjgwcFRkTTRMVUpsWGhETkx1RmpZYk9lWnFPRVZvZmlROGdoZV9hTjFyX3dWYi1FUzR1Sy1MSWU4ZGdmZHdsaUdyLTAwU0RnU0JHdWNXQm9mNWFlOGwwWV8?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "ALL INDIA INSTITUTE OF MEDICAL SCIENCES, NEW DELHI EXAMINATION SECTION NORCET-11 Frequently Asked Questions (FAQ) aiims"
-  },
-  {
-    "id": "auto-7559c40f",
-    "slug": "recruitments-esic-hospital-bikaner-7559c40f",
-    "title": "Recruitments - ESIC Hospital, Bikaner",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-13",
-    "last_date": "2026-12-28",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM1prVmxzSUl2R3lCNXg0UnFuZmk3UkxOS0NjbVJUS0hFTW14dEhTc2NfZ19hcFRXd2dxbTlfRnFzVU9HanlhZVN1Rzd4blpxdjJuemZCdGdaY2FCSTlEc2hDcEtybmw5RHdmcW4yT0FvYzJaYmlicXM1S2JROEVOSA?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM1prVmxzSUl2R3lCNXg0UnFuZmk3UkxOS0NjbVJUS0hFTW14dEhTc2NfZ19hcFRXd2dxbTlfRnFzVU9HanlhZVN1Rzd4blpxdjJuemZCdGdaY2FCSTlEc2hDcEtybmw5RHdmcW4yT0FvYzJaYmlicXM1S2JROEVOSA?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM1prVmxzSUl2R3lCNXg0UnFuZmk3UkxOS0NjbVJUS0hFTW14dEhTc2NfZ19hcFRXd2dxbTlfRnFzVU9HanlhZVN1Rzd4blpxdjJuemZCdGdaY2FCSTlEc2hDcEtybmw5RHdmcW4yT0FvYzJaYmlicXM1S2JROEVOSA?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Recruitments ESIC Hospital, Bikaner"
-  },
-  {
-    "id": "auto-6d8b5bdd",
-    "slug": "no-icmr-r-pcell-ldce-assistant-2025-recruitment-promotio-6d8b5bdd",
-    "title": "No. ICMR/R&PCell/LDCE/Assistant/2025 Recruitment & Promotion Cell INDIAN COUNCIL OF MEDICAL RESEARCH V. Ramalingaswami B - aiims",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-13",
-    "last_date": "2026-12-28",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxOaU1wc00wOWpmdUliQ092ZjM2WktmN2tVS0U4VVNSU3dGWjhRT0c2MUg5NGdNbXJxR2dWMU1acFZHSVBLZEpRZXVDYndzR0pZM2c3YmloMUhNd0NJNDhPdUJjWGpkRkJlbGJXRXZzU0hyX1lxcFBJZURTZWh6SHpDc1Vtd3BqSFF0NHdaQVF0VjhRYUNJUFByS1g2UmRPWUZFMlR6LURhNzI2TWJRVnczc29ibjFuVncwbVBxUG5PME1DRkVWc2dtZ29qNDR6bmEwMGEwbjFhUjJ1aVpFUjdlYXJwbzlkQ0Y3OGJ0QnE5VFBITG5lbTBCQWhqd0NwcXUwZlVBdWcxdW10VllFYWczcjRjc040dWF0R1RhNnJ5UVk4Um5Ycmh4U3BsTDZGSHJmSVJwT25ON2pBUlhwS2FHb0pZeXNKNG5XUXRqeFJlWUd6WFV3ZzUxbENqSFlibGpNOVUycjNhbVhqMjFENFZNdXllc2JocVhscGJrUlh2REl1OHVHeG1ZNExuVDk3dFRLSjN3d3AydDhrQncxd3huZmlBU2hMUGJVa3Y3OHRpMHBvQnBfVDNvRGVUdDZJNWZGQ2stZVBzb3RTLUtjWnFBb1YzcmkzblRPdDBZZlYzRHhhaEw2cS13SGFvZkRackdMZ1cyQW1zSHFJQ2trdjhoemh0VVNLbnZsM0VFSjdQckY?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxOaU1wc00wOWpmdUliQ092ZjM2WktmN2tVS0U4VVNSU3dGWjhRT0c2MUg5NGdNbXJxR2dWMU1acFZHSVBLZEpRZXVDYndzR0pZM2c3YmloMUhNd0NJNDhPdUJjWGpkRkJlbGJXRXZzU0hyX1lxcFBJZURTZWh6SHpDc1Vtd3BqSFF0NHdaQVF0VjhRYUNJUFByS1g2UmRPWUZFMlR6LURhNzI2TWJRVnczc29ibjFuVncwbVBxUG5PME1DRkVWc2dtZ29qNDR6bmEwMGEwbjFhUjJ1aVpFUjdlYXJwbzlkQ0Y3OGJ0QnE5VFBITG5lbTBCQWhqd0NwcXUwZlVBdWcxdW10VllFYWczcjRjc040dWF0R1RhNnJ5UVk4Um5Ycmh4U3BsTDZGSHJmSVJwT25ON2pBUlhwS2FHb0pZeXNKNG5XUXRqeFJlWUd6WFV3ZzUxbENqSFlibGpNOVUycjNhbVhqMjFENFZNdXllc2JocVhscGJrUlh2REl1OHVHeG1ZNExuVDk3dFRLSjN3d3AydDhrQncxd3huZmlBU2hMUGJVa3Y3OHRpMHBvQnBfVDNvRGVUdDZJNWZGQ2stZVBzb3RTLUtjWnFBb1YzcmkzblRPdDBZZlYzRHhhaEw2cS13SGFvZkRackdMZ1cyQW1zSHFJQ2trdjhoemh0VVNLbnZsM0VFSjdQckY?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMikARBVV95cUxOaU1wc00wOWpmdUliQ092ZjM2WktmN2tVS0U4VVNSU3dGWjhRT0c2MUg5NGdNbXJxR2dWMU1acFZHSVBLZEpRZXVDYndzR0pZM2c3YmloMUhNd0NJNDhPdUJjWGpkRkJlbGJXRXZzU0hyX1lxcFBJZURTZWh6SHpDc1Vtd3BqSFF0NHdaQVF0VjhRYUNJUFByS1g2UmRPWUZFMlR6LURhNzI2TWJRVnczc29ibjFuVncwbVBxUG5PME1DRkVWc2dtZ29qNDR6bmEwMGEwbjFhUjJ1aVpFUjdlYXJwbzlkQ0Y3OGJ0QnE5VFBITG5lbTBCQWhqd0NwcXUwZlVBdWcxdW10VllFYWczcjRjc040dWF0R1RhNnJ5UVk4Um5Ycmh4U3BsTDZGSHJmSVJwT25ON2pBUlhwS2FHb0pZeXNKNG5XUXRqeFJlWUd6WFV3ZzUxbENqSFlibGpNOVUycjNhbVhqMjFENFZNdXllc2JocVhscGJrUlh2REl1OHVHeG1ZNExuVDk3dFRLSjN3d3AydDhrQncxd3huZmlBU2hMUGJVa3Y3OHRpMHBvQnBfVDNvRGVUdDZJNWZGQ2stZVBzb3RTLUtjWnFBb1YzcmkzblRPdDBZZlYzRHhhaEw2cS13SGFvZkRackdMZ1cyQW1zSHFJQ2trdjhoemh0VVNLbnZsM0VFSjdQckY?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "No. ICMR/R&PCell/LDCE/Assistant/2025 Recruitment & Promotion Cell INDIAN COUNCIL OF MEDICAL RESEARCH V. Ramalingaswami B aiims"
-  },
-  {
-    "id": "auto-e97f9c65",
-    "slug": "date-12-12-26-recruitment-notification-applications-invi-e97f9c65",
-    "title": "Date:12.12.26 RECRUITMENT NOTIFICATION Applications Invited for Project Research Scientist (Non-Medical) and Project Technical - ESIC Medica",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-12",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQUVJFUDZBeEFxUW9HVmtpMnB5TkpUcGF0NUNiU2thSS1SOXByVjlqWUg5clZTWm1wVkJIdTNVVmYxNFZXZC14djltMlF5bWZhR01qZDNDaHFyYURTY3BKbmYyYW04b2VPSGoxNG5jMnZqWG9ObG5wQXQ2VE8zcmNZTjNTeEpQVERBeXhiVlNxbGY1RHo5YTFibDluMHRLUllwY1FseGZFRnNDd2FwTGFoT2w2YjBkWnVpTk55ZVFJd29aU2JrWjlUVDdNLWJOa0YwUXE2enFaXzBBQWFuOWpXOWplTUlSWHgzYWtoMEN2eXhwRlRjaXZyU0hqRFc0MmJqQnRTMkstLVdVVGk0QWZKMW96NHlRc1V2LWdtdnRHUUJDeVhmaUdOTnhFR3doYnUxdXVNaGx4TE5SRzlFY1NaWWdB?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQUVJFUDZBeEFxUW9HVmtpMnB5TkpUcGF0NUNiU2thSS1SOXByVjlqWUg5clZTWm1wVkJIdTNVVmYxNFZXZC14djltMlF5bWZhR01qZDNDaHFyYURTY3BKbmYyYW04b2VPSGoxNG5jMnZqWG9ObG5wQXQ2VE8zcmNZTjNTeEpQVERBeXhiVlNxbGY1RHo5YTFibDluMHRLUllwY1FseGZFRnNDd2FwTGFoT2w2YjBkWnVpTk55ZVFJd29aU2JrWjlUVDdNLWJOa0YwUXE2enFaXzBBQWFuOWpXOWplTUlSWHgzYWtoMEN2eXhwRlRjaXZyU0hqRFc0MmJqQnRTMkstLVdVVGk0QWZKMW96NHlRc1V2LWdtdnRHUUJDeVhmaUdOTnhFR3doYnUxdXVNaGx4TE5SRzlFY1NaWWdB?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQUVJFUDZBeEFxUW9HVmtpMnB5TkpUcGF0NUNiU2thSS1SOXByVjlqWUg5clZTWm1wVkJIdTNVVmYxNFZXZC14djltMlF5bWZhR01qZDNDaHFyYURTY3BKbmYyYW04b2VPSGoxNG5jMnZqWG9ObG5wQXQ2VE8zcmNZTjNTeEpQVERBeXhiVlNxbGY1RHo5YTFibDluMHRLUllwY1FseGZFRnNDd2FwTGFoT2w2YjBkWnVpTk55ZVFJd29aU2JrWjlUVDdNLWJOa0YwUXE2enFaXzBBQWFuOWpXOWplTUlSWHgzYWtoMEN2eXhwRlRjaXZyU0hqRFc0MmJqQnRTMkstLVdVVGk0QWZKMW96NHlRc1V2LWdtdnRHUUJDeVhmaUdOTnhFR3doYnUxdXVNaGx4TE5SRzlFY1NaWWdB?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Date:12.12.26 RECRUITMENT NOTIFICATION Applications Invited for Project Research Scientist (Non-Medical) and Project Technical ESIC Medical College Alwar"
-  },
-  {
-    "id": "auto-44b52a60",
-    "slug": "aiims-norcet-12-2027-vacancy-posts-offered-total-vacanci-44b52a60",
-    "title": "AIIMS NORCET 12 2027 Vacancy: Posts Offered, Total Vacancies, Institutes - Careers360",
-    "organization": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-11",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjbUh4ZTc2NTFVTDZZVU5NQ1daQXIxYlZ2a242Ymc0UDFvRVp1eEJvVFRGeVM4UVFoWEVRSXlRZ1pCR1pScVk2MW00dy1vMlJIVHZoTzk4VkNJb3Bady1DN1pUMHZRX3hLdHh4Y2VLUk1YX0NLZ3lQQg?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjbUh4ZTc2NTFVTDZZVU5NQ1daQXIxYlZ2a242Ymc0UDFvRVp1eEJvVFRGeVM4UVFoWEVRSXlRZ1pCR1pScVk2MW00dy1vMlJIVHZoTzk4VkNJb3Bady1DN1pUMHZRX3hLdHh4Y2VLUk1YX0NLZ3lQQg?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBjbUh4ZTc2NTFVTDZZVU5NQ1daQXIxYlZ2a242Ymc0UDFvRVp1eEJvVFRGeVM4UVFoWEVRSXlRZ1pCR1pScVk2MW00dy1vMlJIVHZoTzk4VkNJb3Bady1DN1pUMHZRX3hLdHh4Y2VLUk1YX0NLZ3lQQg?oc=5",
-    "source_name": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from AIIMS / PGIMER / JIPMER / NIMHANS Nursing.",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "AIIMS NORCET 12 2027 Vacancy: Posts Offered, Total Vacancies, Institutes Careers360"
-  },
-  {
-    "id": "auto-ee664c05",
-    "slug": "aiims-norcet-12-exam-date-2027-out-prelims-and-mains-exa-ee664c05",
-    "title": "AIIMS NORCET 12 Exam Date 2027 OUT: Prelims and Mains Exam Dates Announced at aiimsexams.ac.in - Careers360",
-    "organization": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-11",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pb1h3S043U1Z2NGFGQ0tuTjhvZTFCdE9GMXp5d1NDOUFIV0tpekpfZVZUN3d2aUIzZ2RmanNoaEt1RlFLYjJhRzQ2VlAwT3p4dk0wY1Nha3hSRF9ZRGRGM19MdHNNaEtlQVhGRnFyaVQyWW4wMzBNT1VMcw?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pb1h3S043U1Z2NGFGQ0tuTjhvZTFCdE9GMXp5d1NDOUFIV0tpekpfZVZUN3d2aUIzZ2RmanNoaEt1RlFLYjJhRzQ2VlAwT3p4dk0wY1Nha3hSRF9ZRGRGM19MdHNNaEtlQVhGRnFyaVQyWW4wMzBNT1VMcw?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5pb1h3S043U1Z2NGFGQ0tuTjhvZTFCdE9GMXp5d1NDOUFIV0tpekpfZVZUN3d2aUIzZ2RmanNoaEt1RlFLYjJhRzQ2VlAwT3p4dk0wY1Nha3hSRF9ZRGRGM19MdHNNaEtlQVhGRnFyaVQyWW4wMzBNT1VMcw?oc=5",
-    "source_name": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from AIIMS / PGIMER / JIPMER / NIMHANS Nursing.",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "AIIMS NORCET 12 Exam Date 2027 OUT: Prelims and Mains Exam Dates Announced at aiimsexams.ac.in Careers360"
+    "summary": "RRB Paramedical Recruitment 2027 - Notification (Soon), Vacancies, Eligibility, Salary, Dates Careers360",
+    "fingerprint": "rrb:recruitment"
   },
   {
     "id": "auto-8875e7a3",
@@ -1944,118 +825,8 @@
       "Collected automatically from ESIC / RRB / Central Govt Nursing Jobs.",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "RRB Nursing Superintendent Answer Key 2026 Out, Download Official Response Sheet PDF Career Power"
-  },
-  {
-    "id": "auto-7a7dcfec",
-    "slug": "rrb-nursing-superintendent-answer-key-2026-out-at-rrb-in-7a7dcfec",
-    "title": "RRB Nursing Superintendent Answer Key 2026 Out at rrb.indianrailways.gov.in, Download (CEN 05/2026) PDF - Adda247",
-    "organization": "ESIC / RRB / Central Govt Nursing Jobs",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-09",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjNuemxjaEZweWM2ejdLdzMtbmhQNGQ5UXJxM3Q4T0lFdVlHNHk3SWx4WjBCSll4Q2h1RkpET1VYd3NBZnNYcDhDbzFVOVhxNk5HS0hSMEV1Um9KSV81MWt3WjhRX0EyNDFjNnhsRDhWVFNqb1dTQkoyem9ZMWozVHU5WmktaVpiX0UzaExn?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjNuemxjaEZweWM2ejdLdzMtbmhQNGQ5UXJxM3Q4T0lFdVlHNHk3SWx4WjBCSll4Q2h1RkpET1VYd3NBZnNYcDhDbzFVOVhxNk5HS0hSMEV1Um9KSV81MWt3WjhRX0EyNDFjNnhsRDhWVFNqb1dTQkoyem9ZMWozVHU5WmktaVpiX0UzaExn?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjNuemxjaEZweWM2ejdLdzMtbmhQNGQ5UXJxM3Q4T0lFdVlHNHk3SWx4WjBCSll4Q2h1RkpET1VYd3NBZnNYcDhDbzFVOVhxNk5HS0hSMEV1Um9KSV81MWt3WjhRX0EyNDFjNnhsRDhWVFNqb1dTQkoyem9ZMWozVHU5WmktaVpiX0UzaExn?oc=5",
-    "source_name": "ESIC / RRB / Central Govt Nursing Jobs",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from ESIC / RRB / Central Govt Nursing Jobs.",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "RRB Nursing Superintendent Answer Key 2026 Out at rrb.indianrailways.gov.in, Download (CEN 05/2026) PDF Adda247"
-  },
-  {
-    "id": "auto-198bae86",
-    "slug": "rrb-paramedical-answer-key-2026-out-at-rrb-indianrailway-198bae86",
-    "title": "RRB Paramedical Answer Key 2026 Out at rrb.indianrailway.gov.in, Download (CEN 05/2026) Official Key PDF - Adda247",
-    "organization": "ESIC / RRB / Central Govt Nursing Jobs",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-09",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iMktBMDI5ajdRb0dzbGZOTWNCeVBwV2hGdlFEWjE1cHF3d3NDeHBhZ19DbEFtZm5BM0NjY0pPVmtWZTJ0Q1ExR2l3N085VDFCWEd6RENvZ0ZfZzU1MVVhOGxiX2hXXy1ocTRfeGEteDc3TnN0TFk0T3Bn?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iMktBMDI5ajdRb0dzbGZOTWNCeVBwV2hGdlFEWjE1cHF3d3NDeHBhZ19DbEFtZm5BM0NjY0pPVmtWZTJ0Q1ExR2l3N085VDFCWEd6RENvZ0ZfZzU1MVVhOGxiX2hXXy1ocTRfeGEteDc3TnN0TFk0T3Bn?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iMktBMDI5ajdRb0dzbGZOTWNCeVBwV2hGdlFEWjE1cHF3d3NDeHBhZ19DbEFtZm5BM0NjY0pPVmtWZTJ0Q1ExR2l3N085VDFCWEd6RENvZ0ZfZzU1MVVhOGxiX2hXXy1ocTRfeGEteDc3TnN0TFk0T3Bn?oc=5",
-    "source_name": "ESIC / RRB / Central Govt Nursing Jobs",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from ESIC / RRB / Central Govt Nursing Jobs.",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "RRB Paramedical Answer Key 2026 Out at rrb.indianrailway.gov.in, Download (CEN 05/2026) Official Key PDF Adda247"
-  },
-  {
-    "id": "auto-748f1f95",
-    "slug": "rolling-advertisement-no-10-of-2026-walk-in-interview-fo-748f1f95",
-    "title": "Rolling Advertisement No. 10 of 2026 Walk-in-interview for Recruitment of Teaching Faculty and Senior Residents on contract basis at ESIC Me",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Contractual Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-09",
-    "last_date": "2026-12-28",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPWmNnTG1UdFB2czZhM2MzTXhaZk81M1A0V0F3cmFNM1NGNFhEXy1uRHZHTHVua213aXZKck5wZnV4UnNPOGJPNld6OEk1Q05XSWRMUjBkbjFZSWFvT1FPT3hOcFFvdGt2MlBVeFZrVkJ6RnVwa1NZcDA0S0lUUkMwX1NvaFZNeG40TGFIeFp4M2tjTHYxcEhaYWlVeFZjSnpGMXYyNHV1NEV0U2dEUVg3d1RYRlg5V0dLeFBMaVkwUFgtcl9VMFlGeEdqekZ2Mm5XajlXNGVVQ1piTnE2VXV4TmV3QUNYeW9ZOExIX0pBNzZkUG50aXZYdHBYcFZBc1MxdW90OVFQeXEyNXJVYkh2RVV0ZnhuTzBETmdjQTZWNGx4V3M5eUtYQW1PbFBuRDRC?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPWmNnTG1UdFB2czZhM2MzTXhaZk81M1A0V0F3cmFNM1NGNFhEXy1uRHZHTHVua213aXZKck5wZnV4UnNPOGJPNld6OEk1Q05XSWRMUjBkbjFZSWFvT1FPT3hOcFFvdGt2MlBVeFZrVkJ6RnVwa1NZcDA0S0lUUkMwX1NvaFZNeG40TGFIeFp4M2tjTHYxcEhaYWlVeFZjSnpGMXYyNHV1NEV0U2dEUVg3d1RYRlg5V0dLeFBMaVkwUFgtcl9VMFlGeEdqekZ2Mm5XajlXNGVVQ1piTnE2VXV4TmV3QUNYeW9ZOExIX0pBNzZkUG50aXZYdHBYcFZBc1MxdW90OVFQeXEyNXJVYkh2RVV0ZnhuTzBETmdjQTZWNGx4V3M5eUtYQW1PbFBuRDRC?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPWmNnTG1UdFB2czZhM2MzTXhaZk81M1A0V0F3cmFNM1NGNFhEXy1uRHZHTHVua213aXZKck5wZnV4UnNPOGJPNld6OEk1Q05XSWRMUjBkbjFZSWFvT1FPT3hOcFFvdGt2MlBVeFZrVkJ6RnVwa1NZcDA0S0lUUkMwX1NvaFZNeG40TGFIeFp4M2tjTHYxcEhaYWlVeFZjSnpGMXYyNHV1NEV0U2dEUVg3d1RYRlg5V0dLeFBMaVkwUFgtcl9VMFlGeEdqekZ2Mm5XajlXNGVVQ1piTnE2VXV4TmV3QUNYeW9ZOExIX0pBNzZkUG50aXZYdHBYcFZBc1MxdW90OVFQeXEyNXJVYkh2RVV0ZnhuTzBETmdjQTZWNGx4V3M5eUtYQW1PbFBuRDRC?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Rolling Advertisement No. 10 of 2026 Walk-in-interview for Recruitment of Teaching Faculty and Senior Residents on contract basis at ESIC Medical College & Hospital, Indore (MP) Employees' State Insurance Corporation"
-  },
-  {
-    "id": "auto-ebb9311e",
-    "slug": "gims-staff-nurse-answer-key-2026-released-download-respo-ebb9311e",
-    "title": "GIMS staff nurse answer key 2026 released: Download response sheet PDF at gims.ac.in - India Today",
-    "organization": "Nursing Recruitment News (India)",
-    "category": "Job News",
-    "employment_type": "Contractual / News",
-    "state": "All India",
-    "location": "India",
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-08",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRHAyb0lYa1lodWh5a1MzSDNoMEJYUURiclhCR256VEdKQzl0WlpOQ1JpcVdsbWktQ1pLSHVYa2M5bWtZZUp6N1BQaFdFS2RwZDlNN3pMUVdZdVBkTTROQ0o4RFpLdzZVZ3VZMXVXNnBSYnNBRzB5bFE3bVV3M2ZvWVZCcjBkRFVkNjZIMDZ3cUJGQk1wbEg0S2VleWxyY0gzN3daOFVDVVBoSzYtLXhRTkhYcm80WkVycXQ1Rk5VRVcxd1U0YVA4eE91ZHFTZzA?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRHAyb0lYa1lodWh5a1MzSDNoMEJYUURiclhCR256VEdKQzl0WlpOQ1JpcVdsbWktQ1pLSHVYa2M5bWtZZUp6N1BQaFdFS2RwZDlNN3pMUVdZdVBkTTROQ0o4RFpLdzZVZ3VZMXVXNnBSYnNBRzB5bFE3bVV3M2ZvWVZCcjBkRFVkNjZIMDZ3cUJGQk1wbEg0S2VleWxyY0gzN3daOFVDVVBoSzYtLXhRTkhYcm80WkVycXQ1Rk5VRVcxd1U0YVA4eE91ZHFTZzA?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRHAyb0lYa1lodWh5a1MzSDNoMEJYUURiclhCR256VEdKQzl0WlpOQ1JpcVdsbWktQ1pLSHVYa2M5bWtZZUp6N1BQaFdFS2RwZDlNN3pMUVdZdVBkTTROQ0o4RFpLdzZVZ3VZMXVXNnBSYnNBRzB5bFE3bVV3M2ZvWVZCcjBkRFVkNjZIMDZ3cUJGQk1wbEg0S2VleWxyY0gzN3daOFVDVVBoSzYtLXhRTkhYcm80WkVycXQ1Rk5VRVcxd1U0YVA4eE91ZHFTZzA?oc=5",
-    "source_name": "Nursing Recruitment News (India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Nursing Recruitment News (India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "GIMS staff nurse answer key 2026 released: Download response sheet PDF at gims.ac.in India Today"
+    "summary": "RRB Nursing Superintendent Answer Key 2026 Out, Download Official Response Sheet PDF Career Power",
+    "fingerprint": "rrb:answer_key"
   },
   {
     "id": "auto-1a2420de",
@@ -2083,35 +854,8 @@
       "Collected automatically from ESIC / RRB / Central Govt Nursing Jobs.",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "SKAU Staff Nurse Result 2026 Out at skau.ac.in, Download Merit List PDF Adda247"
-  },
-  {
-    "id": "auto-3f67c959",
-    "slug": "rrb-exam-calendar-2026-out-upcoming-exam-dates-for-alp-n-3f67c959",
-    "title": "RRB Exam Calendar 2026 Out, Upcoming Exam Dates for ALP, NTPC, JE and Others - Adda247",
-    "organization": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-08",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fZjRJeU15elNfa1hsWk13UjZnNUk1LUFUWUdNb3otaWpDMFgwTFRTNXVPeGEtM2stVGZ6Zk5Ed1pRTUpmYW9oNE5FZE9obUNzZHVQeW94bjUxa0ZQUGI2VDdGeXVKdGc?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fZjRJeU15elNfa1hsWk13UjZnNUk1LUFUWUdNb3otaWpDMFgwTFRTNXVPeGEtM2stVGZ6Zk5Ed1pRTUpmYW9oNE5FZE9obUNzZHVQeW94bjUxa0ZQUGI2VDdGeXVKdGc?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fZjRJeU15elNfa1hsWk13UjZnNUk1LUFUWUdNb3otaWpDMFgwTFRTNXVPeGEtM2stVGZ6Zk5Ed1pRTUpmYW9oNE5FZE9obUNzZHVQeW94bjUxa0ZQUGI2VDdGeXVKdGc?oc=5",
-    "source_name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "RRB Exam Calendar 2026 Out, Upcoming Exam Dates for ALP, NTPC, JE and Others Adda247"
+    "summary": "SKAU Staff Nurse Result 2026 Out at skau.ac.in, Download Merit List PDF Adda247",
+    "fingerprint": "skau:seat_allotment"
   },
   {
     "id": "auto-2e88251b",
@@ -2139,7 +883,8 @@
       "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "Verified: Viral Notification Claiming 8,959 Military Nursing Service Vacancies In Indian Army Is Fake News Mobile"
+    "summary": "Verified: Viral Notification Claiming 8,959 Military Nursing Service Vacancies In Indian Army Is Fake News Mobile",
+    "fingerprint": "mns_army:fake_warning"
   },
   {
     "id": "auto-08d80b00",
@@ -2167,7 +912,8 @@
       "Collected automatically from ESIC / RRB / Central Govt Nursing Jobs.",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "OSSSC Nursing Officer Result 2026 On Hold, Check Complete Details Here Adda247"
+    "summary": "OSSSC Nursing Officer Result 2026 On Hold, Check Complete Details Here Adda247",
+    "fingerprint": "generic:result:complete-hold-osssc-result"
   },
   {
     "id": "auto-b9d3b940",
@@ -2194,395 +940,8 @@
       "Collected automatically from Nursing Recruitment News (India).",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "NLC Paramedical Staff Recruitment 2026 Out For 56 Posts, Apply Online Starts Adda247"
-  },
-  {
-    "id": "auto-00aa012f",
-    "slug": "bust-fake-news-with-bangalore-mirror-army-debunks-fake-n-00aa012f",
-    "title": "Bust Fake News With Bangalore Mirror: Army debunks fake notice claiming 8,959 nursing officer vacancies - Bangalore Mirror",
-    "organization": "Nursing Recruitment News (India)",
-    "category": "Job News",
-    "employment_type": "Contractual / News",
-    "state": "All India",
-    "location": "India",
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-05",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTEtZbGt0eVUxVXNBZV91bEdYMnd1X2hObmg5MVcxTkFmaUxCQ1A4UWFwTk9YdHVIQi0wei14Y0Z5STBZU0xsS0pJaUNJMzRpMm5KUXhuWHUzUnNGTWR4TVNsUTgyZ0ZmeWdWcDJ3ZlI5dzlVQmVza256ODdHM0VucGVvQmtwSTBJRjgwMGFvWENaTm1jYkVkTFJCbWxDUzNPWGlHdmxNU29BOUN6Z0UxMHQ5NGpZR0hZZW5QU3RROWVXbW01MnBualpEU0JNZ0tvZktBSGtSczJOUmRLU1hTTzFzT0lta0hDWGI3Uzh5eXRLbFZUSF9Zc2luTGwwNzlDYl8zYXhsN3I4Z051RENKN9IBlgJBVV95cUxNZ3dmRlFjcGJmOWVhVTVIQ1VHSlV0WG9CQjFWTnFDaW0xeWFWeUt0dmRfV1lZclhoSUlHN0pZMW9lVm9jY0JtOTNkTnpOYm5iLW95ZUQ1TU5XX0xCVzg1RWRCcV9hYy14ajhPczUzZ0RiV3hGYjNDZllDeEVnX1pudGRpZkY1d1lQLUN6czkzUUpmWTVjYVU1MmNTbVJFQ1ZjNU1WX2dlblRkXzVHbW5NV2k1NkEzSThhSVZFZEsxeVJsY2M3bXdKaE04bWxOUmJia3N0cXFlNG1FeXd5LTVkQTRjV3R3M1d4a0ZlMW95amkyWmtzUWxfRzhtdHoxUzdSekdzbHpCb3BMeWJxdlJ2ejg4NU1EQQ?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTEtZbGt0eVUxVXNBZV91bEdYMnd1X2hObmg5MVcxTkFmaUxCQ1A4UWFwTk9YdHVIQi0wei14Y0Z5STBZU0xsS0pJaUNJMzRpMm5KUXhuWHUzUnNGTWR4TVNsUTgyZ0ZmeWdWcDJ3ZlI5dzlVQmVza256ODdHM0VucGVvQmtwSTBJRjgwMGFvWENaTm1jYkVkTFJCbWxDUzNPWGlHdmxNU29BOUN6Z0UxMHQ5NGpZR0hZZW5QU3RROWVXbW01MnBualpEU0JNZ0tvZktBSGtSczJOUmRLU1hTTzFzT0lta0hDWGI3Uzh5eXRLbFZUSF9Zc2luTGwwNzlDYl8zYXhsN3I4Z051RENKN9IBlgJBVV95cUxNZ3dmRlFjcGJmOWVhVTVIQ1VHSlV0WG9CQjFWTnFDaW0xeWFWeUt0dmRfV1lZclhoSUlHN0pZMW9lVm9jY0JtOTNkTnpOYm5iLW95ZUQ1TU5XX0xCVzg1RWRCcV9hYy14ajhPczUzZ0RiV3hGYjNDZllDeEVnX1pudGRpZkY1d1lQLUN6czkzUUpmWTVjYVU1MmNTbVJFQ1ZjNU1WX2dlblRkXzVHbW5NV2k1NkEzSThhSVZFZEsxeVJsY2M3bXdKaE04bWxOUmJia3N0cXFlNG1FeXd5LTVkQTRjV3R3M1d4a0ZlMW95amkyWmtzUWxfRzhtdHoxUzdSekdzbHpCb3BMeWJxdlJ2ejg4NU1EQQ?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTEtZbGt0eVUxVXNBZV91bEdYMnd1X2hObmg5MVcxTkFmaUxCQ1A4UWFwTk9YdHVIQi0wei14Y0Z5STBZU0xsS0pJaUNJMzRpMm5KUXhuWHUzUnNGTWR4TVNsUTgyZ0ZmeWdWcDJ3ZlI5dzlVQmVza256ODdHM0VucGVvQmtwSTBJRjgwMGFvWENaTm1jYkVkTFJCbWxDUzNPWGlHdmxNU29BOUN6Z0UxMHQ5NGpZR0hZZW5QU3RROWVXbW01MnBualpEU0JNZ0tvZktBSGtSczJOUmRLU1hTTzFzT0lta0hDWGI3Uzh5eXRLbFZUSF9Zc2luTGwwNzlDYl8zYXhsN3I4Z051RENKN9IBlgJBVV95cUxNZ3dmRlFjcGJmOWVhVTVIQ1VHSlV0WG9CQjFWTnFDaW0xeWFWeUt0dmRfV1lZclhoSUlHN0pZMW9lVm9jY0JtOTNkTnpOYm5iLW95ZUQ1TU5XX0xCVzg1RWRCcV9hYy14ajhPczUzZ0RiV3hGYjNDZllDeEVnX1pudGRpZkY1d1lQLUN6czkzUUpmWTVjYVU1MmNTbVJFQ1ZjNU1WX2dlblRkXzVHbW5NV2k1NkEzSThhSVZFZEsxeVJsY2M3bXdKaE04bWxOUmJia3N0cXFlNG1FeXd5LTVkQTRjV3R3M1d4a0ZlMW95amkyWmtzUWxfRzhtdHoxUzdSekdzbHpCb3BMeWJxdlJ2ejg4NU1EQQ?oc=5",
-    "source_name": "Nursing Recruitment News (India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Nursing Recruitment News (India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Bust Fake News With Bangalore Mirror: Army debunks fake notice claiming 8,959 nursing officer vacancies Bangalore Mirror"
-  },
-  {
-    "id": "auto-34d71974",
-    "slug": "nlc-paramedical-staff-recruitment-2026-notification-out-34d71974",
-    "title": "NLC Paramedical Staff Recruitment 2026 Notification Out for 56 Vacancies - Career Power",
-    "organization": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-05",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lb01BR3JKaXRhZ05XaFN5dFJWZy05THJJc0ZTU3NSYXlZOUN4SVVkQTdjYzBvU0RYOGpjN2Z0VzI2ZEFhb1QwU3RzWG1JSm1FcHhLa3hhSmg0MmVrSWpRcFRUT2dzWlRGMTlJXzVaSWYxMi1UWjZZVk1n?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lb01BR3JKaXRhZ05XaFN5dFJWZy05THJJc0ZTU3NSYXlZOUN4SVVkQTdjYzBvU0RYOGpjN2Z0VzI2ZEFhb1QwU3RzWG1JSm1FcHhLa3hhSmg0MmVrSWpRcFRUT2dzWlRGMTlJXzVaSWYxMi1UWjZZVk1n?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lb01BR3JKaXRhZ05XaFN5dFJWZy05THJJc0ZTU3NSYXlZOUN4SVVkQTdjYzBvU0RYOGpjN2Z0VzI2ZEFhb1QwU3RzWG1JSm1FcHhLa3hhSmg0MmVrSWpRcFRUT2dzWlRGMTlJXzVaSWYxMi1UWjZZVk1n?oc=5",
-    "source_name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "NLC Paramedical Staff Recruitment 2026 Notification Out for 56 Vacancies Career Power"
-  },
-  {
-    "id": "auto-6be1239f",
-    "slug": "nlc-recruitment-2026-notification-released-for-nurse-and-6be1239f",
-    "title": "NLC Recruitment 2026: Notification released for Nurse and Paramedical vacancies at nlcindia.in, apply onl - The Times of India",
-    "organization": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-05",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNZXpzb29UREVxSVE3bkNVLXg3SFQzRVpPSHMtUFZOOF9jZ1pocU82V2ctdlFzenlEZVhCT0VRVjBya3M1T2hlVHRtTnhSXzBFVEFUQU5McjYwYkUxOUdNblN6SFRXYTdnSVl6SVdUYzVhb1AzYUo2bjFLbEd5LUhZcC1RQnAwU2dkWlY4ellWZHN4ZjlRRVA3V19LMTYtMUpLTDlSTjVnVUg4RWhHMHdmNXJwelRSTy1EME5Ga3c2ek03ZFJfTWZ5VFkxTmtyN3drb044MldLTUdHWnVTVThRQ1ZwVld5UEdKcGlhS2x6SmpWU0RRYzNmQThVaUJDMmp5eXV4MWwweXl5VWFHaWIwZU5aeVg0Y3PSAZwCQVVfeXFMT0hwVUhQMmljZDZiLUI1YU50eVVfUjVPRXFYQTdjMkp4UFZRa2drVGhRSHBwNzg1MGgzbFJPMXpLbkhneXd3MExxX1NWTnQxRlo1c1RsYnVUdHdYTzZST3hFRzE3bUFYSTVCX3BiM3o5R2t1b0J3MFIxWXowQUhvM3Fla19qbVBIN1Z4eUxaaFNNYUhsWDdqcEJEUkNqMEJaV21fN0txNV9seDlHSm1SS3NuWGl0bmZRZUVWS2NFdW5iY0hjb3JyaHhpUFpUaW5KRTVZM2tLNGJuYzhKemJrQ05nbENPZ2h4Z3FpZzEzOUppTjFRNEpvb3EwelBfdjhoUFQ2TFd3SVluSkJPUHl1aVRvTk9TSFZqTFR6b0o?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNZXpzb29UREVxSVE3bkNVLXg3SFQzRVpPSHMtUFZOOF9jZ1pocU82V2ctdlFzenlEZVhCT0VRVjBya3M1T2hlVHRtTnhSXzBFVEFUQU5McjYwYkUxOUdNblN6SFRXYTdnSVl6SVdUYzVhb1AzYUo2bjFLbEd5LUhZcC1RQnAwU2dkWlY4ellWZHN4ZjlRRVA3V19LMTYtMUpLTDlSTjVnVUg4RWhHMHdmNXJwelRSTy1EME5Ga3c2ek03ZFJfTWZ5VFkxTmtyN3drb044MldLTUdHWnVTVThRQ1ZwVld5UEdKcGlhS2x6SmpWU0RRYzNmQThVaUJDMmp5eXV4MWwweXl5VWFHaWIwZU5aeVg0Y3PSAZwCQVVfeXFMT0hwVUhQMmljZDZiLUI1YU50eVVfUjVPRXFYQTdjMkp4UFZRa2drVGhRSHBwNzg1MGgzbFJPMXpLbkhneXd3MExxX1NWTnQxRlo1c1RsYnVUdHdYTzZST3hFRzE3bUFYSTVCX3BiM3o5R2t1b0J3MFIxWXowQUhvM3Fla19qbVBIN1Z4eUxaaFNNYUhsWDdqcEJEUkNqMEJaV21fN0txNV9seDlHSm1SS3NuWGl0bmZRZUVWS2NFdW5iY0hjb3JyaHhpUFpUaW5KRTVZM2tLNGJuYzhKemJrQ05nbENPZ2h4Z3FpZzEzOUppTjFRNEpvb3EwelBfdjhoUFQ2TFd3SVluSkJPUHl1aVRvTk9TSFZqTFR6b0o?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNZXpzb29UREVxSVE3bkNVLXg3SFQzRVpPSHMtUFZOOF9jZ1pocU82V2ctdlFzenlEZVhCT0VRVjBya3M1T2hlVHRtTnhSXzBFVEFUQU5McjYwYkUxOUdNblN6SFRXYTdnSVl6SVdUYzVhb1AzYUo2bjFLbEd5LUhZcC1RQnAwU2dkWlY4ellWZHN4ZjlRRVA3V19LMTYtMUpLTDlSTjVnVUg4RWhHMHdmNXJwelRSTy1EME5Ga3c2ek03ZFJfTWZ5VFkxTmtyN3drb044MldLTUdHWnVTVThRQ1ZwVld5UEdKcGlhS2x6SmpWU0RRYzNmQThVaUJDMmp5eXV4MWwweXl5VWFHaWIwZU5aeVg0Y3PSAZwCQVVfeXFMT0hwVUhQMmljZDZiLUI1YU50eVVfUjVPRXFYQTdjMkp4UFZRa2drVGhRSHBwNzg1MGgzbFJPMXpLbkhneXd3MExxX1NWTnQxRlo1c1RsYnVUdHdYTzZST3hFRzE3bUFYSTVCX3BiM3o5R2t1b0J3MFIxWXowQUhvM3Fla19qbVBIN1Z4eUxaaFNNYUhsWDdqcEJEUkNqMEJaV21fN0txNV9seDlHSm1SS3NuWGl0bmZRZUVWS2NFdW5iY0hjb3JyaHhpUFpUaW5KRTVZM2tLNGJuYzhKemJrQ05nbENPZ2h4Z3FpZzEzOUppTjFRNEpvb3EwelBfdjhoUFQ2TFd3SVluSkJPUHl1aVRvTk9TSFZqTFR6b0o?oc=5",
-    "source_name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "NLC Recruitment 2026: Notification released for Nurse and Paramedical vacancies at nlcindia.in, apply onl The Times of India"
-  },
-  {
-    "id": "auto-8a600a4c",
-    "slug": "nlc-paramedical-recruitment-2026-56-vacancies-eligibilit-8a600a4c",
-    "title": "NLC Paramedical Recruitment 2026: 56 Vacancies, Eligibility, Salary & Deadline - FlipItMoney",
-    "organization": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-05",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGd2X1E1RVdZUXcyV2dTMW1QdXlraF8wLVBZRGFqV1ZMVEZiZ1Vrc0VIaE4xQXlVcGlncTUtb2pLbzNueWRMU3NrUmEyVDVpRUhLTFBmZ1p3TFgzMjhPb3FEVWpadTZpbUs5M0lEX3hXVnJSVTcwaURiXzJ4bjJiakI0QmFMM25rOExhd3lQenB3TDlhZjNXZDlJbDc0ZUxTOXc?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGd2X1E1RVdZUXcyV2dTMW1QdXlraF8wLVBZRGFqV1ZMVEZiZ1Vrc0VIaE4xQXlVcGlncTUtb2pLbzNueWRMU3NrUmEyVDVpRUhLTFBmZ1p3TFgzMjhPb3FEVWpadTZpbUs5M0lEX3hXVnJSVTcwaURiXzJ4bjJiakI0QmFMM25rOExhd3lQenB3TDlhZjNXZDlJbDc0ZUxTOXc?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGd2X1E1RVdZUXcyV2dTMW1QdXlraF8wLVBZRGFqV1ZMVEZiZ1Vrc0VIaE4xQXlVcGlncTUtb2pLbzNueWRMU3NrUmEyVDVpRUhLTFBmZ1p3TFgzMjhPb3FEVWpadTZpbUs5M0lEX3hXVnJSVTcwaURiXzJ4bjJiakI0QmFMM25rOExhd3lQenB3TDlhZjNXZDlJbDc0ZUxTOXc?oc=5",
-    "source_name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "NLC Paramedical Recruitment 2026: 56 Vacancies, Eligibility, Salary & Deadline FlipItMoney"
-  },
-  {
-    "id": "auto-e2144820",
-    "slug": "nlc-nurse-and-paramedics-recruitment-2026-apply-online-f-e2144820",
-    "title": "NLC Nurse and Paramedics Recruitment 2026 – Apply Online for 56 Male Nursing Assistant, Lab Technician and More Posts - FreeJobAlert.Com",
-    "organization": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-05",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1hselhBZEFoWHI2UVUwOU0waWthWE56S3J6em5zZFRDOVhlTl9uUE44amw2Wjdab2xPYVZuRk5FWmhQekJFRDRCckw3WmJvZ0tScUJHanlrdVp1dzZVaF9raC1vTWdYUDEwMXR5SUgwdkN5NGx2djdaWGJtNV9tUkphZjQxaTY0UjQxTDhIZnY?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1hselhBZEFoWHI2UVUwOU0waWthWE56S3J6em5zZFRDOVhlTl9uUE44amw2Wjdab2xPYVZuRk5FWmhQekJFRDRCckw3WmJvZ0tScUJHanlrdVp1dzZVaF9raC1vTWdYUDEwMXR5SUgwdkN5NGx2djdaWGJtNV9tUkphZjQxaTY0UjQxTDhIZnY?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS1hselhBZEFoWHI2UVUwOU0waWthWE56S3J6em5zZFRDOVhlTl9uUE44amw2Wjdab2xPYVZuRk5FWmhQekJFRDRCckw3WmJvZ0tScUJHanlrdVp1dzZVaF9raC1vTWdYUDEwMXR5SUgwdkN5NGx2djdaWGJtNV9tUkphZjQxaTY0UjQxTDhIZnY?oc=5",
-    "source_name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "NLC Nurse and Paramedics Recruitment 2026 – Apply Online for 56 Male Nursing Assistant, Lab Technician and More Posts FreeJobAlert.Com"
-  },
-  {
-    "id": "auto-721615bf",
-    "slug": "fake-notification-on-recruitment-of-military-nursing-ser-721615bf",
-    "title": "Fake Notification On Recruitment Of Military Nursing Service Officers In Indian Army Goes Viral - Newschecker",
-    "organization": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-04",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXg2MGJoZXZxQTZta1FPalp3SEhVUlJDUE9UU1RmR09Ja3p4ejZXbmQ0Qkp4NjktSURyaE9UM1R2NjI2VUtWclVRcWNtZ0M4Ti1vMk0wZldva0pCQ3ZhU19wYmtGWkZ3YzNodS1tb0FITzBVT1FWUkNQNGIzZlJwSnRMWENBeTh5NUZWTU1oaXFDV2owbDFVbnZWdTIybTEtRDRzd1N5STRPUXRuR1FwaDZEQmp5UFREZFRhM0JsS29TR29DOWFoVVBGdTREUQ?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXg2MGJoZXZxQTZta1FPalp3SEhVUlJDUE9UU1RmR09Ja3p4ejZXbmQ0Qkp4NjktSURyaE9UM1R2NjI2VUtWclVRcWNtZ0M4Ti1vMk0wZldva0pCQ3ZhU19wYmtGWkZ3YzNodS1tb0FITzBVT1FWUkNQNGIzZlJwSnRMWENBeTh5NUZWTU1oaXFDV2owbDFVbnZWdTIybTEtRDRzd1N5STRPUXRuR1FwaDZEQmp5UFREZFRhM0JsS29TR29DOWFoVVBGdTREUQ?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXg2MGJoZXZxQTZta1FPalp3SEhVUlJDUE9UU1RmR09Ja3p4ejZXbmQ0Qkp4NjktSURyaE9UM1R2NjI2VUtWclVRcWNtZ0M4Ti1vMk0wZldva0pCQ3ZhU19wYmtGWkZ3YzNodS1tb0FITzBVT1FWUkNQNGIzZlJwSnRMWENBeTh5NUZWTU1oaXFDV2owbDFVbnZWdTIybTEtRDRzd1N5STRPUXRuR1FwaDZEQmp5UFREZFRhM0JsS29TR29DOWFoVVBGdTREUQ?oc=5",
-    "source_name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Fake Notification On Recruitment Of Military Nursing Service Officers In Indian Army Goes Viral Newschecker"
-  },
-  {
-    "id": "auto-4da6a8e7",
-    "slug": "nlc-paramedical-staff-admit-card-2026-out-hall-ticket-do-4da6a8e7",
-    "title": "NLC Paramedical Staff Admit Card 2026 Out, Hall Ticket Download Link Active - Career Power",
-    "organization": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-04",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zN1o1RDh5WVZ1cDV5VW1CZVdoYk5lZEgtVHh0bnhqcEJzVWFLWEJBdm8ydkhXb3JKLVExd3FjTWxPbWtkRXpYaDBMc3hQcDZEbWxmNURlSHRhWlpPc2l6UXZmVFZxUGpWNkxDcFQ2RVRTVHBXMVFKUUVjcmFhdw?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zN1o1RDh5WVZ1cDV5VW1CZVdoYk5lZEgtVHh0bnhqcEJzVWFLWEJBdm8ydkhXb3JKLVExd3FjTWxPbWtkRXpYaDBMc3hQcDZEbWxmNURlSHRhWlpPc2l6UXZmVFZxUGpWNkxDcFQ2RVRTVHBXMVFKUUVjcmFhdw?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zN1o1RDh5WVZ1cDV5VW1CZVdoYk5lZEgtVHh0bnhqcEJzVWFLWEJBdm8ydkhXb3JKLVExd3FjTWxPbWtkRXpYaDBMc3hQcDZEbWxmNURlSHRhWlpPc2l6UXZmVFZxUGpWNkxDcFQ2RVRTVHBXMVFKUUVjcmFhdw?oc=5",
-    "source_name": "PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from PSU & Defence Nursing (MNS / SAIL / BHEL / NLC / Coal India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "NLC Paramedical Staff Admit Card 2026 Out, Hall Ticket Download Link Active Career Power"
-  },
-  {
-    "id": "auto-111764b4",
-    "slug": "f-no-a-12016-1-2025-exam-dated-signed-dated-recruitment-111764b4",
-    "title": "F.No. A-12016/1/2025-Exam. Dated:-#signed dated# RECRUITMENT OF SPECIALIST GR. II (SR./JR. SCALE) IN ESIC MEDICAL INSTITUTIO - Employees' St",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-04",
-    "last_date": "2026-12-28",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcnJ5UWhmRmxIei1VOGdLUTFTWTc0QzB3d2ZlcTc4aGJMRHdCc3M0OFdySElPbzg1c1pBUVAyeHI4dGcwTlRpdWtLa25URXRXQi1ndWh3VTc4LXNSa0ZVZ0Q3QngtUDE5d3llUXZFUktIU0c1azM1OGNlWW5ZVDJVc0dVNDVPT3h3WEt0Z054LWhjWC1LRk5sbnkwUXZsTURrVFp1QXF1R3ZMVGlOdmF3YzJLX3A0ajM4cFA5TXVxR3NmZDV6aS1CaW1oTEZpR1Y1ZDRicTV2alN0WGo3amdNNzRiQ1c?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcnJ5UWhmRmxIei1VOGdLUTFTWTc0QzB3d2ZlcTc4aGJMRHdCc3M0OFdySElPbzg1c1pBUVAyeHI4dGcwTlRpdWtLa25URXRXQi1ndWh3VTc4LXNSa0ZVZ0Q3QngtUDE5d3llUXZFUktIU0c1azM1OGNlWW5ZVDJVc0dVNDVPT3h3WEt0Z054LWhjWC1LRk5sbnkwUXZsTURrVFp1QXF1R3ZMVGlOdmF3YzJLX3A0ajM4cFA5TXVxR3NmZDV6aS1CaW1oTEZpR1Y1ZDRicTV2alN0WGo3amdNNzRiQ1c?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcnJ5UWhmRmxIei1VOGdLUTFTWTc0QzB3d2ZlcTc4aGJMRHdCc3M0OFdySElPbzg1c1pBUVAyeHI4dGcwTlRpdWtLa25URXRXQi1ndWh3VTc4LXNSa0ZVZ0Q3QngtUDE5d3llUXZFUktIU0c1azM1OGNlWW5ZVDJVc0dVNDVPT3h3WEt0Z054LWhjWC1LRk5sbnkwUXZsTURrVFp1QXF1R3ZMVGlOdmF3YzJLX3A0ajM4cFA5TXVxR3NmZDV6aS1CaW1oTEZpR1Y1ZDRicTV2alN0WGo3amdNNzRiQ1c?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "F.No. A-12016/1/2025-Exam. Dated:-#signed dated# RECRUITMENT OF SPECIALIST GR. II (SR./JR. SCALE) IN ESIC MEDICAL INSTITUTIO Employees' State Insurance Corporation"
-  },
-  {
-    "id": "auto-58315810",
-    "slug": "this-indian-army-nursing-officer-recruitment-notificatio-58315810",
-    "title": "This Indian Army Nursing Officer recruitment notification for 8,959 vacancies is fake - FACTLY",
-    "organization": "Nursing Recruitment News (India)",
-    "category": "Job News",
-    "employment_type": "Contractual / News",
-    "state": "All India",
-    "location": "India",
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-03",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUWpCVWs2MzNaZFFrVzVDQ2gtZVVETFRsZno3c0o4SDFEVUZKdmE4V0lTd2dXeUpndkhqenl2R3dVYV9qUVdpakdWdXBGNkJWME9MZ1ZaN2l6UnJWUlQ1RUdyOWdCa2pfNmIwSzdUUUszVUxSU2RNSHdkZjMxQThGMGc2ZFpXWElhM2I1WGd6MmZnaG10amJvWWpmN0l3dzNpVHZEaGNR?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUWpCVWs2MzNaZFFrVzVDQ2gtZVVETFRsZno3c0o4SDFEVUZKdmE4V0lTd2dXeUpndkhqenl2R3dVYV9qUVdpakdWdXBGNkJWME9MZ1ZaN2l6UnJWUlQ1RUdyOWdCa2pfNmIwSzdUUUszVUxSU2RNSHdkZjMxQThGMGc2ZFpXWElhM2I1WGd6MmZnaG10amJvWWpmN0l3dzNpVHZEaGNR?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUWpCVWs2MzNaZFFrVzVDQ2gtZVVETFRsZno3c0o4SDFEVUZKdmE4V0lTd2dXeUpndkhqenl2R3dVYV9qUVdpakdWdXBGNkJWME9MZ1ZaN2l6UnJWUlQ1RUdyOWdCa2pfNmIwSzdUUUszVUxSU2RNSHdkZjMxQThGMGc2ZFpXWElhM2I1WGd6MmZnaG10amJvWWpmN0l3dzNpVHZEaGNR?oc=5",
-    "source_name": "Nursing Recruitment News (India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Nursing Recruitment News (India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "This Indian Army Nursing Officer recruitment notification for 8,959 vacancies is fake FACTLY"
-  },
-  {
-    "id": "auto-cc8255ad",
-    "slug": "indian-army-recruiting-9-000-at-rs-1-56-lakh-salary-pib-cc8255ad",
-    "title": "Indian Army recruiting 9,000 at Rs 1.56 lakh salary? PIB warns job seekers against fake vacancy notice - The Economic Times",
-    "organization": "Nursing Recruitment News (India)",
-    "category": "Job News",
-    "employment_type": "Contractual / News",
-    "state": "All India",
-    "location": "India",
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-03",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPam94SWJDc3RoakJ3LXZYcHdMTF85ZEgxNkdyTlIwcVhQNGNES21UdG5xMVBTbGR5dXBBQU0xUWxWNE1DaDR4NTVEcHlOUjhfVGhPbXNsOVJOWlNSTDgwbWJQclR3VjhlNFBGSUZ6RVd4V01HTXZna2R5cl9fTV92aTBRQ2Z2MzFOWi1aaXB4MnVaSFBGS00tbTN3T2M5dlFQd2NrLXB3T0ZpYXZnTl96WHB6UzVwTnhDSURrdFJuc2ZsTE41QXA0d2VsZUpTM3lRT2xRMW1KWnpGNmdjUmZPWTFmYUFuajFEM3QxRTFZVTdRU3ZiZ25vTmZfaWRYQ1VJ0gGGAkFVX3lxTE9Qc0dzeGJlejdBbERPNXJuX29Ibmg2QnVvdFdZNVQ0RjNrWjF5c0xtT0t6ME5RWXk3SUFmYXR0UmtZcWU0aVBuNHJPdmtKSGkxUXZ4dGdnWnBybXFlY3dVQmJvSVpaZ0phRThyLUJQODlaVTBnbUhLdkREMGZycTg3b0s3NThUV2t0UE5QRW1ScFY0OU9zRWFPLXdiMS1UemE2cEpRdmUwVy05amFGb1BYcl81b2h1SjYzcmNLejk1S0RmQWRjVW5tZHlZMndZM2ltdzRBVlhldjFpTGVydldXUEtENmFoLVA5NUpONE9lUUhsSXY1Nl9DeUtSdkVYLURBZ3Q3QkE?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPam94SWJDc3RoakJ3LXZYcHdMTF85ZEgxNkdyTlIwcVhQNGNES21UdG5xMVBTbGR5dXBBQU0xUWxWNE1DaDR4NTVEcHlOUjhfVGhPbXNsOVJOWlNSTDgwbWJQclR3VjhlNFBGSUZ6RVd4V01HTXZna2R5cl9fTV92aTBRQ2Z2MzFOWi1aaXB4MnVaSFBGS00tbTN3T2M5dlFQd2NrLXB3T0ZpYXZnTl96WHB6UzVwTnhDSURrdFJuc2ZsTE41QXA0d2VsZUpTM3lRT2xRMW1KWnpGNmdjUmZPWTFmYUFuajFEM3QxRTFZVTdRU3ZiZ25vTmZfaWRYQ1VJ0gGGAkFVX3lxTE9Qc0dzeGJlejdBbERPNXJuX29Ibmg2QnVvdFdZNVQ0RjNrWjF5c0xtT0t6ME5RWXk3SUFmYXR0UmtZcWU0aVBuNHJPdmtKSGkxUXZ4dGdnWnBybXFlY3dVQmJvSVpaZ0phRThyLUJQODlaVTBnbUhLdkREMGZycTg3b0s3NThUV2t0UE5QRW1ScFY0OU9zRWFPLXdiMS1UemE2cEpRdmUwVy05amFGb1BYcl81b2h1SjYzcmNLejk1S0RmQWRjVW5tZHlZMndZM2ltdzRBVlhldjFpTGVydldXUEtENmFoLVA5NUpONE9lUUhsSXY1Nl9DeUtSdkVYLURBZ3Q3QkE?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPam94SWJDc3RoakJ3LXZYcHdMTF85ZEgxNkdyTlIwcVhQNGNES21UdG5xMVBTbGR5dXBBQU0xUWxWNE1DaDR4NTVEcHlOUjhfVGhPbXNsOVJOWlNSTDgwbWJQclR3VjhlNFBGSUZ6RVd4V01HTXZna2R5cl9fTV92aTBRQ2Z2MzFOWi1aaXB4MnVaSFBGS00tbTN3T2M5dlFQd2NrLXB3T0ZpYXZnTl96WHB6UzVwTnhDSURrdFJuc2ZsTE41QXA0d2VsZUpTM3lRT2xRMW1KWnpGNmdjUmZPWTFmYUFuajFEM3QxRTFZVTdRU3ZiZ25vTmZfaWRYQ1VJ0gGGAkFVX3lxTE9Qc0dzeGJlejdBbERPNXJuX29Ibmg2QnVvdFdZNVQ0RjNrWjF5c0xtT0t6ME5RWXk3SUFmYXR0UmtZcWU0aVBuNHJPdmtKSGkxUXZ4dGdnWnBybXFlY3dVQmJvSVpaZ0phRThyLUJQODlaVTBnbUhLdkREMGZycTg3b0s3NThUV2t0UE5QRW1ScFY0OU9zRWFPLXdiMS1UemE2cEpRdmUwVy05amFGb1BYcl81b2h1SjYzcmNLejk1S0RmQWRjVW5tZHlZMndZM2ltdzRBVlhldjFpTGVydldXUEtENmFoLVA5NUpONE9lUUhsSXY1Nl9DeUtSdkVYLURBZ3Q3QkE?oc=5",
-    "source_name": "Nursing Recruitment News (India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Nursing Recruitment News (India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Indian Army recruiting 9,000 at Rs 1.56 lakh salary? PIB warns job seekers against fake vacancy notice The Economic Times"
-  },
-  {
-    "id": "auto-5280c85a",
-    "slug": "pgimer-chandigarh-nursing-officer-result-and-score-card-5280c85a",
-    "title": "PGIMER Chandigarh Nursing Officer Result and Score Card 2026 Out at pgimer.edu,in, Download Link Active For CBT Marks - Adda247",
-    "organization": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-03",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV0NsNmw2d2FMZmplSl9XSTYzYTVqajYxMWtHTEVwOG1MNXpnS3QyTjZVcm5fcXB6Z2NyRUJFTjRlbWdCNHFvTVk2N1BnNUZ2dWJPY3ZVUE1hUUZuVFZic2tzUUx0VUdKQWtzTjI3Sy0yY280SEFwMGNnRFA4NmNJcnIya3NKcmtDNXM4aS0tYzJQUQ?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV0NsNmw2d2FMZmplSl9XSTYzYTVqajYxMWtHTEVwOG1MNXpnS3QyTjZVcm5fcXB6Z2NyRUJFTjRlbWdCNHFvTVk2N1BnNUZ2dWJPY3ZVUE1hUUZuVFZic2tzUUx0VUdKQWtzTjI3Sy0yY280SEFwMGNnRFA4NmNJcnIya3NKcmtDNXM4aS0tYzJQUQ?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV0NsNmw2d2FMZmplSl9XSTYzYTVqajYxMWtHTEVwOG1MNXpnS3QyTjZVcm5fcXB6Z2NyRUJFTjRlbWdCNHFvTVk2N1BnNUZ2dWJPY3ZVUE1hUUZuVFZic2tzUUx0VUdKQWtzTjI3Sy0yY280SEFwMGNnRFA4NmNJcnIya3NKcmtDNXM4aS0tYzJQUQ?oc=5",
-    "source_name": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from AIIMS / PGIMER / JIPMER / NIMHANS Nursing.",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "PGIMER Chandigarh Nursing Officer Result and Score Card 2026 Out at pgimer.edu,in, Download Link Active For CBT Marks Adda247"
-  },
-  {
-    "id": "auto-5e17ca1b",
-    "slug": "walk-in-interview-for-recruitment-to-the-post-sr-against-5e17ca1b",
-    "title": "WALK-IN INTERVIEW FOR RECRUITMENT TO THE POST SR against GDMO ON CONTRACT BASIS FOR ESIC HOSPITAL, TINSUKIA, ASSAM - Employees' State Insura",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Contractual Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-03",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSmJRSDdpNTFIYU5xd0otZ0pjanJmajlUbkRfamtaNmRsZGtfZDY1ZWdWaExIRnhhZUF0aDIzUDBtaUh4RWR4SEhWU19hSW5JaVg2MVhTbE9XTVk0cWJuUzJQcURHTzZ1NnBCS3NzemVGYjZudmxNTGtqVXBPQ1BETHotUGs5VEZaM3QtaDI3TmdwUEJxUUFlZnlYSUpndlktY0VYVVR4dFVxVEI3Y2F1OVZ2d1l3RkRzSWZ3M0pkNTk3NFhqd1pSRjExWkRHX3VwUHpSdEZIMF9UWkFOTHdmUVY1SkNtanFEd0ducEx0SDBKYi16SW1MZzJzMTBfejlRMnFjTWo0aXpKaDQ?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSmJRSDdpNTFIYU5xd0otZ0pjanJmajlUbkRfamtaNmRsZGtfZDY1ZWdWaExIRnhhZUF0aDIzUDBtaUh4RWR4SEhWU19hSW5JaVg2MVhTbE9XTVk0cWJuUzJQcURHTzZ1NnBCS3NzemVGYjZudmxNTGtqVXBPQ1BETHotUGs5VEZaM3QtaDI3TmdwUEJxUUFlZnlYSUpndlktY0VYVVR4dFVxVEI3Y2F1OVZ2d1l3RkRzSWZ3M0pkNTk3NFhqd1pSRjExWkRHX3VwUHpSdEZIMF9UWkFOTHdmUVY1SkNtanFEd0ducEx0SDBKYi16SW1MZzJzMTBfejlRMnFjTWo0aXpKaDQ?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSmJRSDdpNTFIYU5xd0otZ0pjanJmajlUbkRfamtaNmRsZGtfZDY1ZWdWaExIRnhhZUF0aDIzUDBtaUh4RWR4SEhWU19hSW5JaVg2MVhTbE9XTVk0cWJuUzJQcURHTzZ1NnBCS3NzemVGYjZudmxNTGtqVXBPQ1BETHotUGs5VEZaM3QtaDI3TmdwUEJxUUFlZnlYSUpndlktY0VYVVR4dFVxVEI3Y2F1OVZ2d1l3RkRzSWZ3M0pkNTk3NFhqd1pSRjExWkRHX3VwUHpSdEZIMF9UWkFOTHdmUVY1SkNtanFEd0ducEx0SDBKYi16SW1MZzJzMTBfejlRMnFjTWo0aXpKaDQ?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "WALK-IN INTERVIEW FOR RECRUITMENT TO THE POST SR against GDMO ON CONTRACT BASIS FOR ESIC HOSPITAL, TINSUKIA, ASSAM Employees' State Insurance Corporation"
-  },
-  {
-    "id": "auto-f7dc4486",
-    "slug": "recruitment-for-project-technical-support-iii-pts-iii-an-f7dc4486",
-    "title": "Recruitment for Project Technical Support-III (PTS-III) and Project Nurse-II Posts under the ICMR-Funded rATA Study – Walk-in Interview on 4",
-    "organization": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "category": "Job News",
-    "employment_type": "Contractual Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-03",
-    "last_date": "2026-12-28",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYTJUaDVuLVpKcFNtZ19iekE5QnJWc29iRFVVZDB2NjhTMndZSHE0cjQ1dUUyUE9wYkpPSm9qMVRkVGNKN0ZSWnlqMHZKbFdZaG52OVNZdEtMU3VLMTE1blBQOVBlUFJFdjhFTWp6dXlrb2hHQ3pjU3R6VTFoZlFlVFhTM0piLV9iUm5id0sxMUE0ZFc4cGwxb2FOT2NBdmR6MUtTdjR1ZW5MQThnZU1yS2tPMG1DN2xuNnJaZGozNA?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYTJUaDVuLVpKcFNtZ19iekE5QnJWc29iRFVVZDB2NjhTMndZSHE0cjQ1dUUyUE9wYkpPSm9qMVRkVGNKN0ZSWnlqMHZKbFdZaG52OVNZdEtMU3VLMTE1blBQOVBlUFJFdjhFTWp6dXlrb2hHQ3pjU3R6VTFoZlFlVFhTM0piLV9iUm5id0sxMUE0ZFc4cGwxb2FOT2NBdmR6MUtTdjR1ZW5MQThnZU1yS2tPMG1DN2xuNnJaZGozNA?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYTJUaDVuLVpKcFNtZ19iekE5QnJWc29iRFVVZDB2NjhTMndZSHE0cjQ1dUUyUE9wYkpPSm9qMVRkVGNKN0ZSWnlqMHZKbFdZaG52OVNZdEtMU3VLMTE1blBQOVBlUFJFdjhFTWp6dXlrb2hHQ3pjU3R6VTFoZlFlVFhTM0piLV9iUm5id0sxMUE0ZFc4cGwxb2FOT2NBdmR6MUtTdjR1ZW5MQThnZU1yS2tPMG1DN2xuNnJaZGozNA?oc=5",
-    "source_name": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Recruitment for Project Technical Support-III (PTS-III) and Project Nurse-II Posts under the ICMR-Funded rATA Study – Walk-in Interview on 4 December 2026 | Jawaharlal Institute of Postgraduate Medical Education & Research Jipmer"
-  },
-  {
-    "id": "auto-0a383157",
-    "slug": "aiims-norcet-11-seat-allocation-result-2026-out-direct-l-0a383157",
-    "title": "AIIMS NORCET 11 seat allocation result 2026 out: Direct link to download scorecards here - India Today",
-    "organization": "Nursing Recruitment News (India)",
-    "category": "Job News",
-    "employment_type": "Contractual / News",
-    "state": "All India",
-    "location": "India",
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-02",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ1Z0cWR3WUhPUXJHTjN4a0JvTmNtVUZOX3BsdEt3aVZ0dmRvNF82b21oTDFsLUo4LXZqaDJwUTVoaFBYd1dMeGRVMktUUG9aQkNBV2l0YWVFT244aGpjY2RYT3luazdJbldxYkN6OXEyd01IYzJhMmxsazZNeEZyOFV1eFViZlpKVzhUc2NmdVdEZW1faUFGc0NpR2gzRFJGVVJzLXdvOTU3SU9hdG1QaGpNZ2REUVFvcGg4aXVyMEFsNnptczdwNjAwWGZiOEVqRnEtS19XVQ?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ1Z0cWR3WUhPUXJHTjN4a0JvTmNtVUZOX3BsdEt3aVZ0dmRvNF82b21oTDFsLUo4LXZqaDJwUTVoaFBYd1dMeGRVMktUUG9aQkNBV2l0YWVFT244aGpjY2RYT3luazdJbldxYkN6OXEyd01IYzJhMmxsazZNeEZyOFV1eFViZlpKVzhUc2NmdVdEZW1faUFGc0NpR2gzRFJGVVJzLXdvOTU3SU9hdG1QaGpNZ2REUVFvcGg4aXVyMEFsNnptczdwNjAwWGZiOEVqRnEtS19XVQ?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZ1Z0cWR3WUhPUXJHTjN4a0JvTmNtVUZOX3BsdEt3aVZ0dmRvNF82b21oTDFsLUo4LXZqaDJwUTVoaFBYd1dMeGRVMktUUG9aQkNBV2l0YWVFT244aGpjY2RYT3luazdJbldxYkN6OXEyd01IYzJhMmxsazZNeEZyOFV1eFViZlpKVzhUc2NmdVdEZW1faUFGc0NpR2gzRFJGVVJzLXdvOTU3SU9hdG1QaGpNZ2REUVFvcGg4aXVyMEFsNnptczdwNjAwWGZiOEVqRnEtS19XVQ?oc=5",
-    "source_name": "Nursing Recruitment News (India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Nursing Recruitment News (India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "AIIMS NORCET 11 seat allocation result 2026 out: Direct link to download scorecards here India Today"
+    "summary": "NLC Paramedical Staff Recruitment 2026 Out For 56 Posts, Apply Online Starts Adda247",
+    "fingerprint": "nlc:recruitment:56"
   },
   {
     "id": "auto-dc95f626",
@@ -2610,174 +969,8 @@
       "Collected automatically from NHM / CHO / Contractual Nursing (All India).",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "Tamil Nadu NHM Staff Nurse Recruitment 2026: Apply for 1,695 staff nurse posts before December 4 Education Times"
-  },
-  {
-    "id": "auto-e761e03f",
-    "slug": "results-of-recruitment-for-project-technical-support-iii-e761e03f",
-    "title": "Results of Recruitment for Project Technical Support-III, Project Technical Support-II and Project Nurse-II Posts under the ICMR-Funded PReM",
-    "organization": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-02",
-    "last_date": "2026-12-28",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYUpTdWNiYzVSZ0ozSEI5LXo0dGZENlRmbW1veWdiWnlUakNiZ0ZwNXV1LTJFRkMyeVVKZHFxSFBSTEFZNWhVcUNfSjlxc1hCZzVYVEI4N0NYSkpRN0xrV2pyUnY0UTB6VjZqVU8zVHZVWkk2dmk1TWRDRVFON0dHODk2bnBXbmtqTnZSRnlGRmRIemoySWdOY2dqQ09MRkxCU04zMHFJZ2hkdzJSWU9mN010N3FkdklM?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYUpTdWNiYzVSZ0ozSEI5LXo0dGZENlRmbW1veWdiWnlUakNiZ0ZwNXV1LTJFRkMyeVVKZHFxSFBSTEFZNWhVcUNfSjlxc1hCZzVYVEI4N0NYSkpRN0xrV2pyUnY0UTB6VjZqVU8zVHZVWkk2dmk1TWRDRVFON0dHODk2bnBXbmtqTnZSRnlGRmRIemoySWdOY2dqQ09MRkxCU04zMHFJZ2hkdzJSWU9mN010N3FkdklM?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYUpTdWNiYzVSZ0ozSEI5LXo0dGZENlRmbW1veWdiWnlUakNiZ0ZwNXV1LTJFRkMyeVVKZHFxSFBSTEFZNWhVcUNfSjlxc1hCZzVYVEI4N0NYSkpRN0xrV2pyUnY0UTB6VjZqVU8zVHZVWkk2dmk1TWRDRVFON0dHODk2bnBXbmtqTnZSRnlGRmRIemoySWdOY2dqQ09MRkxCU04zMHFJZ2hkdzJSWU9mN010N3FkdklM?oc=5",
-    "source_name": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Results of Recruitment for Project Technical Support-III, Project Technical Support-II and Project Nurse-II Posts under the ICMR-Funded PReMI Study – Interview Held on 25 November 2026 | Jawaharlal Institute of Postgraduate Medical Education & Research Jipmer"
-  },
-  {
-    "id": "auto-97915848",
-    "slug": "aiims-norcet-11-seat-allotment-result-2026-out-download-97915848",
-    "title": "AIIMS NORCET 11 Seat Allotment Result 2026 OUT: Download Nursing Officer Merit List PDF at aiimsexams.ac.in - Jagran Josh",
-    "organization": "Nursing Recruitment News (India)",
-    "category": "Job News",
-    "employment_type": "Contractual / News",
-    "state": "All India",
-    "location": "India",
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-01",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ2Y4ME1ZUy1vZGZUcjBkbWdfUmNLbFlIbm5hdnJST0xnSjVNODFrSzJDS0lFd1lpbkgwemthMUVpOHRlbVZKZVlieHRVdTVWTDZ0eEFuZ3ZJYmVqVG5qUi16czJLRG00OVJvaERiT01rRkVaeFpnNXliVlRLNDY4V0pqTXlmRENTTFJKS1R6TGx2Qm1IM1BaaFpOSVNvQTExLTVoQ3BGdEVyMkpYRzlJTDREUUhtR0FoY3pPeGlZU09NbEhEZTQ5RFJJamRIb2ppWlREeTI0MDNjUlVyWk85ZXZaVDdrYXplWGdOQktlUF9EYlJVaFhldDJfRW5kVlXSAYYCQVVfeXFMTXZjVThMaEl0RjUtT0JUU3FlLVJhMVA2UFh1d3d6SlNYbHRQSjJHU21Qd3pTSENLSEJpTmY4dnBENE9rS1lNNUFXaC1jLWdBbnZWeHhQdWlBUkhnbXhtcDRrbXdjeU5kZEZSdFNWR3M3UDF4OHVQOWFid0F1VU1iclZRNHlWU1ZXaHItal85VUdPSXpCZllrY2FoYllWYVVLYW9CY0ZZdG9hbkZJamMwT3B5ajh6OVhGdldsMEZITEhLS3RacE9qQ3BMdG9OZnVYajAyaW9jblFFTGRmdkF5b2hNMTBGWmx6emZ5UjBOMWpDYS1xVDRfTlVQNXJ1U2FSamRPUzZCZw?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ2Y4ME1ZUy1vZGZUcjBkbWdfUmNLbFlIbm5hdnJST0xnSjVNODFrSzJDS0lFd1lpbkgwemthMUVpOHRlbVZKZVlieHRVdTVWTDZ0eEFuZ3ZJYmVqVG5qUi16czJLRG00OVJvaERiT01rRkVaeFpnNXliVlRLNDY4V0pqTXlmRENTTFJKS1R6TGx2Qm1IM1BaaFpOSVNvQTExLTVoQ3BGdEVyMkpYRzlJTDREUUhtR0FoY3pPeGlZU09NbEhEZTQ5RFJJamRIb2ppWlREeTI0MDNjUlVyWk85ZXZaVDdrYXplWGdOQktlUF9EYlJVaFhldDJfRW5kVlXSAYYCQVVfeXFMTXZjVThMaEl0RjUtT0JUU3FlLVJhMVA2UFh1d3d6SlNYbHRQSjJHU21Qd3pTSENLSEJpTmY4dnBENE9rS1lNNUFXaC1jLWdBbnZWeHhQdWlBUkhnbXhtcDRrbXdjeU5kZEZSdFNWR3M3UDF4OHVQOWFid0F1VU1iclZRNHlWU1ZXaHItal85VUdPSXpCZllrY2FoYllWYVVLYW9CY0ZZdG9hbkZJamMwT3B5ajh6OVhGdldsMEZITEhLS3RacE9qQ3BMdG9OZnVYajAyaW9jblFFTGRmdkF5b2hNMTBGWmx6emZ5UjBOMWpDYS1xVDRfTlVQNXJ1U2FSamRPUzZCZw?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ2Y4ME1ZUy1vZGZUcjBkbWdfUmNLbFlIbm5hdnJST0xnSjVNODFrSzJDS0lFd1lpbkgwemthMUVpOHRlbVZKZVlieHRVdTVWTDZ0eEFuZ3ZJYmVqVG5qUi16czJLRG00OVJvaERiT01rRkVaeFpnNXliVlRLNDY4V0pqTXlmRENTTFJKS1R6TGx2Qm1IM1BaaFpOSVNvQTExLTVoQ3BGdEVyMkpYRzlJTDREUUhtR0FoY3pPeGlZU09NbEhEZTQ5RFJJamRIb2ppWlREeTI0MDNjUlVyWk85ZXZaVDdrYXplWGdOQktlUF9EYlJVaFhldDJfRW5kVlXSAYYCQVVfeXFMTXZjVThMaEl0RjUtT0JUU3FlLVJhMVA2UFh1d3d6SlNYbHRQSjJHU21Qd3pTSENLSEJpTmY4dnBENE9rS1lNNUFXaC1jLWdBbnZWeHhQdWlBUkhnbXhtcDRrbXdjeU5kZEZSdFNWR3M3UDF4OHVQOWFid0F1VU1iclZRNHlWU1ZXaHItal85VUdPSXpCZllrY2FoYllWYVVLYW9CY0ZZdG9hbkZJamMwT3B5ajh6OVhGdldsMEZITEhLS3RacE9qQ3BMdG9OZnVYajAyaW9jblFFTGRmdkF5b2hNMTBGWmx6emZ5UjBOMWpDYS1xVDRfTlVQNXJ1U2FSamRPUzZCZw?oc=5",
-    "source_name": "Nursing Recruitment News (India)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Nursing Recruitment News (India).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "AIIMS NORCET 11 Seat Allotment Result 2026 OUT: Download Nursing Officer Merit List PDF at aiimsexams.ac.in Jagran Josh"
-  },
-  {
-    "id": "auto-9192f24f",
-    "slug": "pgimer-nursing-officer-result-2026-out-at-pgimer-edu-in-9192f24f",
-    "title": "PGIMER Nursing Officer Result 2026 Out at pgimer.edu.in: Download Merit List PDF Link Here - Jagran Josh",
-    "organization": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-12-01",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ29JNFgwLXAtZXgxYmhsR2NXYThzM3BvbVp1R0dEWW5CM0xVbTlrV3FseElyQjRJMVlFQ3pKSkZOY1VISm50WlZfQ2FyRVk3OXB2U0V0MWs4NzZheHJ0UkNMbkp2OUJvajlUdzIyWUdzdUpScDNTV25rbFlvZ0RfNlJ4SHUwcXhYS3RYZVlDd09GQld2QWhpbnRVaVRfclNudncwVmt0MmRQWUE1MHBTdmR2NW5xNEdyMEhBRnp30gHEAUFVX3lxTE9XNGxSU3Q5V1BPX1FvU1JMdl9LZFF2TWpHYjNpcHZlSTRoSHhOTndXZDl5c2RTRFdVVDNncjJzOG9DSVhrYnFOYVhUMzN2ckpDWXgybVFXRzlVa3JiWUpsdGxkTzY5dlRIWVJCeWNYZkY4eU1NZ21wRE02RnpIeGxoMnU0ZndLYklmRFlISmRkaEJLVVNGa2VsODh1NFpGdENta1FwY0pHeTd5MGlqblgtVjFhT19XSHFWdUNCcW1wcnVCcXc?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ29JNFgwLXAtZXgxYmhsR2NXYThzM3BvbVp1R0dEWW5CM0xVbTlrV3FseElyQjRJMVlFQ3pKSkZOY1VISm50WlZfQ2FyRVk3OXB2U0V0MWs4NzZheHJ0UkNMbkp2OUJvajlUdzIyWUdzdUpScDNTV25rbFlvZ0RfNlJ4SHUwcXhYS3RYZVlDd09GQld2QWhpbnRVaVRfclNudncwVmt0MmRQWUE1MHBTdmR2NW5xNEdyMEhBRnp30gHEAUFVX3lxTE9XNGxSU3Q5V1BPX1FvU1JMdl9LZFF2TWpHYjNpcHZlSTRoSHhOTndXZDl5c2RTRFdVVDNncjJzOG9DSVhrYnFOYVhUMzN2ckpDWXgybVFXRzlVa3JiWUpsdGxkTzY5dlRIWVJCeWNYZkY4eU1NZ21wRE02RnpIeGxoMnU0ZndLYklmRFlISmRkaEJLVVNGa2VsODh1NFpGdENta1FwY0pHeTd5MGlqblgtVjFhT19XSHFWdUNCcW1wcnVCcXc?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ29JNFgwLXAtZXgxYmhsR2NXYThzM3BvbVp1R0dEWW5CM0xVbTlrV3FseElyQjRJMVlFQ3pKSkZOY1VISm50WlZfQ2FyRVk3OXB2U0V0MWs4NzZheHJ0UkNMbkp2OUJvajlUdzIyWUdzdUpScDNTV25rbFlvZ0RfNlJ4SHUwcXhYS3RYZVlDd09GQld2QWhpbnRVaVRfclNudncwVmt0MmRQWUE1MHBTdmR2NW5xNEdyMEhBRnp30gHEAUFVX3lxTE9XNGxSU3Q5V1BPX1FvU1JMdl9LZFF2TWpHYjNpcHZlSTRoSHhOTndXZDl5c2RTRFdVVDNncjJzOG9DSVhrYnFOYVhUMzN2ckpDWXgybVFXRzlVa3JiWUpsdGxkTzY5dlRIWVJCeWNYZkY4eU1NZ21wRE02RnpIeGxoMnU0ZndLYklmRFlISmRkaEJLVVNGa2VsODh1NFpGdENta1FwY0pHeTd5MGlqblgtVjFhT19XSHFWdUNCcW1wcnVCcXc?oc=5",
-    "source_name": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from AIIMS / PGIMER / JIPMER / NIMHANS Nursing.",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "PGIMER Nursing Officer Result 2026 Out at pgimer.edu.in: Download Merit List PDF Link Here Jagran Josh"
-  },
-  {
-    "id": "auto-1a571dbc",
-    "slug": "recruitment-advertisement-for-the-post-of-clinical-trial-1a571dbc",
-    "title": "Recruitment Advertisement for the Post of Clinical Trial Coordinator (1 Post) under PDF-Funded Project, Clinical Trial Unit, Department of M",
-    "organization": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-11-30",
-    "last_date": "2026-12-28",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU202RDFiRDVDM3g2ZS1CbUVjTXYtb1ZiZDJCRG04OVRGNXpVbnRpNTY0RHo1MnVTenNoVG1LYkdmUVhydnk4WEg4YURSTkM3THBNTE5DRTRLYl96MFBFeDhuQmNsNUlqcDhucXMwQ3VvaHRCZV9PTmQtVW1ncVByY3JPemtkU3Q2aURxM2RWNmI0bV9yR3RveTVVLTlNVDdGcVlTSE9vanZETmNWZXZSYm11RkdGUUU?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU202RDFiRDVDM3g2ZS1CbUVjTXYtb1ZiZDJCRG04OVRGNXpVbnRpNTY0RHo1MnVTenNoVG1LYkdmUVhydnk4WEg4YURSTkM3THBNTE5DRTRLYl96MFBFeDhuQmNsNUlqcDhucXMwQ3VvaHRCZV9PTmQtVW1ncVByY3JPemtkU3Q2aURxM2RWNmI0bV9yR3RveTVVLTlNVDdGcVlTSE9vanZETmNWZXZSYm11RkdGUUU?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQU202RDFiRDVDM3g2ZS1CbUVjTXYtb1ZiZDJCRG04OVRGNXpVbnRpNTY0RHo1MnVTenNoVG1LYkdmUVhydnk4WEg4YURSTkM3THBNTE5DRTRLYl96MFBFeDhuQmNsNUlqcDhucXMwQ3VvaHRCZV9PTmQtVW1ncVByY3JPemtkU3Q2aURxM2RWNmI0bV9yR3RveTVVLTlNVDdGcVlTSE9vanZETmNWZXZSYm11RkdGUUU?oc=5",
-    "source_name": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Recruitment Advertisement for the Post of Clinical Trial Coordinator (1 Post) under PDF-Funded Project, Clinical Trial Unit, Department of Medical Oncology, JIPMER. | Jawaharlal Institute of Postgraduate Medical Education & Research Jipmer"
-  },
-  {
-    "id": "auto-7a84552c",
-    "slug": "rrb-paramedical-answer-key-2026-at-rrb-digialm-com-downl-7a84552c",
-    "title": "RRB Paramedical Answer Key 2026 at rrb.digialm.com: Download Response Sheet PDF Link Soon - Jagran Josh",
-    "organization": "ESIC / RRB / Central Govt Nursing Jobs",
-    "category": "Job News",
-    "employment_type": "Permanent Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-11-28",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTW9oQ0dPa1VUcmdMR0ZTNUY2NGNWNTJSZEhGWFdtTVRFMGlaTDlTVGxoZThSMjVVcU9SZFpmUkh0Y2c3a3Z0MC1iODNZcXd3NjBMcHZXNXUwazRCV0V6S0w5Y0tDZDdDY1loVFp5OU5VTjJCVzJHVDdOZzFLVWlfcmp3ZGs1VnFHRS13eUdhd0VkUURXeDhmMU13eWpnRVdrTDFrTjFZcWRsd1RnMS0xU19pb0U5ZVFyUDU5OUZ5RkFTTkFJWkM2R0xYVFDSAdMBQVVfeXFMTk5fRVNuMkd2cWU3dHdOcUFrVWZITFRyakNmbGV6Tk9YMWFrdUpNazlLQ3haWmcwaEdrZXZ6bU9ZMXZGT3BTMHFuWm1MOHF0dmYtbVJYV01JdW1IVmZjNEJnclk1RDZaRUVFVm5jWnJkOTgtMWNTaUc1aGZKWkRKaU8yZEo1Tng1NkxDVWp2M2dzdWdHYjJPY3RFUVIzNElxMlJiY1V1Tk91TDMzVWJ1bVJWMHVaSVA4a0JEZ3U4OVh1bDJsSlhVTzBZZEsyeGdidERPWQ?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTW9oQ0dPa1VUcmdMR0ZTNUY2NGNWNTJSZEhGWFdtTVRFMGlaTDlTVGxoZThSMjVVcU9SZFpmUkh0Y2c3a3Z0MC1iODNZcXd3NjBMcHZXNXUwazRCV0V6S0w5Y0tDZDdDY1loVFp5OU5VTjJCVzJHVDdOZzFLVWlfcmp3ZGs1VnFHRS13eUdhd0VkUURXeDhmMU13eWpnRVdrTDFrTjFZcWRsd1RnMS0xU19pb0U5ZVFyUDU5OUZ5RkFTTkFJWkM2R0xYVFDSAdMBQVVfeXFMTk5fRVNuMkd2cWU3dHdOcUFrVWZITFRyakNmbGV6Tk9YMWFrdUpNazlLQ3haWmcwaEdrZXZ6bU9ZMXZGT3BTMHFuWm1MOHF0dmYtbVJYV01JdW1IVmZjNEJnclk1RDZaRUVFVm5jWnJkOTgtMWNTaUc1aGZKWkRKaU8yZEo1Tng1NkxDVWp2M2dzdWdHYjJPY3RFUVIzNElxMlJiY1V1Tk91TDMzVWJ1bVJWMHVaSVA4a0JEZ3U4OVh1bDJsSlhVTzBZZEsyeGdidERPWQ?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTW9oQ0dPa1VUcmdMR0ZTNUY2NGNWNTJSZEhGWFdtTVRFMGlaTDlTVGxoZThSMjVVcU9SZFpmUkh0Y2c3a3Z0MC1iODNZcXd3NjBMcHZXNXUwazRCV0V6S0w5Y0tDZDdDY1loVFp5OU5VTjJCVzJHVDdOZzFLVWlfcmp3ZGs1VnFHRS13eUdhd0VkUURXeDhmMU13eWpnRVdrTDFrTjFZcWRsd1RnMS0xU19pb0U5ZVFyUDU5OUZ5RkFTTkFJWkM2R0xYVFDSAdMBQVVfeXFMTk5fRVNuMkd2cWU3dHdOcUFrVWZITFRyakNmbGV6Tk9YMWFrdUpNazlLQ3haWmcwaEdrZXZ6bU9ZMXZGT3BTMHFuWm1MOHF0dmYtbVJYV01JdW1IVmZjNEJnclk1RDZaRUVFVm5jWnJkOTgtMWNTaUc1aGZKWkRKaU8yZEo1Tng1NkxDVWp2M2dzdWdHYjJPY3RFUVIzNElxMlJiY1V1Tk91TDMzVWJ1bVJWMHVaSVA4a0JEZ3U4OVh1bDJsSlhVTzBZZEsyeGdidERPWQ?oc=5",
-    "source_name": "ESIC / RRB / Central Govt Nursing Jobs",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from ESIC / RRB / Central Govt Nursing Jobs.",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "RRB Paramedical Answer Key 2026 at rrb.digialm.com: Download Response Sheet PDF Link Soon Jagran Josh"
-  },
-  {
-    "id": "auto-cf3ce824",
-    "slug": "jawaharlal-institute-of-postgraduate-medical-education-a-cf3ce824",
-    "title": "JAWAHARLAL INSTITUTE OF POSTGRADUATE MEDICAL EDUCATION AND RESEARCH (JIPMER) RESEARCH MANPOWER RECRUITMENT FORMS REC-02: Adverti - Jipmer",
-    "organization": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-11-28",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNS14aFBPOGRCYlczbjNHRFNwS2hHOTcwZjlRNXBTMzVHaFUwT3NRMm4xeHVnWkJrUGF0UjFkQW42VldvdkY2VUs5UWpTbXBnLVQ3aURJdWgzYzBVd0tHbzczYkIyV2liV0ladktWcDJxQk5zWW12OHFoYnpnc3hlSUxyRUZTdw?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNS14aFBPOGRCYlczbjNHRFNwS2hHOTcwZjlRNXBTMzVHaFUwT3NRMm4xeHVnWkJrUGF0UjFkQW42VldvdkY2VUs5UWpTbXBnLVQ3aURJdWgzYzBVd0tHbzczYkIyV2liV0ladktWcDJxQk5zWW12OHFoYnpnc3hlSUxyRUZTdw?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNS14aFBPOGRCYlczbjNHRFNwS2hHOTcwZjlRNXBTMzVHaFUwT3NRMm4xeHVnWkJrUGF0UjFkQW42VldvdkY2VUs5UWpTbXBnLVQ3aURJdWgzYzBVd0tHbzczYkIyV2liV0ladktWcDJxQk5zWW12OHFoYnpnc3hlSUxyRUZTdw?oc=5",
-    "source_name": "Official Autonomous Sites (PGIMER / JIPMER / NIMHANS)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "JAWAHARLAL INSTITUTE OF POSTGRADUATE MEDICAL EDUCATION AND RESEARCH (JIPMER) RESEARCH MANPOWER RECRUITMENT FORMS REC-02: Adverti Jipmer"
+    "summary": "Tamil Nadu NHM Staff Nurse Recruitment 2026: Apply for 1,695 staff nurse posts before December 4 Education Times",
+    "fingerprint": "generic:recruitment:695-before-december-nadu"
   },
   {
     "id": "auto-210613c6",
@@ -2805,7 +998,8 @@
       "Collected automatically from Official Autonomous Sites (PGIMER / JIPMER / NIMHANS).",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "Recruitment Advertisement to the post of Project Nurse - II (2 post) under the ICMR funded project, Department of Emergency Medicine and Trauma, JIPMER. | Jawaharlal Institute of Postgraduate Medical Education & Research Jipmer"
+    "summary": "Recruitment Advertisement to the post of Project Nurse - II (2 post) under the ICMR funded project, Department of Emergency Medicine and Trauma, JIPMER. | Jawaharlal Institute of Postgraduate Medical Education & Research Jipmer",
+    "fingerprint": "generic:recruitment:emergency-funded-icmr-medicine"
   },
   {
     "id": "auto-91f281d2",
@@ -2833,35 +1027,8 @@
       "Collected automatically from NHM / CHO / Contractual Nursing (All India).",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "Bilaspur NHM Merit List 2026 Out - Download Nursing Officer, Staff Nurse, ANM & Other Posts PDF FreeJobAlert.Com"
-  },
-  {
-    "id": "auto-fe8550c7",
-    "slug": "walk-in-interview-for-recruitment-of-te-residents-on-con-fe8550c7",
-    "title": "Walk-in Interview for Recruitment of Te Residents on Contractual Basis for E iew for Recruitment of Teaching Faculty, Senior Res - ESIC Hosp",
-    "organization": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "category": "Job News",
-    "employment_type": "Contractual Govt",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-11-26",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNbXZ6RkxiX3pvOUtNeHZ1alBNVFBjVkN4cGg1RDVOdkhZT0V0NXFDaG5VRGh0Vm9jTnJZd015cmZIWU1GaXBFWVRBcjF1LTdCek1ySERMT3VHX2RuZ09WckNCTFY4dXpUNGJwZktFbkJuNUhNb040ZUdVczFKblctY1Q4SlVsVHZYWkk0WW94ZjZfRUo5dlluR3lqcWxjNWVPRmk2MG9pWnljR2s4dUNobmZPMVREaFZLWnRHOHA4dXJPWFp6Mi12NWp3blE1aW9MUFRCMkdOOHVMTGNmZWJfT3VwLWtkN0RKWVNJRUo5ckRhLUw3eko5WWVkMTlXWThWNVVwVERyV2hET1VGNTZSYWo3bTVNUkJKM0k0ZkkycUlDNTA5RUtrcHNMVG8?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNbXZ6RkxiX3pvOUtNeHZ1alBNVFBjVkN4cGg1RDVOdkhZT0V0NXFDaG5VRGh0Vm9jTnJZd015cmZIWU1GaXBFWVRBcjF1LTdCek1ySERMT3VHX2RuZ09WckNCTFY4dXpUNGJwZktFbkJuNUhNb040ZUdVczFKblctY1Q4SlVsVHZYWkk0WW94ZjZfRUo5dlluR3lqcWxjNWVPRmk2MG9pWnljR2s4dUNobmZPMVREaFZLWnRHOHA4dXJPWFp6Mi12NWp3blE1aW9MUFRCMkdOOHVMTGNmZWJfT3VwLWtkN0RKWVNJRUo5ckRhLUw3eko5WWVkMTlXWThWNVVwVERyV2hET1VGNTZSYWo3bTVNUkJKM0k0ZkkycUlDNTA5RUtrcHNMVG8?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNbXZ6RkxiX3pvOUtNeHZ1alBNVFBjVkN4cGg1RDVOdkhZT0V0NXFDaG5VRGh0Vm9jTnJZd015cmZIWU1GaXBFWVRBcjF1LTdCek1ySERMT3VHX2RuZ09WckNCTFY4dXpUNGJwZktFbkJuNUhNb040ZUdVczFKblctY1Q4SlVsVHZYWkk0WW94ZjZfRUo5dlluR3lqcWxjNWVPRmk2MG9pWnljR2s4dUNobmZPMVREaFZLWnRHOHA4dXJPWFp6Mi12NWp3blE1aW9MUFRCMkdOOHVMTGNmZWJfT3VwLWtkN0RKWVNJRUo5ckRhLUw3eko5WWVkMTlXWThWNVVwVERyV2hET1VGNTZSYWo3bTVNUkJKM0k0ZkkycUlDNTA5RUtrcHNMVG8?oc=5",
-    "source_name": "Official Central Sites (AIIMS / ESIC / RRB)",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from Official Central Sites (AIIMS / ESIC / RRB).",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Walk-in Interview for Recruitment of Te Residents on Contractual Basis for E iew for Recruitment of Teaching Faculty, Senior Res ESIC Hospital, Bareilly"
+    "summary": "Bilaspur NHM Merit List 2026 Out - Download Nursing Officer, Staff Nurse, ANM & Other Posts PDF FreeJobAlert.Com",
+    "fingerprint": "bilaspur:seat_allotment"
   },
   {
     "id": "auto-0f0692bd",
@@ -2889,34 +1056,7 @@
       "Collected automatically from ESIC / RRB / Central Govt Nursing Jobs.",
       "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
     ],
-    "summary": "RRB Nursing Superintendent Exam Analysis 2026 25 Nov Shift 1 (OUT), Paper Review & Difficulty Level PW"
-  },
-  {
-    "id": "auto-a0361f6b",
-    "slug": "jipmer-wants-health-ministry-to-regionalise-staff-recrui-a0361f6b",
-    "title": "Jipmer wants Health Ministry to regionalise staff recruitment process, speed up establishment of organ transplant centre - The Hindu",
-    "organization": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "category": "Job News",
-    "employment_type": "Job Alert",
-    "state": "All India",
-    "location": "India",
-    "priority": false,
-    "qualification": "Check original announcement",
-    "pay_scale": "See official notification",
-    "vacancies": "Verify at source",
-    "posted_date": "2026-11-24",
-    "last_date": "2026-12-27",
-    "status": "Closing Soon",
-    "notification_pdf_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQZVR1c2xPZTQwaFBzUnA1RE9SY2JmM0xndWRTMklXMlAyTjh4dlMzazNrWURkYk9oOTg5RGhXRmNPeURwMWpHVXNvdktzTm1HWHBSQ0FRRkJxb1BpenJlOXdaTUh1UURBSkZnZVFQRV8tU1AwYUVEN0J6ck02RDV4WVd3ajUtV1Y5VzRveTA1Ymd5d194d3V0ZjVLMWdQZ0t3U21tTFBpWVdsYUN4Ync0WFplS3lUQ2NpOVdjTHNUbjY4dzdKMGtHVEs3VlZKc0lHTF9jTWlxc1o5azZPdGQyNVY1NnpnYjBEOW1OeTB4TWhMTkY5UElQdXNLcWxiejhqM0VKZF91NTJoN2ZGbjlKRXJLV2RSd9IBnAJBVV95cUxNa2hfbWdkM1JNSi02ZS1mTGktdXBTUkZsUzc2bXZOZ3RmTzVqQ05oMFRaZFNXVTgtc1IwdFo3VGtKUVFLMjZUb0JsdE9TMUdZZlRzMHpGcUVaanVHTW5TT1lwNnZkM251V1lobU8wLUV1Q05fWEgyajFkaF9VNy1NcmlSc0NWMzMwVm1FQm91NGJYUGg0cWZscnpLMmxzYWhiN1pZOXV2SS0yZHYtaVJSMFFoODNzcGhCTXFVT2xKRjNMQjdRYXJpejY1MEh1MWd5bDQtNkZBdFlCY1VHRmRBd09Ha1hPay00RG9TZTZKbFpPek04Wm1HbjFEYVJCR0RUaW1UUUxnN0p4TGdOTjZWX1dpYXM2ZzR4Z2ZtdQ?oc=5",
-    "apply_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQZVR1c2xPZTQwaFBzUnA1RE9SY2JmM0xndWRTMklXMlAyTjh4dlMzazNrWURkYk9oOTg5RGhXRmNPeURwMWpHVXNvdktzTm1HWHBSQ0FRRkJxb1BpenJlOXdaTUh1UURBSkZnZVFQRV8tU1AwYUVEN0J6ck02RDV4WVd3ajUtV1Y5VzRveTA1Ymd5d194d3V0ZjVLMWdQZ0t3U21tTFBpWVdsYUN4Ync0WFplS3lUQ2NpOVdjTHNUbjY4dzdKMGtHVEs3VlZKc0lHTF9jTWlxc1o5azZPdGQyNVY1NnpnYjBEOW1OeTB4TWhMTkY5UElQdXNLcWxiejhqM0VKZF91NTJoN2ZGbjlKRXJLV2RSd9IBnAJBVV95cUxNa2hfbWdkM1JNSi02ZS1mTGktdXBTUkZsUzc2bXZOZ3RmTzVqQ05oMFRaZFNXVTgtc1IwdFo3VGtKUVFLMjZUb0JsdE9TMUdZZlRzMHpGcUVaanVHTW5TT1lwNnZkM251V1lobU8wLUV1Q05fWEgyajFkaF9VNy1NcmlSc0NWMzMwVm1FQm91NGJYUGg0cWZscnpLMmxzYWhiN1pZOXV2SS0yZHYtaVJSMFFoODNzcGhCTXFVT2xKRjNMQjdRYXJpejY1MEh1MWd5bDQtNkZBdFlCY1VHRmRBd09Ha1hPay00RG9TZTZKbFpPek04Wm1HbjFEYVJCR0RUaW1UUUxnN0p4TGdOTjZWX1dpYXM2ZzR4Z2ZtdQ?oc=5",
-    "official_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQZVR1c2xPZTQwaFBzUnA1RE9SY2JmM0xndWRTMklXMlAyTjh4dlMzazNrWURkYk9oOTg5RGhXRmNPeURwMWpHVXNvdktzTm1HWHBSQ0FRRkJxb1BpenJlOXdaTUh1UURBSkZnZVFQRV8tU1AwYUVEN0J6ck02RDV4WVd3ajUtV1Y5VzRveTA1Ymd5d194d3V0ZjVLMWdQZ0t3U21tTFBpWVdsYUN4Ync0WFplS3lUQ2NpOVdjTHNUbjY4dzdKMGtHVEs3VlZKc0lHTF9jTWlxc1o5azZPdGQyNVY1NnpnYjBEOW1OeTB4TWhMTkY5UElQdXNLcWxiejhqM0VKZF91NTJoN2ZGbjlKRXJLV2RSd9IBnAJBVV95cUxNa2hfbWdkM1JNSi02ZS1mTGktdXBTUkZsUzc2bXZOZ3RmTzVqQ05oMFRaZFNXVTgtc1IwdFo3VGtKUVFLMjZUb0JsdE9TMUdZZlRzMHpGcUVaanVHTW5TT1lwNnZkM251V1lobU8wLUV1Q05fWEgyajFkaF9VNy1NcmlSc0NWMzMwVm1FQm91NGJYUGg0cWZscnpLMmxzYWhiN1pZOXV2SS0yZHYtaVJSMFFoODNzcGhCTXFVT2xKRjNMQjdRYXJpejY1MEh1MWd5bDQtNkZBdFlCY1VHRmRBd09Ha1hPay00RG9TZTZKbFpPek04Wm1HbjFEYVJCR0RUaW1UUUxnN0p4TGdOTjZWX1dpYXM2ZzR4Z2ZtdQ?oc=5",
-    "source_name": "AIIMS / PGIMER / JIPMER / NIMHANS Nursing",
-    "is_portal_tracker": false,
-    "is_automated": true,
-    "highlights": [
-      "Collected automatically from AIIMS / PGIMER / JIPMER / NIMHANS Nursing.",
-      "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal."
-    ],
-    "summary": "Jipmer wants Health Ministry to regionalise staff recruitment process, speed up establishment of organ transplant centre The Hindu"
+    "summary": "RRB Nursing Superintendent Exam Analysis 2026 25 Nov Shift 1 (OUT), Paper Review & Difficulty Level PW",
+    "fingerprint": "rrb:exam_date"
   }
 ]

@@ -27,6 +27,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+from dedup_utils import is_clean_nursing_job, story_fingerprint
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 HISTORY_FILE = DATA_DIR / "posted_history.json"
@@ -148,33 +150,48 @@ def main() -> int:
     base_url = (config.get("base_url") or "").rstrip("/")
     jobs = load_json("jobs.json", [])
     notes = load_json("notes.json", [])
-    history = load_json("posted_history.json", {"jobs": [], "notes": [], "last_posted_utc": None})
+    history = load_json("posted_history.json", {"jobs": [], "notes": [], "fingerprints": [], "last_posted_utc": None})
 
     posted_jobs = set(history.get("jobs", []))
     posted_notes = set(history.get("notes", []))
+    posted_fps = set(history.get("fingerprints", []))
 
     if args.seed_existing:
         history["jobs"] = sorted(posted_jobs | {j["id"] for j in jobs})
         history["notes"] = sorted(posted_notes | {n["id"] for n in notes})
+        history["fingerprints"] = sorted(posted_fps | {j.get("fingerprint") or story_fingerprint(j.get("title", "")) for j in jobs})
         history["last_posted_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         if not args.dry_run:
             save_json("posted_history.json", history)
-        print(f"Seeded posted_history.json ({len(history['jobs'])} jobs, {len(history['notes'])} notes marked sent).")
+        print(f"Seeded posted_history.json ({len(history['jobs'])} jobs, {len(history['fingerprints'])} fingerprints, {len(history['notes'])} notes marked sent).")
         return 0
 
-    new_jobs = sorted(
+    candidates_sorted = sorted(
         [j for j in jobs if j["id"] not in posted_jobs and j.get("status") != "Expired"],
         key=lambda x: (0 if (x.get("priority") or (x.get("state") or "").lower() == "west bengal") else 1, -(int((x.get("posted_date") or "0000-00-00")[:10].replace("-", "") or 0))),
     )
+    new_jobs = []
+    batch_fps = set(posted_fps)
+    for j in candidates_sorted:
+        if j.get("is_automated") and not is_clean_nursing_job(j.get("title", ""), j.get("summary", "")):
+            posted_jobs.add(j["id"])  # skip permanently so noise never retries
+            continue
+        fp = j.get("fingerprint") or story_fingerprint(j.get("title", ""))
+        if fp and not fp.startswith("generic:notice:") and fp in batch_fps:
+            posted_jobs.add(j["id"])  # mark duplicate as suppressed permanently
+            continue
+        new_jobs.append((j, fp))
+        if fp:
+            batch_fps.add(fp)
     new_notes = [n for n in notes if args.include_notes and n["id"] not in posted_notes]
 
-    pending: list[tuple[str, str, str, dict]] = []
-    for j in new_jobs:
+    pending: list[tuple[str, str, str, str, dict]] = []
+    for j, fp in new_jobs:
         text, markup = format_job_alert(j, base_url)
-        pending.append(("job", j["id"], text, markup))
+        pending.append(("job", j["id"], fp, text, markup))
     for n in new_notes:
         text, markup = format_note_alert(n, base_url)
-        pending.append(("note", n["id"], text, markup))
+        pending.append(("note", n["id"], "", text, markup))
 
     if not pending:
         print("No new notifications to post.")
@@ -192,9 +209,9 @@ def main() -> int:
         print("NOTE: TELEGRAM_CHAT_ID usually starts with '@' (public channel) or '-100' (private channel ID).", file=sys.stderr)
 
     sent_count = 0
-    for kind, item_id, text, markup in pending:
+    for kind, item_id, fp, text, markup in pending:
         if args.dry_run:
-            print(f"\n--- [DRY-RUN {kind.upper()}: {item_id}] ---\n{text}\nButtons: {markup}")
+            print(f"\n--- [DRY-RUN {kind.upper()}: {item_id} ({fp})] ---\n{text}\nButtons: {markup}")
             sent_count += 1
             continue
 
@@ -205,6 +222,8 @@ def main() -> int:
                 continue
             if kind == "job":
                 posted_jobs.add(item_id)
+                if fp:
+                    posted_fps.add(fp)
             else:
                 posted_notes.add(item_id)
             sent_count += 1
@@ -219,10 +238,12 @@ def main() -> int:
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
             print(f"WARN: Failed to post {item_id}: {exc}", file=sys.stderr)
 
-    if not args.dry_run and sent_count > 0:
+    if not args.dry_run and (sent_count > 0 or len(posted_jobs) > len(history.get("jobs", []))):
         history["jobs"] = sorted(posted_jobs)
         history["notes"] = sorted(posted_notes)
-        history["last_posted_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        history["fingerprints"] = sorted(posted_fps)
+        if sent_count > 0:
+            history["last_posted_utc"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         save_json("posted_history.json", history)
 
     print(f"Done: {sent_count} notification(s) {'previewed' if args.dry_run else 'posted to Telegram'}.")

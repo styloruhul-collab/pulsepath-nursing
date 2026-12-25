@@ -28,6 +28,8 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+from dedup_utils import is_clean_nursing_job, is_duplicate_story, story_fingerprint
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 USER_AGENT = "NursePrepDailyBot/1.0 (+https://github.com/)"
@@ -196,8 +198,9 @@ def main() -> int:
     log = load_json("automation_log.json")
 
     existing_urls = {j.get("official_url", "").strip().lower() for j in jobs}
-    existing_titles = {re.sub(r"\W+", "", j.get("title", "").lower()) for j in jobs}
-    existing_token_sets = [title_tokens(j.get("title", "")) for j in jobs]
+    existing_titles = [j.get("title", "") for j in jobs]
+    existing_norm = {re.sub(r"\W+", "", t.lower()) for t in existing_titles}
+    existing_fps = {j.get("fingerprint") or story_fingerprint(j.get("title", "")) for j in jobs}
 
     feeds_checked = 0
     new_jobs_added = 0
@@ -228,15 +231,14 @@ def main() -> int:
                 if added_from_feed >= max_items:
                     break
                 blob = f"{item['title']} {item['summary']}"
+                if not is_clean_nursing_job(item["title"], item["summary"], feed_type):
+                    continue
                 if not matches_keywords(blob, keywords, feed_type):
                     continue
 
                 norm_title = re.sub(r"\W+", "", item["title"].lower())
-                if (
-                    item["link"].lower() in existing_urls
-                    or norm_title in existing_titles
-                    or is_near_duplicate(item["title"], existing_token_sets)
-                ):
+                is_dup, fp = is_duplicate_story(item["title"], existing_titles, existing_fps)
+                if item["link"].lower() in existing_urls or norm_title in existing_norm or is_dup:
                     continue
 
                 digest = hashlib.sha1(item["link"].encode("utf-8")).hexdigest()[:8]
@@ -282,10 +284,12 @@ def main() -> int:
                         "Always verify exact eligibility, dates, and official PDF on the hiring body's own portal.",
                     ],
                     "summary": clean_summary,
+                    "fingerprint": fp,
                 })
                 existing_urls.add(item["link"].lower())
-                existing_titles.add(norm_title)
-                existing_token_sets.append(title_tokens(item["title"]))
+                existing_norm.add(norm_title)
+                existing_titles.append(item["title"])
+                existing_fps.add(fp)
                 new_jobs_added += 1
                 added_from_feed += 1
 

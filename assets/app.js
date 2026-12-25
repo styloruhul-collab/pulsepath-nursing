@@ -361,7 +361,7 @@
         card.className = "quiz-card";
         card.innerHTML = `<div class="card-top" style="margin-bottom:10px;">
           <span class="badge badge-teal">${escapeHtml(item.subject)}</span>
-          <span class="badge ${item.published ? 'badge-open' : 'badge-violet'}">${item.published ? 'Published' : '30-Day Bank'} · Q${qNum + 1}/${pool.length}</span>
+          <span class="badge badge-neutral">Q${qNum + 1} of ${pool.length}</span>
         </div>`;
 
         const qTitle = document.createElement("p");

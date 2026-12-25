@@ -127,9 +127,9 @@ def build_lookup_index(prefix: str, jobs: list, notes: list, queue: list, books:
         })
     for q in queue[:20]:
         items.append({
-            "kind": "30-Day Quiz",
+            "kind": "Quiz",
             "title": q["title"],
-            "sub": f"Queued daily note · Practice its MCQ now in Quiz",
+            "sub": "Practice MCQs & rationales in Quiz",
             "url": f"{prefix}quiz/index.html",
         })
     for b in books:
@@ -201,7 +201,7 @@ def layout(
     index_script = f"<script>window.PULSEPATH_INDEX = {json.dumps(lookup_index, ensure_ascii=False)};</script>"
 
     tg_url = (config.get("social", {}).get("telegram") or "").strip()
-    tg_live_link = f' · <a href="{esc(tg_url)}" target="_blank" rel="noopener noreferrer">Join Telegram Alerts ↗</a>' if tg_url else ""
+    tg_live_link = f'<a href="{esc(tg_url)}" target="_blank" rel="noopener noreferrer">Join Telegram Alerts ↗</a> · ' if tg_url else ""
     tg_footer_item = f'<li><a href="{esc(tg_url)}" target="_blank" rel="noopener noreferrer">Telegram Job Alerts ↗</a></li>' if tg_url else ""
 
     return f"""<!DOCTYPE html>
@@ -231,8 +231,8 @@ def layout(
 
   <div class="live-bar">
     <div class="container live-bar-inner">
-      <div><span class="live-dot" aria-hidden="true"></span>Auto-Sync Active: <strong>{esc(last_run)}</strong> · {esc(schedule_label)}</div>
-      <div><a href="{prefix}feed.xml">RSS Feed</a>{tg_live_link} · <a href="{prefix}about/index.html#disclaimer">Verify Official PDFs</a></div>
+      <div><span class="live-dot" aria-hidden="true"></span>Updated: <strong>{esc(last_run)}</strong></div>
+      <div>{tg_live_link}<a href="{prefix}about/index.html#disclaimer">Official Portal Notice</a></div>
     </div>
   </div>
 
@@ -285,23 +285,23 @@ def layout(
           <ul class="footer-links">
             <li><a href="{prefix}jobs/index.html">State & Govt Jobs</a></li>
             <li><a href="{prefix}notes/index.html">Daily Exam Notes</a></li>
-            <li><a href="{prefix}quiz/index.html">30-Day MCQ Bank</a></li>
-            <li><a href="{prefix}books/index.html">In-Site PDF Handbooks</a></li>
+            <li><a href="{prefix}quiz/index.html">Practice MCQs</a></li>
+            <li><a href="{prefix}books/index.html">PDF Handbooks</a></li>
             {tg_footer_item}
           </ul>
         </div>
         <div>
           <h4>Trust & Legal</h4>
           <ul class="footer-links">
-            <li><a href="{prefix}about/index.html">About & Automation Log</a></li>
-            <li><a href="{prefix}about/index.html#editorial">Editorial Policy</a></li>
+            <li><a href="{prefix}about/index.html">About Us</a></li>
+            <li><a href="{prefix}about/index.html#editorial">Editorial Standards</a></li>
             <li><a href="{prefix}about/index.html#privacy">Privacy Policy</a></li>
             <li><a href="{prefix}about/index.html#disclaimer">Medical & Jobs Disclaimer</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© {datetime.now(timezone.utc).year} {esc(site_name)}. Original brand & open-access study content.</span>
+        <span>© {datetime.now(timezone.utc).year} {esc(site_name)}. All rights reserved.</span>
         <span>Always verify final dates & PDFs on official government portals.</span>
       </div>
     </div>
@@ -425,7 +425,7 @@ def render_book_card(book: dict, config: dict, prefix: str) -> str:
     is_local_pdf = atype == "local_pdf"
     is_free = atype in ("free_open", "local_pdf")
     badge_cls = "badge-open" if is_local_pdf else ("badge-teal" if is_free else "badge-indigo")
-    badge_lbl = "Open PDF Inside Site" if is_local_pdf else ("Free Open Access" if is_free else "Recommended Print")
+    badge_lbl = "Free PDF" if is_local_pdf else ("Free Open Access" if is_free else "Recommended Print")
     tags = "".join(f'<span class="tag">{esc(t)}</span>' for t in book.get("exam_tags", [])[:4])
     cat_attr = "local_pdf" if is_local_pdf else ("free" if is_free else "recommended")
     search_blob = " ".join([
@@ -481,11 +481,11 @@ def build_home(config, log, jobs, notes, queue, books, sources, all_mcqs, lookup
         <div class="holo-stage" data-holo-stage>
           <div class="holo-orbit" aria-hidden="true"></div>
           <div class="holo-deck" data-holo-deck>
-            <div class="holo-chip holo-chip-1">⚡ {len(queue)}-Day Auto Queue</div>
-            <div class="holo-chip holo-chip-2">📄 {pdf_count} In-Site PDFs Ready</div>
+            <div class="holo-chip holo-chip-1">📚 Daily Exam Prep</div>
+            <div class="holo-chip holo-chip-2">📄 {pdf_count} Free PDF Handbooks</div>
             <div class="spotlight-card">
               <div class="spotlight-label">
-                <span>Today's AI-Organized Note</span>
+                <span>Today's High-Yield Note</span>
                 <span class="badge badge-teal">{esc(featured_note['subject'])}</span>
               </div>
               <h2><a style="color:var(--ink);" href="notes/{esc(featured_note['slug'])}.html">{esc(featured_note['title'])}</a></h2>
@@ -521,13 +521,13 @@ def build_home(config, log, jobs, notes, queue, books, sources, all_mcqs, lookup
       <div class="container">
         <div class="hero-grid">
           <div>
-            <span class="eyebrow">Next-Gen Automated Nursing Portal</span>
-            <h1>Master <span class="grad-text">Nursing Jobs, Exam Notes & PDFs</span> on One Smart Hub</h1>
-            <p class="lead">Track permanent, contractual & semi-government nursing jobs across Indian states with official PDF & apply links. Study high-yield daily NORCET/CHO/GNM notes and open legal nursing handbooks right inside your browser.</p>
+            <span class="eyebrow">India's Daily Nursing Career & Exam Hub</span>
+            <h1>Master <span class="grad-text">Nursing Jobs, Exam Notes & PDFs</span> in One Place</h1>
+            <p class="lead">Browse permanent, contractual & semi-government nursing jobs across Indian states with official notice and apply links. Revise high-yield NORCET, CHO & GNM notes and read free nursing PDF handbooks directly on your device.</p>
             <div class="btn-row">
-              <a class="btn btn-primary" href="jobs/index.html">Explore {len(jobs)} Job Trackers</a>
-              <a class="btn btn-secondary" href="books/index.html">Open PDF Library</a>
-              <a class="btn btn-violet" href="quiz/index.html">Practice {len(all_mcqs)} MCQs</a>
+              <a class="btn btn-primary" href="jobs/index.html">Browse Nursing Jobs</a>
+              <a class="btn btn-secondary" href="books/index.html">PDF Handbooks</a>
+              <a class="btn btn-violet" href="quiz/index.html">Practice MCQs</a>
               {tg_hero_btn}
             </div>
           </div>
@@ -537,19 +537,19 @@ def build_home(config, log, jobs, notes, queue, books, sources, all_mcqs, lookup
         <div class="stat-strip">
           <div class="stat-box">
             <div class="stat-value">{len(jobs)}</div>
-            <div class="stat-label">Govt / Contractual / Semi-Govt</div>
+            <div class="stat-label">Jobs & Official Trackers</div>
           </div>
           <div class="stat-box">
-            <div class="stat-value">{len(notes) + len(queue)}</div>
-            <div class="stat-label">Notes (Live + 30-Day Queue)</div>
+            <div class="stat-value">{len(notes)}</div>
+            <div class="stat-label">Study Notes</div>
           </div>
           <div class="stat-box">
             <div class="stat-value">{len(all_mcqs)}</div>
-            <div class="stat-label">Interactive Practice MCQs</div>
+            <div class="stat-label">Practice MCQs</div>
           </div>
           <div class="stat-box">
             <div class="stat-value">{pdf_count}</div>
-            <div class="stat-label">Free In-Browser PDFs</div>
+            <div class="stat-label">Free PDF Handbooks</div>
           </div>
         </div>
       </div>
@@ -575,8 +575,8 @@ def build_home(config, log, jobs, notes, queue, books, sources, all_mcqs, lookup
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Free Open-Access PDF Handbooks (Open Inside Site)</h2>
-            <p>Tap any PulsePath original handbook to read, zoom, print, or download directly inside your browser.</p>
+            <h2>Free Nursing PDF Handbooks</h2>
+            <p>Read, zoom, print, or download PulsePath study handbooks right inside your browser.</p>
           </div>
           <a class="btn btn-secondary btn-sm" href="books/index.html">Full Library →</a>
         </div>
@@ -683,7 +683,7 @@ def build_jobs(config, log, jobs, sources, lookup_index):
         </div>
 
         <div class="notice-box" style="margin-top:26px;">
-          <strong>Official Verification Guarantee:</strong> Every tracker links directly to the hiring body's real notification archive and apply portal. {esc(config['site_name'])} never hosts fabricated vacancy counts or fake PDF downloads.
+          <strong>Applicant Notice:</strong> Always verify final eligibility, application fees, and closing dates on the hiring authority's official notification PDF before applying.
         </div>
       </div>
     </section>
@@ -832,8 +832,8 @@ def build_notes(config, log, notes, queue, lookup_index):
     <section class="page-banner">
       <div class="container">
         <div class="breadcrumb"><a href="../index.html">Home</a> / <span>Daily Notes</span></div>
-        <h1>Daily Nursing Notes & 30-Day Auto-Publish Roadmap</h1>
-        <p>{len(notes)} published high-yield notes + <strong>{len(queue)} queued topics</strong> scheduled to publish automatically one per day at 7:00 AM IST for NORCET, CHO, ESIC, RRB & GNM prep.</p>
+        <h1>Daily Nursing Exam Notes</h1>
+        <p>Concise, high-yield revision notes with clinical tables, memory hooks, and self-test MCQs for NORCET, CHO, ESIC, RRB & GNM preparation.</p>
       </div>
     </section>
 
@@ -850,24 +850,6 @@ def build_notes(config, log, notes, queue, lookup_index):
         </div>
       </div>
     </section>
-
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <h2>Upcoming Automated Queue ({len(queue)} Days Ready)</h2>
-            <p>Want to practice their MCQs right now? Jump straight to the <a href="../quiz/index.html">Full Quiz Bank</a> or open the <a href="../books/index.html">Open PDF Handbooks</a>.</p>
-          </div>
-          <a class="btn btn-primary btn-sm" href="../quiz/index.html">Practice All MCQs →</a>
-        </div>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead><tr><th>Queue</th><th>Topic</th><th>Subject</th><th>Quiz</th></tr></thead>
-            <tbody>{upcoming_rows}</tbody>
-          </table>
-        </div>
-      </div>
-    </section>
     """
 
     write_file(
@@ -875,7 +857,7 @@ def build_notes(config, log, notes, queue, lookup_index):
         layout(
             config=config,
             log=log,
-            title="Daily Nursing Notes & 30-Day Exam Queue",
+            title="Daily Nursing Notes — Exam Revision",
             description="Daily high-yield nursing exam notes with tables, mnemonics, and MCQs covering NORCET, CHO, ESIC, RRB & GNM.",
             prefix="../",
             active_nav="notes",
@@ -1031,8 +1013,8 @@ def build_quiz(config, log, all_mcqs, lookup_index):
     <section class="page-banner">
       <div class="container">
         <div class="breadcrumb"><a href="../index.html">Home</a> / <span>Quiz</span></div>
-        <h1>Nursing MCQ Practice Engine ({len(all_mcqs)} Questions)</h1>
-        <p>Drill MCQs from both published daily notes ({pub_count}) and the full upcoming 30-day NORCET/CHO/GNM queue — with instant rationales.</p>
+        <h1>Nursing MCQ Practice Quiz</h1>
+        <p>Practice {len(all_mcqs)} high-yield exam MCQs with instant clinical rationales across Fundamentals, Medical-Surgical, Pharmacology, OBG, Pediatrics & Community Health.</p>
       </div>
     </section>
 
@@ -1044,8 +1026,8 @@ def build_quiz(config, log, all_mcqs, lookup_index):
             <span data-quiz-progress>0 answered</span>
           </div>
           <div class="btn-row" style="gap:7px;">
-            <button class="pill active" type="button" data-quiz-bank="all">Full Bank ({len(all_mcqs)})</button>
-            <button class="pill" type="button" data-quiz-bank="published">Published ({pub_count})</button>
+            <button class="pill active" type="button" data-quiz-bank="all">All Questions ({len(all_mcqs)})</button>
+            <button class="pill" type="button" data-quiz-bank="published">Quick Set ({pub_count})</button>
             <button class="btn btn-secondary btn-sm" type="button" data-quiz-reset>Restart</button>
           </div>
         </div>
@@ -1084,8 +1066,8 @@ def build_books(config, log, books, lookup_index):
     <section class="page-banner">
       <div class="container">
         <div class="breadcrumb"><a href="../index.html">Home</a> / <span>PDF Books</span></div>
-        <h1>Nursing PDF Handbooks & Legal Open Library</h1>
-        <p>Read and download <strong>4 original PulsePath nursing handbooks directly inside this website</strong> via the built-in PDF viewer, browse official free OpenStax/WHO/CDC resources, or grab recommended commercial print textbooks legally.</p>
+        <h1>Nursing Books & Free PDF Handbooks</h1>
+        <p>Read and download free PulsePath study handbooks right in your browser, explore official WHO, CDC & OpenStax manuals, or browse recommended standard textbooks.</p>
       </div>
     </section>
 
@@ -1095,8 +1077,8 @@ def build_books(config, log, books, lookup_index):
           <input class="search-input" id="books-search" name="books-search" type="search" placeholder="Search PDF handbooks, Saunders, Target High, PR Yadav, OpenStax..." data-search-input aria-label="Search books">
           <div class="filter-pills">
             <button class="pill active" type="button" data-filter-pill="all">All ({len(books)})</button>
-            <button class="pill" type="button" data-filter-pill="local_pdf">Open PDF Inside Site</button>
-            <button class="pill" type="button" data-filter-pill="free">Free Official</button>
+            <button class="pill" type="button" data-filter-pill="local_pdf">Free PDFs</button>
+            <button class="pill" type="button" data-filter-pill="free">Official Open</button>
             <button class="pill" type="button" data-filter-pill="recommended">Print Textbooks</button>
             <button class="pill" type="button" data-filter-pill="saved">Saved (<span data-saved-count>0</span>)</button>
           </div>
@@ -1108,7 +1090,7 @@ def build_books(config, log, books, lookup_index):
         </div>
 
         <div class="notice-box" style="margin-top:26px;">
-          <strong>Copyright & Transparency Notice:</strong> We only host PDFs that we legally own and create (the 4 PulsePath Open-Access Handbooks). Commercial copyrighted textbooks (Saunders, Target High, PR Yadav, Brunner & Suddarth's, Park's, DC Dutta) are linked legally to official storefronts — zero pirated PDFs.
+          <strong>Note:</strong> Commercial textbook links direct to official storefronts. Free handbooks and open manuals link directly to PulsePath PDFs, OpenStax, WHO, and CDC.
         </div>
       </div>
     </section>
@@ -1148,7 +1130,7 @@ def build_about(config, log, lookup_index):
       <div class="container">
         <div class="breadcrumb"><a href="../index.html">Home</a> / <span>About & Policies</span></div>
         <h1>About {esc(config['site_name'])}</h1>
-        <p>Built for speed, transparency, legal compliance, and daily automated value for nursing students across India.</p>
+        <p>A clear, dependable resource built for nursing students and registered nurses across India.</p>
       </div>
     </section>
 
@@ -1157,28 +1139,20 @@ def build_about(config, log, lookup_index):
         <div class="article-layout">
           <div class="article-body">
             <h2 style="margin-top:0;">Our Mission</h2>
-            <p class="article-prose">{esc(config['site_name'])} combines <strong>state-wise permanent, contractual & semi-government nursing job trackers</strong>, a <strong>30-day automated exam notes & MCQ pipeline</strong>, and <strong>legally free in-browser nursing PDF handbooks</strong> — running cleanly on zero-bloat static infrastructure.</p>
+            <p class="article-prose">{esc(config['site_name'])} brings together <strong>state-wise permanent, contractual & semi-government nursing job updates</strong>, <strong>high-yield daily exam notes with MCQs</strong>, and <strong>free downloadable PDF study handbooks</strong> in one fast, distraction-free website.</p>
 
-            <h2 id="editorial">Editorial & Copyright Policy</h2>
+            <h2 id="editorial">Editorial Standards</h2>
             <ul class="key-points">
-              <li>Daily GitHub Actions workflows check configured public RSS feeds and rotate one vetted exam-prep note per day.</li>
-              <li>Every job tracker links directly to the hiring authority's official PDF notification archive and application portal.</li>
-              <li>All hosted PDFs are original PulsePath open-access compilations. We never host pirated commercial textbooks.</li>
+              <li>Every recruitment listing links directly to the hiring authority's official portal or original news source for verification.</li>
+              <li>Study notes and MCQ rationales focus on standard NORCET, ESIC, RRB, NHM, CHO, and GNM exam topics.</li>
+              <li>We share only original open-access PDF handbooks and legitimate official publisher resources.</li>
             </ul>
 
             <h2 id="disclaimer">Medical & Jobs Disclaimer</h2>
-            <p class="article-prose">Study notes, MCQs, and handbooks are strictly for educational exam preparation and do not replace clinical judgment, institutional protocols, or physician orders. {esc(config['site_name'])} is an independent portal not affiliated with AIIMS, ESIC, RRB, NHM, PGIMER, JIPMER, NIMHANS, or INC.</p>
+            <p class="article-prose">Study notes, MCQs, and handbooks are strictly for educational exam preparation and do not replace clinical judgment, institutional protocols, or physician orders. {esc(config['site_name'])} is an independent educational portal not affiliated with AIIMS, ESIC, RRB, NHM, PGIMER, JIPMER, NIMHANS, or INC.</p>
 
             <h2 id="privacy">Privacy Policy</h2>
-            <p class="article-prose">No login or server database is required. Theme preference and saved bookmarks stay locally in your browser's <code>localStorage</code>. If display ads (e.g., Google AdSense) are enabled later, standard cookie disclosures will be updated here.</p>
-
-            <h2>Recent Automation Log</h2>
-            <div class="table-wrap">
-              <table class="data-table">
-                <thead><tr><th>Date</th><th>Status</th><th>Summary</th></tr></thead>
-                <tbody>{history_rows}</tbody>
-              </table>
-            </div>
+            <p class="article-prose">No login or server account is required. Theme preference and saved bookmarks stay locally in your browser's <code>localStorage</code>. If display ads (such as Google AdSense) are enabled later, standard cookie disclosures will be updated on this page.</p>
           </div>
 
           <aside class="sidebar-col">

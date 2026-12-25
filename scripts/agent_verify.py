@@ -20,6 +20,8 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
 
+from dedup_utils import is_clean_nursing_job, is_duplicate_story, story_fingerprint
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 USER_AGENT = "PulsePathVerifyAgent/1.0 (+https://pulsepath-nursing.netlify.app)"
@@ -128,7 +130,8 @@ def main() -> int:
     existing_urls = {j.get("official_url", "").lower() for j in jobs} | {
         j.get("notification_pdf_url", "").lower() for j in jobs
     }
-    existing_sets = [title_tokens(j.get("title", "")) for j in jobs]
+    existing_titles = [j.get("title", "") for j in jobs]
+    existing_fps = {j.get("fingerprint") or story_fingerprint(j.get("title", "")) for j in jobs}
 
     promoted = 0
     rejected = 0
@@ -140,12 +143,13 @@ def main() -> int:
         url = (cand.get("url") or "").strip()
         low_title = title.lower()
 
-        if any(bad in low_title for bad in NOISE_MARKERS):
+        if not is_clean_nursing_job(title, "", "job_news"):
             rejected += 1
-            audit_items.append({"title": title[:90], "result": "rejected_noise", "score": 0})
+            audit_items.append({"title": title[:90], "result": "rejected_non_nursing_or_noise", "score": 0})
             continue
 
-        if url.lower() in existing_urls or is_duplicate(title, existing_sets):
+        is_dup, fp = is_duplicate_story(title, existing_titles, existing_fps)
+        if url.lower() in existing_urls or is_dup:
             rejected += 1
             audit_items.append({"title": title[:90], "result": "rejected_duplicate", "score": 0})
             continue
@@ -211,9 +215,11 @@ def main() -> int:
                     "Always confirm final eligibility and closing date inside the full official advertisement.",
                 ],
                 "summary": f"[{verified_label} · {score}/100] {title}. Verified directly from {cand.get('source_name', source_tier)}.",
+                "fingerprint": fp,
             })
             existing_urls.add(url.lower())
-            existing_sets.append(title_tokens(title))
+            existing_titles.append(title)
+            existing_fps.add(fp)
             promoted += 1
             audit_items.append({"title": title[:90], "result": f"promoted ({verified_label})", "score": score})
         else:

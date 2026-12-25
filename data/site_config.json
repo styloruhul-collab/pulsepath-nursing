@@ -1,8 +1,8 @@
 {
   "site_name": "PulsePath",
-  "site_subtitle": "Nursing AI Hub",
-  "tagline": "AI-organized nursing job alerts, 30-day exam prep notes, interactive MCQs & open-access PDF handbooks — updated daily.",
-  "description": "PulsePath is a modern daily nursing platform covering permanent, contractual & semi-government nursing jobs across Indian states, NORCET/CHO/GNM exam notes, interactive MCQs, and legal in-browser nursing PDF handbooks.",
+  "site_subtitle": "Nursing Hub",
+  "tagline": "Official nursing job alerts, daily exam prep notes, interactive MCQs & free PDF handbooks.",
+  "description": "PulsePath is a free daily nursing portal covering permanent, contractual & semi-government nursing jobs across Indian states, NORCET/CHO/GNM exam notes, interactive MCQs, and downloadable nursing PDF handbooks.",
   "base_url": "https://pulsepath-nursing.netlify.app",
   "language": "en-IN",
   "contact_email": "hello@example.com",
@@ -22,7 +22,7 @@
     "amazon_affiliate_tag": ""
   },
   "automation": {
-    "schedule_label": "Daily at 7:00 AM IST (01:30 UTC)",
+    "schedule_label": "Updated daily",
     "max_auto_jobs_kept": 80,
     "publish_one_note_per_day": true
   }
