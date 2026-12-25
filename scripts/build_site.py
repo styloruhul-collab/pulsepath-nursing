@@ -373,6 +373,8 @@ def render_job_card(job: dict, prefix: str) -> str:
         job.get("location", ""),
         job.get("qualification", ""),
     ])
+    is_direct_pdf = ".pdf" in (pdf_url or "").lower()
+    pdf_btn_label = "Official PDF ↗" if is_direct_pdf else ("Official Notices ↗" if job.get("is_portal_tracker") else "Read Notice ↗")
     is_wb = bool(job.get("priority")) or state.lower() == "west bengal"
     wb_badge = '<span class="badge badge-warn">⭐ WB Priority</span>' if is_wb else ""
     cat_attr = f"{emp} {job.get('category', '')} {'west-bengal wb-priority' if is_wb else ''}".lower()
@@ -392,7 +394,7 @@ def render_job_card(job: dict, prefix: str) -> str:
       <div class="card-footer">
         <div class="btn-row" style="gap:6px;">
           <a class="btn btn-primary btn-sm" href="{esc(apply_url)}" target="_blank" rel="noopener noreferrer">Apply ↗</a>
-          <a class="btn btn-violet btn-sm" href="{esc(pdf_url)}" target="_blank" rel="noopener noreferrer">Official PDF ↗</a>
+          <a class="btn btn-violet btn-sm" href="{esc(pdf_url)}" target="_blank" rel="noopener noreferrer">{pdf_btn_label}</a>
           <a class="btn btn-ghost btn-sm" href="{prefix}jobs/{esc(job['slug'])}.html">Details</a>
         </div>
         <button class="bookmark-btn" type="button" data-bookmark="job-{esc(job['id'])}">☆ Save</button>
@@ -775,7 +777,7 @@ def build_jobs(config, log, jobs, sources, lookup_index):
 
                 <div class="btn-row" style="margin:20px 0;">
                   <a class="btn btn-primary" href="{esc(apply_url)}" target="_blank" rel="noopener noreferrer">Apply Online Portal ↗</a>
-                  <a class="btn btn-violet" href="{esc(pdf_url)}" target="_blank" rel="noopener noreferrer">Official Notice / PDF Archive ↗</a>
+                  <a class="btn btn-violet" href="{esc(pdf_url)}" target="_blank" rel="noopener noreferrer">{"Official PDF ↗" if ".pdf" in (pdf_url or "").lower() else ("Official Notices Archive ↗" if job.get("is_portal_tracker") else "Read Source Notice ↗")}</a>
                   <button class="btn btn-secondary" type="button" data-copy-link>Copy Link</button>
                   <button class="bookmark-btn" type="button" data-bookmark="job-{esc(job['id'])}">☆ Save</button>
                 </div>

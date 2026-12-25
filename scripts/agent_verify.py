@@ -98,19 +98,46 @@ def domain_trust_score(url: str) -> tuple[int, str]:
     return 15, "Unverified Secondary"
 
 
-def check_link_health(url: str, timeout: int = 8) -> tuple[str, bool]:
-    """Safe HEAD check with lightweight fallback; never raises."""
+def check_link_health(url: str, timeout: int = 8) -> tuple[str, bool, str | None]:
+    """Safe HEAD check; for HTML pages, also attempts to extract a direct official .pdf URL."""
+    direct_pdf: str | None = url if ".pdf" in url.lower() else None
     try:
         req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": USER_AGENT})
         with urllib.request.urlopen(req, timeout=timeout, context=ssl.create_default_context()) as resp:
             ctype = (resp.headers.get("Content-Type") or "").lower()
-            return f"http_{resp.status}", ("pdf" in ctype or ".pdf" in url.lower())
+            is_pdf = "pdf" in ctype or ".pdf" in url.lower()
+            if is_pdf:
+                direct_pdf = resp.geturl()
+            return f"http_{resp.status}", is_pdf, direct_pdf
     except urllib.error.HTTPError as exc:
         if exc.code in (401, 403, 405):
-            return f"guarded_{exc.code}", (".pdf" in url.lower())
-        return f"http_{exc.code}", False
+            return f"guarded_{exc.code}", (".pdf" in url.lower()), direct_pdf
+        return f"http_{exc.code}", False, None
     except Exception:
-        return "unreachable", False
+        return "unreachable", False, None
+
+
+def try_extract_official_pdf(page_url: str, timeout: int = 8) -> str | None:
+    """Best-effort: inspect a news/notice HTML page for a direct .gov.in/.nic.in/.ac.in/.edu.in PDF link."""
+    if ".pdf" in page_url.lower():
+        return page_url
+    try:
+        req = urllib.request.Request(page_url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
+        with urllib.request.urlopen(req, timeout=timeout, context=ssl.create_default_context()) as resp:
+            ctype = (resp.headers.get("Content-Type") or "").lower()
+            if "pdf" in ctype:
+                return resp.geturl()
+            if "html" not in ctype:
+                return None
+            raw = resp.read(300_000).decode("utf-8", "replace")
+        matches = re.findall(r'href=["\'](https?://[^"\']+\.pdf(?:\?[^"\']*)?)["\']', raw, flags=re.IGNORECASE)
+        for m in matches:
+            host = (urlparse(m).hostname or "").lower()
+            if any(host.endswith(d) or d in host for d in OFFICIAL_DOMAINS):
+                return m
+        return None
+    except Exception:
+        return None
 
 
 def main() -> int:
@@ -157,7 +184,12 @@ def main() -> int:
         score, source_tier = domain_trust_score(url)
         is_fake_alert = any(m in low_title for m in FAKE_NOTICE_MARKERS)
 
-        health, is_pdf = check_link_health(url)
+        health, is_pdf, direct_pdf = check_link_health(url)
+        if not direct_pdf and not is_fake_alert:
+            found_pdf = try_extract_official_pdf(url)
+            if found_pdf:
+                direct_pdf = found_pdf
+                is_pdf = True
         if health.startswith("http_2") or health.startswith("http_3"):
             score += 20
         elif health.startswith("guarded_"):
@@ -199,7 +231,7 @@ def main() -> int:
                 "posted_date": cand.get("discovered_date") or today_str,
                 "last_date": review_end,
                 "status": "Open",
-                "notification_pdf_url": url,
+                "notification_pdf_url": direct_pdf or url,
                 "apply_url": cand.get("source_portal_url") or url,
                 "official_url": url,
                 "source_name": cand.get("source_name", source_tier),

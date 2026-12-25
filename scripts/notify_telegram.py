@@ -112,7 +112,8 @@ def format_job_alert(job: dict, base_url: str) -> tuple[str, dict]:
     if apply_url.startswith(("https://", "http://")) and len(apply_url) <= 200:
         row1.append({"text": "Apply Online ↗", "url": apply_url})
     if pdf_url.startswith(("https://", "http://")) and pdf_url != apply_url and len(pdf_url) <= 200:
-        row1.append({"text": "Official PDF ↗", "url": pdf_url})
+        btn_lbl = "Official PDF ↗" if ".pdf" in pdf_url.lower() else "Official Notices ↗"
+        row1.append({"text": btn_lbl, "url": pdf_url})
     if row1:
         buttons.append(row1)
     if page_url.startswith(("https://", "http://")) and len(page_url) <= 200:
