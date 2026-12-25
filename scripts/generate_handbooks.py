@@ -351,6 +351,57 @@ def main():
         ],
         lookup,
     )
+    build_handbook(
+        "pulsepath-mental-health-handbook.pdf",
+        "Mental Health & Psychiatric Nursing",
+        "PulsePath Study Series | Vol. 5 | Therapeutic Comm & Psych Pharmacology",
+        [
+            "day09-therapeutic-communication-psych",
+            "day25-mood-stabilizers-lithium",
+            "day30-nursing-research-management-basics",
+            "day16-preeclampsia-eclampsia-care",
+        ],
+        lookup,
+    )
+    build_handbook(
+        "pulsepath-anatomy-physiology-handbook.pdf",
+        "Anatomy & Physiology Quick Atlas",
+        "PulsePath Study Series | Vol. 6 | Cranial Nerves, Heart & Body Systems",
+        [
+            "day14-cranial-nerves-assessment",
+            "day26-blood-flow-heart-valves",
+            "day15-chest-tube-water-seal",
+            "day27-icp-cushings-triad",
+        ],
+        lookup,
+    )
+    build_handbook(
+        "pulsepath-fundamentals-nutrition-handbook.pdf",
+        "Fundamentals, Procedures & Nutrition",
+        "PulsePath Study Series | Vol. 7 | Positions, Wounds, Transfusion & Vitamins",
+        [
+            "day21-positions-in-nursing-procedures",
+            "day24-pressure-injury-stages",
+            "day13-blood-transfusion-reactions",
+            "day18-vitamin-deficiencies-nutrition",
+            "day06-iv-drip-rate-calculations",
+            "day20-cpr-bls-adult-child-ratios",
+        ],
+        lookup,
+    )
+    build_handbook(
+        "pulsepath-research-epidemiology-handbook.pdf",
+        "Research, Ethics & Public Health",
+        "PulsePath Study Series | Vol. 8 | CHO / B.Sc / M.Sc / NORCET Quick Guide",
+        [
+            "day30-nursing-research-management-basics",
+            "day22-epidemiology-incidence-prevalence",
+            "day12-national-health-programs-india",
+            "day04-bmw-color-coding-india",
+            "day07-isolation-precautions-ppe",
+        ],
+        lookup,
+    )
 
 
 if __name__ == "__main__":
