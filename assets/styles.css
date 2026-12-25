@@ -947,6 +947,55 @@ table.data-table tr:last-child td { border-bottom: none; }
   grid-column: 1 / -1;
 }
 
+/* Healthcare Clinical Tools */
+.tool-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(14px);
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.tool-card h3 { margin: 0; font-size: 1.08rem; letter-spacing: -0.015em; }
+.tool-card p.tool-desc { margin: 0; font-size: 0.85rem; color: var(--ink-soft); }
+.tool-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.tool-row-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.tool-field { display: grid; gap: 4px; }
+.tool-field label { font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-muted); }
+.tool-input, .tool-select {
+  width: 100%;
+  padding: 9px 11px;
+  border-radius: 9px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elev);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+.tool-input:focus, .tool-select:focus {
+  outline: none;
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(20, 226, 200, 0.14);
+}
+.tool-result {
+  margin-top: auto;
+  padding: 12px 14px;
+  border-radius: 11px;
+  background: var(--surface-tint);
+  border: 1px solid var(--border-strong);
+  border-left: 3px solid var(--teal);
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+.tool-result strong { color: var(--teal); font-size: 1.04rem; }
+.tool-result small { display: block; color: var(--ink-soft); font-size: 0.79rem; margin-top: 3px; }
+@media (max-width: 600px) {
+  .tool-row, .tool-row-3 { grid-template-columns: 1fr; }
+}
+
 /* Built-in PDF Viewer Modal & Smart Lookup Modal */
 .modal-backdrop {
   position: fixed;

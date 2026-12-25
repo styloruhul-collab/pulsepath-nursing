@@ -428,4 +428,154 @@
     if (resetBtn) resetBtn.addEventListener("click", renderQuiz);
     renderQuiz();
   }
+
+  // Healthcare Clinical Calculators (/tools/)
+  if (document.querySelector("[data-tools-app]")) {
+    const val = (id) => parseFloat(document.getElementById(id)?.value || "");
+    const setOut = (id, html) => {
+      const el = document.getElementById(id);
+      if (el) el.innerHTML = html;
+    };
+
+    // 1. IV Drip Rate
+    const calcIV = () => {
+      const vol = val("iv-vol"), hrs = val("iv-hrs"), drop = val("iv-drop");
+      if (!(vol > 0 && hrs > 0 && drop > 0)) { setOut("iv-out", "Enter positive volume, hours, and drop factor."); return; }
+      const mlHr = vol / hrs;
+      const gttMin = (vol * drop) / (hrs * 60);
+      setOut("iv-out", `<strong>${Math.round(gttMin)} gtt/min</strong> · ${mlHr.toFixed(1)} mL/hr<small>Exact: ${gttMin.toFixed(2)} drops/min (${drop} gtt/mL set)</small>`);
+    };
+    ["iv-vol", "iv-hrs", "iv-drop"].forEach((id) => document.getElementById(id)?.addEventListener("input", calcIV));
+    calcIV();
+
+    // 2. Drug Dosage
+    const calcDose = () => {
+      const d = val("dose-desired"), h = val("dose-have"), v = val("dose-vol");
+      if (!(d > 0 && h > 0 && v > 0)) { setOut("dose-out", "Enter positive values in matching units (e.g. all mg)."); return; }
+      const res = (d / h) * v;
+      setOut("dose-out", `<strong>${res.toFixed(2)} unit(s) / mL</strong><small>Formula: (Desired ${d} ÷ Have ${h}) × Volume ${v}. Double-check units match.</small>`);
+    };
+    ["dose-desired", "dose-have", "dose-vol"].forEach((id) => document.getElementById(id)?.addEventListener("input", calcDose));
+    calcDose();
+
+    // 3. BMI & Ideal Body Weight (Devine)
+    const calcBMI = () => {
+      const wt = val("bmi-wt"), htCm = val("bmi-ht");
+      const sex = document.getElementById("bmi-sex")?.value || "male";
+      if (!(wt > 0 && htCm > 50)) { setOut("bmi-out", "Enter valid weight (kg) and height (cm)."); return; }
+      const hm = htCm / 100;
+      const bmi = wt / (hm * hm);
+      let cat = "Normal weight";
+      if (bmi < 18.5) cat = "Underweight";
+      else if (bmi < 25) cat = "Normal weight";
+      else if (bmi < 30) cat = "Overweight";
+      else cat = "Obesity";
+      const inches = htCm / 2.54;
+      const ibw = (sex === "male" ? 50 : 45.5) + 2.3 * Math.max(0, inches - 60);
+      setOut("bmi-out", `<strong>BMI ${bmi.toFixed(1)}</strong> · ${cat}<small>Est. Ideal Body Weight (Devine): ${ibw.toFixed(1)} kg</small>`);
+    };
+    ["bmi-wt", "bmi-ht", "bmi-sex"].forEach((id) => document.getElementById(id)?.addEventListener("input", calcBMI));
+    document.getElementById("bmi-sex")?.addEventListener("change", calcBMI);
+    calcBMI();
+
+    // 4. Pregnancy EDD & Gestational Age (Naegele's Rule)
+    const calcEDD = () => {
+      const raw = document.getElementById("edd-lmp")?.value;
+      if (!raw) { setOut("edd-out", "Select the first day of the last menstrual period (LMP)."); return; }
+      const lmp = new Date(raw + "T00:00:00");
+      if (isNaN(lmp.getTime())) return;
+      const edd = new Date(lmp.getTime() + 280 * 86400000);
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const diffDays = Math.floor((today - lmp) / 86400000);
+      let gaText = "Future date selected";
+      if (diffDays >= 0 && diffDays <= 320) {
+        const w = Math.floor(diffDays / 7);
+        const d = diffDays % 7;
+        const tri = w < 13 ? "1st Trimester" : w < 27 ? "2nd Trimester" : "3rd Trimester";
+        gaText = `Gestational Age: ${w}w ${d}d (${tri})`;
+      } else if (diffDays > 320) {
+        gaText = "Past typical 40-week term window";
+      }
+      const eddStr = edd.toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" });
+      setOut("edd-out", `<strong>EDD: ${eddStr}</strong><small>${gaText} · Naegele's Rule (LMP + 280 days)</small>`);
+    };
+    document.getElementById("edd-lmp")?.addEventListener("change", calcEDD);
+    const lmpEl = document.getElementById("edd-lmp");
+    if (lmpEl && !lmpEl.value) {
+      const def = new Date(Date.now() - 84 * 86400000).toISOString().slice(0, 10);
+      lmpEl.value = def;
+    }
+    calcEDD();
+
+    // 5. Parkland Burn Fluid Formula
+    const calcParkland = () => {
+      const wt = val("burn-wt"), tbsa = val("burn-tbsa"), delay = Math.max(0, val("burn-delay") || 0);
+      if (!(wt > 0 && tbsa > 0 && tbsa <= 100)) { setOut("burn-out", "Enter valid weight (kg) and %TBSA (1–100)."); return; }
+      const total = 4 * wt * tbsa;
+      const half = total / 2;
+      const remHrs = Math.max(1, 8 - delay);
+      const r1 = half / remHrs;
+      const r2 = half / 16;
+      setOut("burn-out", `<strong>${Math.round(total).toLocaleString()} mL LR / 24 hr</strong><small>1st 8 hr half: ${Math.round(half).toLocaleString()} mL (~${Math.round(r1)} mL/hr over next ${remHrs.toFixed(1)} hr) · Next 16 hr: ~${Math.round(r2)} mL/hr</small>`);
+    };
+    ["burn-wt", "burn-tbsa", "burn-delay"].forEach((id) => document.getElementById(id)?.addEventListener("input", calcParkland));
+    calcParkland();
+
+    // 6. Glasgow Coma Scale (GCS)
+    const calcGCS = () => {
+      const e = parseInt(document.getElementById("gcs-e")?.value || "4", 10);
+      const v = parseInt(document.getElementById("gcs-v")?.value || "5", 10);
+      const m = parseInt(document.getElementById("gcs-m")?.value || "6", 10);
+      const total = e + v + m;
+      const sev = total >= 13 ? "Mild (13–15)" : total >= 9 ? "Moderate (9–12)" : "Severe (3–8) — urgent airway review";
+      setOut("gcs-out", `<strong>GCS ${total} / 15</strong> (E${e} V${v} M${m})<small>${sev}</small>`);
+    };
+    ["gcs-e", "gcs-v", "gcs-m"].forEach((id) => document.getElementById(id)?.addEventListener("change", calcGCS));
+    calcGCS();
+
+    // 7. ABG Interpreter (ROME Method)
+    const calcABG = () => {
+      const ph = val("abg-ph"), co2 = val("abg-co2"), hco3 = val("abg-hco3");
+      if (!(ph > 6.5 && ph < 8.0 && co2 > 0 && hco3 > 0)) { setOut("abg-out", "Enter valid pH, PaCO₂ (mmHg), and HCO₃⁻ (mEq/L)."); return; }
+      const pHLow = ph < 7.35, pHHigh = ph > 7.45, pHNorm = !pHLow && !pHHigh;
+      const co2High = co2 > 45, co2Low = co2 < 35;
+      const hco3Low = hco3 < 22, hco3High = hco3 > 26;
+      let primary = "Normal / Mixed ABG";
+      let comp = "Values within reference ranges.";
+      if (pHLow && co2High) {
+        primary = "Respiratory Acidosis";
+        comp = hco3High ? "Partially compensated (HCO₃⁻ rising)" : "Uncompensated";
+      } else if (pHHigh && co2Low) {
+        primary = "Respiratory Alkalosis";
+        comp = hco3Low ? "Partially compensated (HCO₃⁻ falling)" : "Uncompensated";
+      } else if (pHLow && hco3Low) {
+        primary = "Metabolic Acidosis";
+        comp = co2Low ? "Partially compensated (PaCO₂ dropping)" : "Uncompensated";
+      } else if (pHHigh && hco3High) {
+        primary = "Metabolic Alkalosis";
+        comp = co2High ? "Partially compensated (PaCO₂ rising)" : "Uncompensated";
+      } else if (pHNorm && (co2High || co2Low) && (hco3High || hco3Low)) {
+        if (ph < 7.40) {
+          primary = co2High ? "Compensated Respiratory Acidosis" : "Compensated Metabolic Acidosis";
+        } else {
+          primary = co2Low ? "Compensated Respiratory Alkalosis" : "Compensated Metabolic Alkalosis";
+        }
+        comp = "Fully compensated (pH returned to 7.35–7.45)";
+      }
+      setOut("abg-out", `<strong>${primary}</strong><small>${comp} · Ref: pH 7.35–7.45, PaCO₂ 35–45, HCO₃⁻ 22–26</small>`);
+    };
+    ["abg-ph", "abg-co2", "abg-hco3"].forEach((id) => document.getElementById(id)?.addEventListener("input", calcABG));
+    calcABG();
+
+    // 8. APGAR Score Calculator
+    const calcAPGAR = () => {
+      const ids = ["apg-a", "apg-p", "apg-g", "apg-ac", "apg-r"];
+      const sum = ids.reduce((acc, id) => acc + parseInt(document.getElementById(id)?.value || "2", 10), 0);
+      const status = sum >= 7 ? "Reassuring (Normal transition)" : sum >= 4 ? "Moderate depression — stimulate/support" : "Severe depression — urgent resuscitation";
+      setOut("apg-out", `<strong>APGAR ${sum} / 10</strong><small>${status}</small>`);
+    };
+    ["apg-a", "apg-p", "apg-g", "apg-ac", "apg-r"].forEach((id) => document.getElementById(id)?.addEventListener("change", calcAPGAR));
+    calcAPGAR();
+  }
 })();

@@ -139,6 +139,17 @@ def build_lookup_index(prefix: str, jobs: list, notes: list, queue: list, books:
             "sub": b.get("author", ""),
             "url": f"{prefix}books/index.html",
         })
+    for title, sub in (
+        ("IV Drip Rate & Infusion Calculator", "Calculate gtt/min and mL/hr for macro/microdrip sets"),
+        ("Drug Dosage Calculator", "Desired / Have × Volume safe dose math"),
+        ("BMI & Ideal Body Weight Calculator", "WHO BMI category + Devine IBW estimate"),
+        ("Pregnancy EDD & Gestational Age", "Naegele's Rule from LMP + trimester"),
+        ("Parkland Burns Fluid Calculator", "24-hr LR volume, 1st 8-hr & next 16-hr rates"),
+        ("Glasgow Coma Scale (GCS) Scorer", "Interactive E+V+M neuro score & severity"),
+        ("ABG Interpreter (ROME Method)", "Acid-base disorder & compensation check"),
+        ("APGAR Newborn Score Calculator", "Instant 0–10 score & clinical guide"),
+    ):
+        items.append({"kind": "Tool", "title": title, "sub": sub, "url": f"{prefix}tools/index.html"})
     return items
 
 
@@ -179,6 +190,7 @@ def layout(
         ("jobs", "Jobs", f"{prefix}jobs/index.html"),
         ("notes", "Daily Notes", f"{prefix}notes/index.html"),
         ("quiz", "Quiz", f"{prefix}quiz/index.html"),
+        ("tools", "Tools", f"{prefix}tools/index.html"),
         ("books", "PDF Books", f"{prefix}books/index.html"),
         ("about", "About", f"{prefix}about/index.html"),
     ]
@@ -228,13 +240,6 @@ def layout(
   <canvas id="ai-canvas" aria-hidden="true"></canvas>
   <div class="aurora-bg" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">Skip to content</a>
-
-  <div class="live-bar">
-    <div class="container live-bar-inner">
-      <div><span class="live-dot" aria-hidden="true"></span>Updated: <strong>{esc(last_run)}</strong></div>
-      <div>{tg_live_link}<a href="{prefix}about/index.html#disclaimer">Official Portal Notice</a></div>
-    </div>
-  </div>
 
   <header class="site-header">
     <div class="container header-inner">
@@ -286,6 +291,7 @@ def layout(
             <li><a href="{prefix}jobs/index.html">State & Govt Jobs</a></li>
             <li><a href="{prefix}notes/index.html">Daily Exam Notes</a></li>
             <li><a href="{prefix}quiz/index.html">Practice MCQs</a></li>
+            <li><a href="{prefix}tools/index.html">Clinical Calculators</a></li>
             <li><a href="{prefix}books/index.html">PDF Handbooks</a></li>
             {tg_footer_item}
           </ul>
@@ -528,6 +534,7 @@ def build_home(config, log, jobs, notes, queue, books, sources, all_mcqs, lookup
               <a class="btn btn-primary" href="jobs/index.html">Browse Nursing Jobs</a>
               <a class="btn btn-secondary" href="books/index.html">PDF Handbooks</a>
               <a class="btn btn-violet" href="quiz/index.html">Practice MCQs</a>
+              <a class="btn btn-ghost" href="tools/index.html">Clinical Tools</a>
               {tg_hero_btn}
             </div>
           </div>
@@ -597,6 +604,23 @@ def build_home(config, log, jobs, notes, queue, books, sources, all_mcqs, lookup
         </div>
         <div class="grid-3">
           {''.join(render_note_card(n, '') for n in recent_notes)}
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Healthcare & Clinical Calculators</h2>
+            <p>Instant bedside & exam-prep tools: IV drip rate, drug math, ABG ROME, GCS, APGAR, BMI, Parkland burns & pregnancy EDD.</p>
+          </div>
+          <a class="btn btn-primary btn-sm" href="tools/index.html">Open All 8 Tools →</a>
+        </div>
+        <div class="grid-3">
+          <div class="card"><h3>💧 IV Drip & Drug Math</h3><p>Calculate exact gtt/min, mL/hr, and Desire/Have × Volume medication doses safely.</p><div class="card-footer"><a class="btn btn-ghost btn-sm" href="tools/index.html#iv-drip">Open Tool →</a></div></div>
+          <div class="card"><h3>🫁 ABG & GCS Scorers</h3><p>Instant ROME acid-base interpretation and interactive Glasgow Coma Scale scoring.</p><div class="card-footer"><a class="btn btn-ghost btn-sm" href="tools/index.html#abg">Open Tool →</a></div></div>
+          <div class="card"><h3>🤰 EDD, APGAR & Burns</h3><p>Naegele's pregnancy due date, newborn APGAR 0–10, and Parkland LR burn resuscitation.</p><div class="card-footer"><a class="btn btn-ghost btn-sm" href="tools/index.html#edd">Open Tool →</a></div></div>
         </div>
       </div>
     </section>
@@ -1190,10 +1214,140 @@ def build_about(config, log, lookup_index):
     )
 
 
+def build_tools(config, log, lookup_index):
+    body = """
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="../index.html">Home</a> / <span>Clinical Tools</span></div>
+        <h1>Healthcare & Nursing Clinical Calculators</h1>
+        <p>8 fast, interactive nursing calculators for exam prep and quick clinical reference — works offline right in your browser.</p>
+      </div>
+    </section>
+
+    <section class="section" data-tools-app>
+      <div class="container">
+        <div class="grid-2">
+          <div class="tool-card" id="iv-drip">
+            <div class="card-top"><span class="badge badge-teal">IV Therapy</span><span class="badge badge-neutral">gtt/min & mL/hr</span></div>
+            <h3>💧 IV Drip Rate & Infusion Calculator</h3>
+            <p class="tool-desc">Compute manual drop rate and infusion pump rate quickly.</p>
+            <div class="tool-row-3">
+              <div class="tool-field"><label for="iv-vol">Volume (mL)</label><input id="iv-vol" name="iv-vol" class="tool-input" type="number" min="1" value="1000"></div>
+              <div class="tool-field"><label for="iv-hrs">Time (hr)</label><input id="iv-hrs" name="iv-hrs" class="tool-input" type="number" min="0.25" step="0.25" value="8"></div>
+              <div class="tool-field"><label for="iv-drop">Drop Factor</label><select id="iv-drop" name="iv-drop" class="tool-select"><option value="10">10 gtt/mL</option><option value="15" selected>15 gtt/mL</option><option value="20">20 gtt/mL</option><option value="60">60 (Micro)</option></select></div>
+            </div>
+            <div class="tool-result" id="iv-out"></div>
+          </div>
+
+          <div class="tool-card" id="dosage">
+            <div class="card-top"><span class="badge badge-teal">Pharmacology</span><span class="badge badge-neutral">D / H × V</span></div>
+            <h3>💊 Drug Dosage Calculator</h3>
+            <p class="tool-desc">Enter desired and available strengths in matching units (e.g. both mg).</p>
+            <div class="tool-row-3">
+              <div class="tool-field"><label for="dose-desired">Desired</label><input id="dose-desired" name="dose-desired" class="tool-input" type="number" min="0" step="any" value="500"></div>
+              <div class="tool-field"><label for="dose-have">Have</label><input id="dose-have" name="dose-have" class="tool-input" type="number" min="0" step="any" value="250"></div>
+              <div class="tool-field"><label for="dose-vol">Volume (mL/tab)</label><input id="dose-vol" name="dose-vol" class="tool-input" type="number" min="0" step="any" value="5"></div>
+            </div>
+            <div class="tool-result" id="dose-out"></div>
+          </div>
+
+          <div class="tool-card" id="bmi">
+            <div class="card-top"><span class="badge badge-open">Assessment</span><span class="badge badge-neutral">WHO + Devine</span></div>
+            <h3>⚖️ BMI & Ideal Body Weight</h3>
+            <p class="tool-desc">Body Mass Index classification and adult Ideal Body Weight estimate.</p>
+            <div class="tool-row-3">
+              <div class="tool-field"><label for="bmi-wt">Weight (kg)</label><input id="bmi-wt" name="bmi-wt" class="tool-input" type="number" min="1" step="0.1" value="64"></div>
+              <div class="tool-field"><label for="bmi-ht">Height (cm)</label><input id="bmi-ht" name="bmi-ht" class="tool-input" type="number" min="60" step="0.5" value="165"></div>
+              <div class="tool-field"><label for="bmi-sex">Sex</label><select id="bmi-sex" name="bmi-sex" class="tool-select"><option value="male">Male</option><option value="female">Female</option></select></div>
+            </div>
+            <div class="tool-result" id="bmi-out"></div>
+          </div>
+
+          <div class="tool-card" id="edd">
+            <div class="card-top"><span class="badge badge-violet">OBG / Midwifery</span><span class="badge badge-neutral">Naegele's Rule</span></div>
+            <h3>🤰 Pregnancy EDD & Gestational Age</h3>
+            <p class="tool-desc">Calculate Estimated Due Date (LMP + 280 days), weeks, and trimester.</p>
+            <div class="tool-field"><label for="edd-lmp">First Day of Last Menstrual Period (LMP)</label><input id="edd-lmp" name="edd-lmp" class="tool-input" type="date"></div>
+            <div class="tool-result" id="edd-out"></div>
+          </div>
+
+          <div class="tool-card" id="parkland">
+            <div class="card-top"><span class="badge badge-warn">Emergency</span><span class="badge badge-neutral">4 mL × kg × %</span></div>
+            <h3>🔥 Parkland Burns Fluid Calculator</h3>
+            <p class="tool-desc">24-hour Lactated Ringer's resuscitation for adult partial/full-thickness burns.</p>
+            <div class="tool-row-3">
+              <div class="tool-field"><label for="burn-wt">Weight (kg)</label><input id="burn-wt" name="burn-wt" class="tool-input" type="number" min="1" value="70"></div>
+              <div class="tool-field"><label for="burn-tbsa">% TBSA</label><input id="burn-tbsa" name="burn-tbsa" class="tool-input" type="number" min="1" max="100" value="30"></div>
+              <div class="tool-field"><label for="burn-delay">Delay (hr)</label><input id="burn-delay" name="burn-delay" class="tool-input" type="number" min="0" max="7" step="0.5" value="0"></div>
+            </div>
+            <div class="tool-result" id="burn-out"></div>
+          </div>
+
+          <div class="tool-card" id="abg">
+            <div class="card-top"><span class="badge badge-teal">Critical Care</span><span class="badge badge-neutral">ROME Method</span></div>
+            <h3>🫁 ABG Interpretation Checker</h3>
+            <p class="tool-desc">Identify primary acid-base disorder and compensation status instantly.</p>
+            <div class="tool-row-3">
+              <div class="tool-field"><label for="abg-ph">pH</label><input id="abg-ph" name="abg-ph" class="tool-input" type="number" step="0.01" value="7.28"></div>
+              <div class="tool-field"><label for="abg-co2">PaCO₂ (mmHg)</label><input id="abg-co2" name="abg-co2" class="tool-input" type="number" step="1" value="54"></div>
+              <div class="tool-field"><label for="abg-hco3">HCO₃⁻ (mEq/L)</label><input id="abg-hco3" name="abg-hco3" class="tool-input" type="number" step="1" value="24"></div>
+            </div>
+            <div class="tool-result" id="abg-out"></div>
+          </div>
+
+          <div class="tool-card" id="gcs">
+            <div class="card-top"><span class="badge badge-indigo">Neurology</span><span class="badge badge-neutral">E4 + V5 + M6</span></div>
+            <h3>🧠 Glasgow Coma Scale (GCS) Scorer</h3>
+            <p class="tool-desc">Select best observed Eye, Verbal, and Motor responses.</p>
+            <div class="tool-row-3">
+              <div class="tool-field"><label for="gcs-e">Eye (E)</label><select id="gcs-e" name="gcs-e" class="tool-select"><option value="4" selected>4 Spontaneous</option><option value="3">3 To speech</option><option value="2">2 To pain</option><option value="1">1 None</option></select></div>
+              <div class="tool-field"><label for="gcs-v">Verbal (V)</label><select id="gcs-v" name="gcs-v" class="tool-select"><option value="5" selected>5 Oriented</option><option value="4">4 Confused</option><option value="3">3 Words</option><option value="2">2 Sounds</option><option value="1">1 None</option></select></div>
+              <div class="tool-field"><label for="gcs-m">Motor (M)</label><select id="gcs-m" name="gcs-m" class="tool-select"><option value="6" selected>6 Obeys</option><option value="5">5 Localizes</option><option value="4">4 Withdraws</option><option value="3">3 Flexion</option><option value="2">2 Extension</option><option value="1">1 None</option></select></div>
+            </div>
+            <div class="tool-result" id="gcs-out"></div>
+          </div>
+
+          <div class="tool-card" id="apgar">
+            <div class="card-top"><span class="badge badge-open">Pediatrics / OBG</span><span class="badge badge-neutral">0–10 Score</span></div>
+            <h3>👶 APGAR Newborn Score Calculator</h3>
+            <p class="tool-desc">Score Appearance, Pulse, Grimace, Activity & Respiration at 1 and 5 min.</p>
+            <div class="tool-row">
+              <div class="tool-field"><label for="apg-a">Appearance</label><select id="apg-a" name="apg-a" class="tool-select"><option value="2" selected>2 Completely pink</option><option value="1">1 Acrocyanosis</option><option value="0">0 Blue / pale</option></select></div>
+              <div class="tool-field"><label for="apg-p">Pulse (HR)</label><select id="apg-p" name="apg-p" class="tool-select"><option value="2" selected>2 ≥100 bpm</option><option value="1">1 <100 bpm</option><option value="0">0 Absent</option></select></div>
+              <div class="tool-field"><label for="apg-g">Grimace</label><select id="apg-g" name="apg-g" class="tool-select"><option value="2" selected>2 Cry / sneeze</option><option value="1">1 Grimace</option><option value="0">0 No response</option></select></div>
+              <div class="tool-field"><label for="apg-ac">Activity</label><select id="apg-ac" name="apg-ac" class="tool-select"><option value="2" selected>2 Active motion</option><option value="1">1 Some flexion</option><option value="0">0 Limp / flaccid</option></select></div>
+            </div>
+            <div class="tool-field"><label for="apg-r">Respiration</label><select id="apg-r" name="apg-r" class="tool-select"><option value="2" selected>2 Strong cry</option><option value="1">1 Slow / weak</option><option value="0">0 Absent</option></select></div>
+            <div class="tool-result" id="apg-out"></div>
+          </div>
+        </div>
+
+        <div class="notice-box" style="margin-top:24px;">
+          <strong>Clinical Safety Disclaimer:</strong> All calculators are provided strictly for nursing education and exam preparation. Always verify medication doses, fluid orders, and emergency scores with a qualified clinician and institutional protocol before patient care.
+        </div>
+      </div>
+    </section>
+    """
+    write_file(
+        "tools/index.html",
+        layout(
+            config=config,
+            log=log,
+            title="Healthcare & Nursing Clinical Calculators",
+            description="8 free nursing clinical calculators: IV drip rate, drug dosage, BMI & IBW, pregnancy EDD, Parkland burns formula, ABG ROME interpreter, GCS scorer, and APGAR score.",
+            prefix="../",
+            active_nav="tools",
+            lookup_index=lookup_index,
+            canonical_path="/tools/",
+            body_html=body,
+        ),
+    )
+
+
 def build_seo_files(config, jobs, notes):
     base = (config.get("base_url") or "https://example.pages.dev").rstrip("/")
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    urls = ["/", "/jobs/", "/notes/", "/quiz/", "/books/", "/about/"]
+    urls = ["/", "/jobs/", "/notes/", "/quiz/", "/tools/", "/books/", "/about/"]
     urls += [f"/jobs/{j['slug']}.html" for j in jobs]
     urls += [f"/notes/{n['slug']}.html" for n in notes]
 
@@ -1286,6 +1440,7 @@ def main():
     build_jobs(config, log, jobs_sorted, sources, sub_index)
     build_notes(config, log, notes_sorted, queue, sub_index)
     build_quiz(config, log, all_mcqs, sub_index)
+    build_tools(config, log, sub_index)
     build_books(config, log, books, sub_index)
     build_about(config, log, sub_index)
     build_seo_files(config, jobs_sorted, notes_sorted)
