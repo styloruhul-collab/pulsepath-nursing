@@ -1,5 +1,78 @@
 [
   {
+    "id": "day01-ecg-basics-lethal-rhythms",
+    "slug": "ecg-basics-afib-vt-vf-nursing-guide",
+    "title": "ECG Basics: Identifying AFib, VT, VF & Asystole",
+    "subject": "Medical-Surgical",
+    "read_time": "5 min read",
+    "difficulty": "High-Yield",
+    "tags": [
+      "ECG",
+      "Critical Care",
+      "NORCET",
+      "ACLS"
+    ],
+    "summary": "Recognize shockable vs non-shockable cardiac rhythms quickly and know the first bedside nursing response for each.",
+    "key_points": [
+      "Always assess the patient before treating the monitor — check pulse and responsiveness immediately if a lethal rhythm appears.",
+      "Shockable rhythms during cardiac arrest: Ventricular Fibrillation (VF) and Pulseless Ventricular Tachycardia (pVT).",
+      "Non-shockable rhythms: Asystole and Pulseless Electrical Activity (PEA) — give high-quality CPR and epinephrine while checking reversible causes (H's & T's)."
+    ],
+    "table": {
+      "caption": "Priority Rhythm Matrix",
+      "headers": [
+        "Rhythm",
+        "Key ECG Clue",
+        "Immediate Action"
+      ],
+      "rows": [
+        [
+          "Normal Sinus",
+          "Regular, P before every QRS, 60–100 bpm",
+          "Routine monitoring"
+        ],
+        [
+          "Atrial Fibrillation",
+          "Irregularly irregular, no distinct P waves",
+          "Assess rate/hemodynamics; anticoagulation review"
+        ],
+        [
+          "Ventricular Tachycardia",
+          "Wide regular QRS >100–150 bpm",
+          "Check pulse! Pulseless → CPR + defibrillate"
+        ],
+        [
+          "Ventricular Fibrillation",
+          "Chaotic wavy baseline, no QRS",
+          "Immediate CPR + unsynchronized defibrillation"
+        ],
+        [
+          "Asystole",
+          "Flat line (confirm in 2 leads)",
+          "Do NOT shock — CPR + epinephrine"
+        ]
+      ]
+    },
+    "mnemonic": {
+      "title": "Shockable vs Non-Shockable",
+      "text": "V-Fib and pulseless V-Tach get a shock ('V' = Voltage). Asystole and PEA get CPR + Epinephrine."
+    },
+    "mcqs": [
+      {
+        "question": "Which cardiac arrest rhythm requires immediate unsynchronized defibrillation?",
+        "options": [
+          "Asystole",
+          "Normal sinus rhythm",
+          "Ventricular fibrillation",
+          "Pulseless electrical activity"
+        ],
+        "answer_index": 2,
+        "explanation": "VF and pulseless VT are shockable rhythms. Asystole and PEA are non-shockable and managed with high-quality CPR and epinephrine."
+      }
+    ],
+    "date": "2026-12-25"
+  },
+  {
     "id": "normal-lab-values-critical-alerts",
     "slug": "normal-lab-values-critical-alerts-nursing",
     "title": "Normal Lab Values & Critical Alerts (NORCET High-Yield)",

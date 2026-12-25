@@ -1,11 +1,16 @@
 {
-  "last_run_utc": "2026-12-25T07:56:26Z",
+  "last_run_utc": "2026-12-25T07:58:25Z",
   "last_status": "ok",
   "feeds_checked": 11,
   "new_jobs_added": 0,
   "expired_jobs_marked": 0,
-  "note_published": null,
+  "note_published": "ECG Basics: Identifying AFib, VT, VF & Asystole",
   "history": [
+    {
+      "timestamp_utc": "2026-12-25T07:58:25Z",
+      "status": "ok",
+      "summary": "Checked 11 feed(s), added 0 item(s), expired 0, published note: ECG Basics: Identifying AFib, VT, VF & Asystole."
+    },
     {
       "timestamp_utc": "2026-12-25T07:56:26Z",
       "status": "ok",
