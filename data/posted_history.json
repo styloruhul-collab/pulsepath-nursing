@@ -2,6 +2,7 @@
   "jobs": [
     "aiims-norcet-portal",
     "auto-00aa012f",
+    "auto-03e39232",
     "auto-05e0cdfa",
     "auto-107cab5e",
     "auto-16397fd4",
@@ -13,12 +14,16 @@
     "auto-430f5e99",
     "auto-44b52a60",
     "auto-4a364646",
+    "auto-513e85db",
     "auto-52e64623",
     "auto-58315810",
     "auto-5b6bdc75",
     "auto-5e19bdf7",
     "auto-69136359",
+    "auto-6d8b5bdd",
     "auto-72fe37d2",
+    "auto-74c97174",
+    "auto-7559c40f",
     "auto-7577b52b",
     "auto-7c346ebf",
     "auto-82e1ec5f",
@@ -38,11 +43,14 @@
     "auto-d3ed8619",
     "auto-da07a24d",
     "auto-dd727656",
+    "auto-e39d765d",
     "auto-e5582675",
     "auto-e567fe8e",
+    "auto-e97f9c65",
     "auto-ebb9311e",
     "auto-ed6ce4b2",
     "auto-ee664c05",
+    "auto-f3f51adb",
     "auto-f65f2d2e",
     "auto-fc66dce1",
     "bihar-shsb-btsc-tracker",
@@ -76,5 +84,5 @@
     "maternal-obstetric-emergencies",
     "normal-lab-values-critical-alerts"
   ],
-  "last_posted_utc": "2026-12-24T21:23:47Z"
+  "last_posted_utc": "2026-12-25T01:29:51Z"
 }
