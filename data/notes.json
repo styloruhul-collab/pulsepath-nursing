@@ -1,5 +1,90 @@
 [
   {
+    "id": "day02-glasgow-coma-scale",
+    "slug": "glasgow-coma-scale-gcs-nursing-scoring",
+    "title": "Glasgow Coma Scale (GCS) Scoring Made Unforgettable",
+    "subject": "Fundamentals",
+    "read_time": "4 min read",
+    "difficulty": "High-Yield",
+    "tags": [
+      "Neurology",
+      "GCS",
+      "NORCET",
+      "Trauma"
+    ],
+    "summary": "Calculate Eye (E), Verbal (V), and Motor (M) scores accurately and spot the critical intubation threshold.",
+    "key_points": [
+      "Maximum GCS score is 15 (fully alert); minimum possible score is 3 (never 0).",
+      "Severity: 13–15 Mild, 9–12 Moderate, 3–8 Severe brain injury.",
+      "Airway rule: 'GCS 8 or less — intubate' (urgently evaluate airway protection)."
+    ],
+    "table": {
+      "caption": "GCS Scoring Breakdown (E4 + V5 + M6 = 15)",
+      "headers": [
+        "Score",
+        "Eye Opening (E)",
+        "Verbal (V)",
+        "Motor (M)"
+      ],
+      "rows": [
+        [
+          "6",
+          "—",
+          "—",
+          "Obeys commands"
+        ],
+        [
+          "5",
+          "—",
+          "Oriented",
+          "Localizes pain"
+        ],
+        [
+          "4",
+          "Spontaneous",
+          "Confused",
+          "Withdraws from pain"
+        ],
+        [
+          "3",
+          "To speech/sound",
+          "Inappropriate words",
+          "Abnormal flexion (decorticate)"
+        ],
+        [
+          "2",
+          "To pressure/pain",
+          "Incomprehensible sounds",
+          "Extension (decerebrate)"
+        ],
+        [
+          "1",
+          "None",
+          "None",
+          "None"
+        ]
+      ]
+    },
+    "mnemonic": {
+      "title": "Easy Score Recall — 4-5-6",
+      "text": "Eyes = 4, Verbal = 5, Motor = 6. Remember: Look (4), Talk (5), Move (6)."
+    },
+    "mcqs": [
+      {
+        "question": "A trauma patient opens eyes to verbal command, speaks confused sentences, and localizes to pain. What is their GCS score?",
+        "options": [
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        "answer_index": 2,
+        "explanation": "E=3 (to speech) + V=4 (confused) + M=5 (localizes pain) = 12 (moderate head injury)."
+      }
+    ],
+    "date": "2026-12-26"
+  },
+  {
     "id": "day01-ecg-basics-lethal-rhythms",
     "slug": "ecg-basics-afib-vt-vf-nursing-guide",
     "title": "ECG Basics: Identifying AFib, VT, VF & Asystole",
