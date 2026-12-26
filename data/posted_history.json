@@ -42,6 +42,7 @@
     "auto-74c97174",
     "auto-7559c40f",
     "auto-7577b52b",
+    "auto-78b2a538",
     "auto-7a7dcfec",
     "auto-7a84552c",
     "auto-7c346ebf",
@@ -116,7 +117,7 @@
     "maternal-obstetric-emergencies",
     "normal-lab-values-critical-alerts"
   ],
-  "last_posted_utc": "2026-12-25T07:58:30Z",
+  "last_posted_utc": "2026-12-26T06:35:22Z",
   "fingerprints": [
     "aiims_kalyani:notice",
     "aiims_kalyani:recruitment",
@@ -135,6 +136,7 @@
     "generic:notice:cho-gpssb-gujarat-nhm",
     "generic:notice:contractual-district-mrb-nadu",
     "generic:recruitment:695-before-december-nadu",
+    "generic:recruitment:cha-documents-list",
     "generic:recruitment:emergency-funded-icmr-medicine",
     "generic:recruitment:necol-neonatology-project-under",
     "generic:result:complete-hold-osssc-result",
