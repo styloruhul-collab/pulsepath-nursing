@@ -1,5 +1,76 @@
 [
   {
+    "id": "day03-burns-rule-of-nines-parkland",
+    "slug": "burns-rule-of-nines-parkland-formula-calc",
+    "title": "Burns Management: Rule of Nines & Parkland Formula",
+    "subject": "Medical-Surgical",
+    "read_time": "5 min read",
+    "difficulty": "High-Yield",
+    "tags": [
+      "Burns",
+      "Emergency",
+      "NORCET",
+      "Calculations"
+    ],
+    "summary": "Calculate total body surface area (TBSA) and 24-hour Lactated Ringer's fluid resuscitation accurately for adult burn patients.",
+    "key_points": [
+      "Parkland Formula: 4 mL × Body Weight (kg) × %TBSA burned (partial- and full-thickness).",
+      "Give HALF in the first 8 hours FROM TIME OF BURN (not ER arrival), and the remaining half over the next 16 hours.",
+      "Prioritize airway first — suspect inhalation injury with singed nasal hairs, facial burns, hoarseness, or soot in sputum."
+    ],
+    "table": {
+      "caption": "Adult Rule of Nines (%TBSA)",
+      "headers": [
+        "Body Region",
+        "% TBSA"
+      ],
+      "rows": [
+        [
+          "Head & Neck",
+          "9%"
+        ],
+        [
+          "Each Upper Limb",
+          "9% each (18% total)"
+        ],
+        [
+          "Anterior Trunk",
+          "18%"
+        ],
+        [
+          "Posterior Trunk",
+          "18%"
+        ],
+        [
+          "Each Lower Limb",
+          "18% each (36% total)"
+        ],
+        [
+          "Perineum",
+          "1%"
+        ]
+      ]
+    },
+    "mnemonic": {
+      "title": "Time Trap in Burn Exams",
+      "text": "If burned 2 hours before arriving at the ER, infuse the FIRST half of Parkland fluid over the remaining 6 hours (8 − 2 = 6 hrs)."
+    },
+    "mcqs": [
+      {
+        "question": "A 70 kg adult has 30% TBSA partial-thickness burns. Using Parkland formula, how much Ringer's Lactate goes in the first 8 hours?",
+        "options": [
+          "2,100 mL",
+          "4,200 mL",
+          "6,300 mL",
+          "8,400 mL"
+        ],
+        "answer_index": 1,
+        "explanation": "Total 24-hr volume = 4 × 70 × 30 = 8,400 mL. Half in the first 8 hours = 4,200 mL."
+      }
+    ],
+    "date": "2026-12-27"
+  },
+  {
     "id": "day02-glasgow-coma-scale",
     "slug": "glasgow-coma-scale-gcs-nursing-scoring",
     "title": "Glasgow Coma Scale (GCS) Scoring Made Unforgettable",
