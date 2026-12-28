@@ -1,5 +1,73 @@
 [
   {
+    "id": "day04-bmw-color-coding-india",
+    "slug": "biomedical-waste-management-color-coding-india",
+    "title": "Biomedical Waste (BMW) Color Coding — India 2016 Rules",
+    "subject": "Community Health",
+    "read_time": "4 min read",
+    "difficulty": "High-Yield",
+    "tags": [
+      "BMW",
+      "Infection Control",
+      "AIIMS",
+      "ESIC",
+      "CHO"
+    ],
+    "summary": "High-frequency Indian nursing exam topic covering Yellow, Red, White, and Blue waste segregation categories.",
+    "key_points": [
+      "Yellow bags go for incineration/deep burial; Red bags are autoclaved/microwaved then shredded for recycling.",
+      "Never recap needles after use — dispose immediately into the white puncture-proof translucent sharps container."
+    ],
+    "table": {
+      "caption": "BMW Segregation Guide",
+      "headers": [
+        "Color",
+        "Container",
+        "Examples"
+      ],
+      "rows": [
+        [
+          "Yellow",
+          "Non-chlorinated bag",
+          "Anatomical waste, soiled cotton/gauze, expired medicines, lab cultures"
+        ],
+        [
+          "Red",
+          "Non-chlorinated bag",
+          "Contaminated recyclable plastics: IV sets, tubing, catheters, syringes (no needles)"
+        ],
+        [
+          "White (Translucent)",
+          "Puncture-proof box",
+          "Metal sharps: needles, scalpels, blades, lancets"
+        ],
+        [
+          "Blue",
+          "Cardboard / puncture-proof",
+          "Glassware, vials, ampoules, metallic body implants"
+        ]
+      ]
+    },
+    "mnemonic": {
+      "title": "Quick Color Recall",
+      "text": "Yellow = Soiled/biological. Red = Recyclable plastics. White = Sharp weapons. Blue = Breakable glass & implants."
+    },
+    "mcqs": [
+      {
+        "question": "Into which container should a used plastic IV tubing set (without the needle) be discarded?",
+        "options": [
+          "Yellow bag",
+          "Red bag",
+          "White translucent container",
+          "Blue cardboard box"
+        ],
+        "answer_index": 1,
+        "explanation": "Contaminated recyclable plastic items such as IV tubing, catheters, urine bags, and needleless syringes go in the Red bag."
+      }
+    ],
+    "date": "2026-12-28"
+  },
+  {
     "id": "day03-burns-rule-of-nines-parkland",
     "slug": "burns-rule-of-nines-parkland-formula-calc",
     "title": "Burns Management: Rule of Nines & Parkland Formula",
