@@ -4,6 +4,7 @@
     "auto-00aa012f",
     "auto-03e39232",
     "auto-05e0cdfa",
+    "auto-072bb5a7",
     "auto-08d80b00",
     "auto-0a383157",
     "auto-0f0692bd",
@@ -121,7 +122,7 @@
     "maternal-obstetric-emergencies",
     "normal-lab-values-critical-alerts"
   ],
-  "last_posted_utc": "2026-12-28T08:43:28Z",
+  "last_posted_utc": "2026-12-28T20:46:14Z",
   "fingerprints": [
     "aiims_kalyani:notice",
     "aiims_kalyani:recruitment",
@@ -145,6 +146,7 @@
     "generic:recruitment:emergency-funded-icmr-medicine",
     "generic:recruitment:necol-neonatology-project-under",
     "generic:result:complete-hold-osssc-result",
+    "generic:seat_allotment:card-final-kea-list",
     "gims:answer_key",
     "jipmer:notice",
     "jrhms:exam_date",
