@@ -1,11 +1,16 @@
 {
-  "last_run_utc": "2026-12-28T20:46:09Z",
-  "last_status": "partial",
+  "last_run_utc": "2026-12-29T03:16:46Z",
+  "last_status": "ok",
   "feeds_checked": 11,
   "new_jobs_added": 1,
-  "expired_jobs_marked": 2,
+  "expired_jobs_marked": 0,
   "note_published": null,
   "history": [
+    {
+      "timestamp_utc": "2026-12-29T03:16:46Z",
+      "status": "ok",
+      "summary": "Checked 11 feed(s), added 1 item(s), expired 0."
+    },
     {
       "timestamp_utc": "2026-12-28T20:46:09Z",
       "status": "partial",
@@ -150,11 +155,6 @@
       "timestamp_utc": "2026-12-24T08:47:49Z",
       "status": "ok",
       "summary": "Checked 2 feed(s), added 5 item(s), expired 0."
-    },
-    {
-      "timestamp_utc": "2026-12-24T07:15:00Z",
-      "status": "initialized",
-      "summary": "Initial starter site created with 6 official recruitment trackers, 6 high-yield daily notes, 4 queued notes, and 9 curated book resources."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "last_research_utc": "2026-12-28T20:45:35Z",
-  "last_verify_utc": "2026-12-28T20:46:14Z",
+  "last_research_utc": "2026-12-29T03:16:12Z",
+  "last_verify_utc": "2026-12-29T03:16:51Z",
   "portals_checked": [
     {
       "id": "wbhealth-career",
@@ -42,6 +42,46 @@
   "last_promoted": 0,
   "last_rejected": 8,
   "recent_decisions": [
+    {
+      "title": "General Info",
+      "result": "rejected_non_nursing_or_noise",
+      "score": 0
+    },
+    {
+      "title": "Faculty and Staff",
+      "result": "rejected_non_nursing_or_noise",
+      "score": 0
+    },
+    {
+      "title": "Departmental Administration",
+      "result": "rejected_non_nursing_or_noise",
+      "score": 0
+    },
+    {
+      "title": "Notice Board",
+      "result": "rejected_non_nursing_or_noise",
+      "score": 0
+    },
+    {
+      "title": "Nursing Department",
+      "result": "rejected_non_nursing_or_noise",
+      "score": 0
+    },
+    {
+      "title": "Departmental Administration",
+      "result": "rejected_non_nursing_or_noise",
+      "score": 0
+    },
+    {
+      "title": "Duties and Responsibilities",
+      "result": "rejected_non_nursing_or_noise",
+      "score": 0
+    },
+    {
+      "title": "General Info",
+      "result": "rejected_non_nursing_or_noise",
+      "score": 0
+    },
     {
       "title": "General Info",
       "result": "rejected_non_nursing_or_noise",
