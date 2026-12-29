@@ -117,13 +117,14 @@
     "day02-glasgow-coma-scale",
     "day03-burns-rule-of-nines-parkland",
     "day04-bmw-color-coding-india",
+    "day05-apgar-scoring-newborn",
     "fluid-electrolyte-imbalances",
     "high-alert-pharmacology-antidotes",
     "immunization-schedule-cold-chain",
     "maternal-obstetric-emergencies",
     "normal-lab-values-critical-alerts"
   ],
-  "last_posted_utc": "2026-12-29T03:16:52Z",
+  "last_posted_utc": "2026-12-29T08:45:00Z",
   "fingerprints": [
     "aiims_kalyani:notice",
     "aiims_kalyani:recruitment",
