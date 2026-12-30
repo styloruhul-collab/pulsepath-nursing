@@ -21,6 +21,7 @@
     "auto-332f62cc",
     "auto-34d71974",
     "auto-37e70c3e",
+    "auto-3df6dd32",
     "auto-3f38843e",
     "auto-3f67c959",
     "auto-430f5e99",
@@ -125,7 +126,7 @@
     "maternal-obstetric-emergencies",
     "normal-lab-values-critical-alerts"
   ],
-  "last_posted_utc": "2026-12-30T08:26:07Z",
+  "last_posted_utc": "2026-12-30T12:11:55Z",
   "fingerprints": [
     "aiims_kalyani:notice",
     "aiims_kalyani:recruitment",
@@ -146,6 +147,7 @@
     "generic:recruitment:153-assistant-community-dhfws",
     "generic:recruitment:695-before-december-nadu",
     "generic:recruitment:cha-documents-list",
+    "generic:recruitment:dhs-namakkal",
     "generic:recruitment:emergency-funded-icmr-medicine",
     "generic:recruitment:necol-neonatology-project-under",
     "generic:result:complete-hold-osssc-result",
