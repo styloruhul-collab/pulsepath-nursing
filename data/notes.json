@@ -1,5 +1,69 @@
 [
   {
+    "id": "day06-iv-drip-rate-calculations",
+    "slug": "iv-drip-rate-dosage-calculation-formulas",
+    "title": "IV Drip Rate & Drug Dosage Calculations",
+    "subject": "Fundamentals",
+    "read_time": "5 min read",
+    "difficulty": "High-Yield",
+    "tags": [
+      "Math",
+      "IV Therapy",
+      "NORCET",
+      "ESIC",
+      "RRB"
+    ],
+    "summary": "Never miss a nursing drug-math MCQ — master gtt/min, mL/hr, and Desire/Have × Volume formulas.",
+    "key_points": [
+      "Standard macrodrip factors: 10, 15, or 20 gtt/mL (always read the question carefully!). Microdrip is always 60 gtt/mL.",
+      "With microdrip (60 gtt/mL), drops per minute (gtt/min) equals mL/hr!",
+      "Always round final drops/min to the nearest whole drop."
+    ],
+    "table": {
+      "caption": "Essential Nursing Math Formulas",
+      "headers": [
+        "Calculation",
+        "Formula",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Oral/Injection Dose",
+          "(Desired ÷ Have) × Volume",
+          "(500 ÷ 250) × 5 mL = 10 mL"
+        ],
+        [
+          "Infusion Pump Rate",
+          "Total Volume (mL) ÷ Hours",
+          "1000 mL ÷ 8 hr = 125 mL/hr"
+        ],
+        [
+          "Manual Drip Rate",
+          "(Volume × Drop Factor) ÷ Time (min)",
+          "(1000 × 15) ÷ 480 = 31 gtt/min"
+        ]
+      ]
+    },
+    "mnemonic": {
+      "title": "D / H × V",
+      "text": "Desired over Have times Vehicle (mL or tablet). Always convert mg↔g or mcg↔mg into the SAME unit before dividing."
+    },
+    "mcqs": [
+      {
+        "question": "Order: 1,000 mL NS over 8 hours using a 15 gtt/mL macrodrip set. What is the drip rate (nearest whole number)?",
+        "options": [
+          "21 gtt/min",
+          "31 gtt/min",
+          "42 gtt/min",
+          "60 gtt/min"
+        ],
+        "answer_index": 1,
+        "explanation": "(1000 × 15) ÷ (8 × 60) = 15,000 ÷ 480 = 31.25 → 31 gtt/min."
+      }
+    ],
+    "date": "2026-12-30"
+  },
+  {
     "id": "day05-apgar-scoring-newborn",
     "slug": "apgar-scoring-newborn-resuscitation-pediatrics",
     "title": "APGAR Score & Immediate Newborn Care",
