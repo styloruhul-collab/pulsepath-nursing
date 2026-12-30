@@ -21,6 +21,7 @@
     "auto-332f62cc",
     "auto-34d71974",
     "auto-37e70c3e",
+    "auto-3a691f6f",
     "auto-3df6dd32",
     "auto-3f38843e",
     "auto-3f67c959",
@@ -126,12 +127,13 @@
     "maternal-obstetric-emergencies",
     "normal-lab-values-critical-alerts"
   ],
-  "last_posted_utc": "2026-12-30T12:11:55Z",
+  "last_posted_utc": "2026-12-30T19:28:28Z",
   "fingerprints": [
     "aiims_kalyani:notice",
     "aiims_kalyani:recruitment",
     "bilaspur:seat_allotment",
     "dsssb:notice",
+    "dsssb:recruitment:1355",
     "esic:notice",
     "esic:seat_allotment",
     "generic:fake_warning:959-army-bangalore-bust",

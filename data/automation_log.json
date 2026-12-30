@@ -1,11 +1,16 @@
 {
-  "last_run_utc": "2026-12-30T12:11:47Z",
+  "last_run_utc": "2026-12-30T19:28:22Z",
   "last_status": "ok",
   "feeds_checked": 11,
   "new_jobs_added": 1,
-  "expired_jobs_marked": 0,
+  "expired_jobs_marked": 2,
   "note_published": null,
   "history": [
+    {
+      "timestamp_utc": "2026-12-30T19:28:22Z",
+      "status": "ok",
+      "summary": "Checked 11 feed(s), added 1 item(s), expired 2."
+    },
     {
       "timestamp_utc": "2026-12-30T12:11:47Z",
       "status": "ok",
@@ -150,11 +155,6 @@
       "timestamp_utc": "2026-12-25T01:29:38Z",
       "status": "ok",
       "summary": "Checked 11 feed(s), added 4 item(s), expired 0."
-    },
-    {
-      "timestamp_utc": "2026-12-24T21:23:34Z",
-      "status": "ok",
-      "summary": "Checked 11 feed(s), added 8 item(s), expired 0."
     }
   ]
 }
