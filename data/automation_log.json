@@ -1,11 +1,16 @@
 {
-  "last_run_utc": "2026-12-31T07:12:19Z",
+  "last_run_utc": "2026-12-31T08:28:59Z",
   "last_status": "ok",
   "feeds_checked": 11,
-  "new_jobs_added": 2,
+  "new_jobs_added": 0,
   "expired_jobs_marked": 0,
-  "note_published": null,
+  "note_published": "Isolation Precautions & PPE Donning/Doffing Order",
   "history": [
+    {
+      "timestamp_utc": "2026-12-31T08:28:59Z",
+      "status": "ok",
+      "summary": "Checked 11 feed(s), added 0 item(s), expired 0, published note: Isolation Precautions & PPE Donning/Doffing Order."
+    },
     {
       "timestamp_utc": "2026-12-31T07:12:19Z",
       "status": "ok",
@@ -150,11 +155,6 @@
       "timestamp_utc": "2026-12-25T15:23:23Z",
       "status": "ok",
       "summary": "Checked 11 feed(s), added 0 item(s), expired 0."
-    },
-    {
-      "timestamp_utc": "2026-12-25T07:58:25Z",
-      "status": "ok",
-      "summary": "Checked 11 feed(s), added 0 item(s), expired 0, published note: ECG Basics: Identifying AFib, VT, VF & Asystole."
     }
   ]
 }

@@ -1,5 +1,73 @@
 [
   {
+    "id": "day07-isolation-precautions-ppe",
+    "slug": "transmission-based-isolation-precautions-ppe",
+    "title": "Isolation Precautions & PPE Donning/Doffing Order",
+    "subject": "Microbiology",
+    "read_time": "5 min read",
+    "difficulty": "High-Yield",
+    "tags": [
+      "Infection Control",
+      "PPE",
+      "NORCET",
+      "AIIMS"
+    ],
+    "summary": "Separate Airborne, Droplet, and Contact precautions and memorize the exact sequence for putting on and removing PPE.",
+    "key_points": [
+      "Airborne infections (tiny nuclei <5 µm) require negative-pressure AIIR room and N95 respirator (TB, Measles, Varicella/Chickenpox).",
+      "Droplet infections (>5 µm) require surgical mask within 3–6 feet (Influenza, Meningococcal meningitis, Pertussis, Mumps, Diphtheria).",
+      "Contact precautions require gown + gloves (MRSA, VRE, C. difficile — wash C. diff hands with soap & water, NOT alcohol rub!)."
+    ],
+    "table": {
+      "caption": "PPE Donning vs Doffing Sequence (Standard)",
+      "headers": [
+        "Step",
+        "Donning (Putting ON)",
+        "Doffing (Taking OFF — Most Dirty First)"
+      ],
+      "rows": [
+        [
+          "1",
+          "Gown",
+          "Gloves"
+        ],
+        [
+          "2",
+          "Mask / N95 Respirator",
+          "Goggles / Face shield"
+        ],
+        [
+          "3",
+          "Goggles / Face shield",
+          "Gown"
+        ],
+        [
+          "4",
+          "Gloves (over gown cuffs)",
+          "Mask / N95 (outside room for airborne)"
+        ]
+      ]
+    },
+    "mnemonic": {
+      "title": "Airborne — MTV",
+      "text": "Measles, Tuberculosis, Varicella (plus disseminated zoster/SARS) → Airborne = N95 + Negative Pressure."
+    },
+    "mcqs": [
+      {
+        "question": "A patient is admitted with active pulmonary tuberculosis. Which isolation precaution is mandatory?",
+        "options": [
+          "Contact only",
+          "Droplet with surgical mask",
+          "Airborne with N95 and negative-pressure room",
+          "Protective isolation only"
+        ],
+        "answer_index": 2,
+        "explanation": "Pulmonary TB spreads via airborne droplet nuclei and requires Airborne Precautions (negative-pressure room + fit-tested N95 respirator)."
+      }
+    ],
+    "date": "2026-12-31"
+  },
+  {
     "id": "day06-iv-drip-rate-calculations",
     "slug": "iv-drip-rate-dosage-calculation-formulas",
     "title": "IV Drip Rate & Drug Dosage Calculations",
