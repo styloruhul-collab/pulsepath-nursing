@@ -1,11 +1,16 @@
 {
-  "last_run_utc": "2026-12-31T08:28:59Z",
+  "last_run_utc": "2026-12-31T15:15:53Z",
   "last_status": "ok",
   "feeds_checked": 11,
-  "new_jobs_added": 0,
+  "new_jobs_added": 2,
   "expired_jobs_marked": 0,
-  "note_published": "Isolation Precautions & PPE Donning/Doffing Order",
+  "note_published": null,
   "history": [
+    {
+      "timestamp_utc": "2026-12-31T15:15:53Z",
+      "status": "ok",
+      "summary": "Checked 11 feed(s), added 2 item(s), expired 0."
+    },
     {
       "timestamp_utc": "2026-12-31T08:28:59Z",
       "status": "ok",
@@ -148,11 +153,6 @@
     },
     {
       "timestamp_utc": "2026-12-25T20:43:21Z",
-      "status": "ok",
-      "summary": "Checked 11 feed(s), added 0 item(s), expired 0."
-    },
-    {
-      "timestamp_utc": "2026-12-25T15:23:23Z",
       "status": "ok",
       "summary": "Checked 11 feed(s), added 0 item(s), expired 0."
     }
