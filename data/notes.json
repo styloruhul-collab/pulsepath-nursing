@@ -1,5 +1,66 @@
 [
   {
+    "id": "day08-stages-of-labor-partograph",
+    "slug": "four-stages-of-labor-and-partograph-obg",
+    "title": "Four Stages of Labor & Partograph Alert Line",
+    "subject": "OBG & Midwifery",
+    "read_time": "5 min read",
+    "difficulty": "High-Yield",
+    "tags": [
+      "OBG",
+      "Midwifery",
+      "CHO",
+      "NORCET",
+      "GNM"
+    ],
+    "summary": "Review cervical dilation phases, normal labor durations, active management of third stage (AMTSL), and partograph reading.",
+    "key_points": [
+      "Stage 1: Onset of true labor → full cervical dilation (10 cm). Latent (0–3/4 cm), Active (4–10 cm).",
+      "Stage 2: Full dilation (10 cm) → delivery of the baby.",
+      "Stage 3: Delivery of baby → delivery of placenta (AMTSL: oxytocin 10 IU IM, controlled cord traction, uterine tone assessment).",
+      "Stage 4: First 1–2 hours after placental delivery — highest risk window for primary PPH."
+    ],
+    "table": {
+      "caption": "Partograph Quick Thresholds",
+      "headers": [
+        "Parameter",
+        "Normal / Action Threshold"
+      ],
+      "rows": [
+        [
+          "Alert Line",
+          "Expected progress ≥1 cm/hour once in active phase"
+        ],
+        [
+          "Action Line",
+          "4 hours to the right of Alert Line → urgent medical review/referral"
+        ],
+        [
+          "Normal FHR",
+          "110 – 160 bpm"
+        ]
+      ]
+    },
+    "mnemonic": {
+      "title": "Four Stages",
+      "text": "1 = Dilate, 2 = Deliver baby, 3 = Deliver placenta, 4 = Recover & watch bleeding."
+    },
+    "mcqs": [
+      {
+        "question": "Which intervention is part of Active Management of Third Stage of Labor (AMTSL)?",
+        "options": [
+          "Immediate digital cervical stretch",
+          "Oxytocin 10 IU IM after delivery of the baby",
+          "Routine episiotomy",
+          "Fundal pressure before separation"
+        ],
+        "answer_index": 1,
+        "explanation": "Oxytocin 10 IU IM within 1 minute of birth (after ruling out a second twin) is the cornerstone of AMTSL to prevent PPH."
+      }
+    ],
+    "date": "2027-01-01"
+  },
+  {
     "id": "day07-isolation-precautions-ppe",
     "slug": "transmission-based-isolation-precautions-ppe",
     "title": "Isolation Precautions & PPE Donning/Doffing Order",
