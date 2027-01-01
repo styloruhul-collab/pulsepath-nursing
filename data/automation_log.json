@@ -1,11 +1,16 @@
 {
-  "last_run_utc": "2027-01-01T08:50:04Z",
-  "last_status": "ok",
+  "last_run_utc": "2027-01-01T09:18:23Z",
+  "last_status": "partial",
   "feeds_checked": 11,
   "new_jobs_added": 0,
   "expired_jobs_marked": 0,
-  "note_published": "Four Stages of Labor & Partograph Alert Line",
+  "note_published": null,
   "history": [
+    {
+      "timestamp_utc": "2027-01-01T09:18:23Z",
+      "status": "partial",
+      "summary": "Checked 11 feed(s), added 0 item(s), expired 0, warnings: 1."
+    },
     {
       "timestamp_utc": "2027-01-01T08:50:04Z",
       "status": "ok",
@@ -150,11 +155,6 @@
       "timestamp_utc": "2026-12-26T13:39:55Z",
       "status": "ok",
       "summary": "Checked 11 feed(s), added 0 item(s), expired 0."
-    },
-    {
-      "timestamp_utc": "2026-12-26T07:41:58Z",
-      "status": "ok",
-      "summary": "Checked 11 feed(s), added 0 item(s), expired 0, published note: Glasgow Coma Scale (GCS) Scoring Made Unforgettable."
     }
   ]
 }
