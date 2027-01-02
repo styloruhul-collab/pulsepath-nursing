@@ -1,11 +1,16 @@
 {
-  "last_run_utc": "2027-01-02T02:58:10Z",
-  "last_status": "ok",
+  "last_run_utc": "2027-01-02T08:16:01Z",
+  "last_status": "partial",
   "feeds_checked": 11,
   "new_jobs_added": 0,
   "expired_jobs_marked": 0,
-  "note_published": null,
+  "note_published": "Therapeutic vs Non-Therapeutic Communication",
   "history": [
+    {
+      "timestamp_utc": "2027-01-02T08:16:01Z",
+      "status": "partial",
+      "summary": "Checked 11 feed(s), added 0 item(s), expired 0, published note: Therapeutic vs Non-Therapeutic Communication, warnings: 3."
+    },
     {
       "timestamp_utc": "2027-01-02T02:58:10Z",
       "status": "ok",
@@ -148,11 +153,6 @@
     },
     {
       "timestamp_utc": "2026-12-27T07:30:48Z",
-      "status": "ok",
-      "summary": "Checked 11 feed(s), added 0 item(s), expired 0."
-    },
-    {
-      "timestamp_utc": "2026-12-27T01:26:43Z",
       "status": "ok",
       "summary": "Checked 11 feed(s), added 0 item(s), expired 0."
     }
